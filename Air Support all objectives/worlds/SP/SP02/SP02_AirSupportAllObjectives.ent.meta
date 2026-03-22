@@ -1,0 +1,18 @@
+MetaFileClass {
+ Name "{0F8FC30032CDB19A}worlds/SP/SP02/SP02_AirSupportAllObjectives.ent"
+ Configurations {
+  ENTResourceClass PC {
+  }
+  ENTResourceClass XBOX_ONE : PC {
+  }
+  ENTResourceClass XBOX_SERIES : PC {
+  }
+  ENTResourceClass PS4 : PC {
+  }
+  ENTResourceClass PS5 : PC {
+  }
+  ENTResourceClass HEADLESS : PC {
+  }
+ }
+ Tags "license"
+}

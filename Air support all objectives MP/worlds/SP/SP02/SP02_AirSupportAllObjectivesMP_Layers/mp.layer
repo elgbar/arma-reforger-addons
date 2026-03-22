@@ -1,0 +1,457 @@
+GenericEntity START_AREA_2 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
+ coords 4891.489 28.594 11771.036
+ angles 0 -95.929 0
+ {
+  GenericEntity HELICOPTER_LAYER_2 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   components {
+    SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+     m_eActivationType ON_INIT
+    }
+   }
+   coords 45.09 -0.063 -19.594
+   angles 0 95.929 0
+   {
+    $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     COPILOT_2 {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_aActivationActions {
+         SCR_ScenarioFrameworkActionOnDamage "{64948A948B4D4846}" {
+          m_aDamageContextConditions {
+           SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{64948A94B94B696C}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetArrayOfPlayers "{68E33996F40B58DE}" {
+             }
+            }
+           }
+           SCR_ScenarioFrameworkDamageContextConditionDamageType "{64948A94AAAC3FE2}" {
+            m_aAcceptedDamageTypes {
+             SCR_ScenarioFrameworkDamageContextEnumType "{64948A94AC781E72}" {
+              m_eDamageType KINETIC
+             }
+            }
+           }
+          }
+          m_aActions {
+           SCR_ScenarioFrameworkActionEndMission "{64948A94DB9425C0}" {
+            m_bOverrideGameOverType 1
+            m_eOverriddenGameOverType END4
+           }
+          }
+         }
+         SCR_ScenarioFrameworkActionAI "{64F495D95AF7A130}" {
+          m_aAIActions {
+           SCR_ScenarioFrameworkAIAddDummyPriorityAction "{64F495A676E4A351}" {
+            m_fPriority 129
+           }
+          }
+         }
+        }
+        m_sObjectToSpawn "{D4AE2FA6F36DBC02}Prefabs/Scenarios/SP02/SP02_COPILOT.et"
+        m_bCanBeGarbageCollected 0
+        m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+        m_fPerceptionFactor 100
+       }
+      }
+      coords -8.825 0 0.684
+      scale 3.197
+     }
+     GUNNER_02_2 {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_aActivationActions {
+         SCR_ScenarioFrameworkActionOnDamage "{64948A83F22E2E36}" {
+          m_aDamageContextConditions {
+           SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{64948A94B94B696C}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetArrayOfPlayers "{68E33995B15EEEA2}" {
+             }
+            }
+           }
+           SCR_ScenarioFrameworkDamageContextConditionDamageType "{64948A94AAAC3FE2}" {
+            m_aAcceptedDamageTypes {
+             SCR_ScenarioFrameworkDamageContextEnumType "{64948A94AC781E72}" {
+              m_eDamageType KINETIC
+             }
+            }
+           }
+          }
+          m_aActions {
+           SCR_ScenarioFrameworkActionEndMission "{64948A94DB9425C0}" {
+            m_bOverrideGameOverType 1
+            m_eOverriddenGameOverType END4
+           }
+          }
+         }
+         SCR_ScenarioFrameworkActionAI "{64F495D9497A1363}" {
+          m_aAIActions {
+           SCR_ScenarioFrameworkAIAddDummyPriorityAction "{68E3399CB9F9C077}" {
+            m_fPriority 129
+           }
+          }
+         }
+        }
+        m_sObjectToSpawn "{F46762C6DE4172D3}Prefabs/Scenarios/SP02/SP02_DoorGunner.et"
+        m_bCanBeGarbageCollected 0
+        m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+        m_eAISkill CYLON
+        m_fPerceptionFactor 100
+       }
+      }
+      coords -8.858 0 -0.934
+     }
+     GUNNER_01_2 {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_aActivationActions {
+         SCR_ScenarioFrameworkActionOnDamage "{64948A83EB251E46}" {
+          m_aDamageContextConditions {
+           SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{64948A94B94B696C}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetArrayOfPlayers "{68E33996F84C896B}" {
+             }
+            }
+           }
+           SCR_ScenarioFrameworkDamageContextConditionDamageType "{64948A94AAAC3FE2}" {
+            m_aAcceptedDamageTypes {
+             SCR_ScenarioFrameworkDamageContextEnumType "{64948A94AC781E72}" {
+              m_eDamageType KINETIC
+             }
+            }
+           }
+          }
+          m_aActions {
+           SCR_ScenarioFrameworkActionEndMission "{64948A94DB9425C0}" {
+            m_bOverrideGameOverType 1
+            m_eOverriddenGameOverType END4
+           }
+          }
+         }
+         SCR_ScenarioFrameworkActionAI "{64F495D94DC58F7F}" {
+          m_aAIActions {
+           SCR_ScenarioFrameworkAIAddDummyPriorityAction "{68E3399C6219AA07}" {
+            m_fPriority 129
+           }
+          }
+         }
+        }
+        m_sObjectToSpawn "{F46762C6DE4172D3}Prefabs/Scenarios/SP02/SP02_DoorGunner.et"
+        m_bCanBeGarbageCollected 0
+        m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+        m_eAISkill CYLON
+        m_fPerceptionFactor 100
+       }
+      }
+      coords -8.984 0 -2.463
+     }
+    }
+    GenericEntity HELICOPTER_SLOT_2 : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+     components {
+      SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+       m_aActivationActions {
+        SCR_ScenarioFrameworkCreateVariable "{64B692E94B31B4A9}" {
+         m_sVariableName "WinchesterCheck_2"
+         m_sVariableValue "0"
+        }
+        SCR_ScenarioFrameworkActionMoveIntoCompartment "{62BAF69F3FE6661B}" {
+         m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69F61B08555}" {
+          m_sLayerName "COPILOT_2"
+         }
+         m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69FB0F25C1F}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+         }
+         m_iCompartmentIndex 1
+        }
+        SCR_ScenarioFrameworkActionMoveIntoCompartment "{62BC8AA6C46338C3}" {
+         m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69F61B08555}" {
+          m_sLayerName "GUNNER_01_2"
+         }
+         m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69FB0F25C1F}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+         }
+         m_iCompartmentIndex 8
+        }
+        SCR_ScenarioFrameworkActionMoveIntoCompartment "{62BC8AA6F0F8A0C5}" {
+         m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69F61B08555}" {
+          m_sLayerName "GUNNER_02_2"
+         }
+         m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{62BAF69FB0F25C1F}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+         }
+         m_iCompartmentIndex 9
+        }
+        SCR_ScenarioFrameworkActionOnDamageStateChanged "{632881B97EF5D45E}" {
+         m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{632881BBA7EF7747}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+          m_sSlotName "RotorMain"
+         }
+         m_aAction {
+          SCR_ScenarioFrameworkActionEndMission "{632881BBCDAACE49}" {
+           m_iMaxNumberOfActivations 1
+           m_bOverrideGameOverType 1
+           m_eOverriddenGameOverType LOOSE
+          }
+         }
+         m_eActivationDamageState DESTROYED
+        }
+        SCR_ScenarioFrameworkActionOnDamageStateChanged "{630B0242C1D611DE}" {
+         m_iMaxNumberOfActivations 1
+         m_aAction {
+          SCR_ScenarioFrameworkActionEndMission "{630B0242C484011D}" {
+           m_iMaxNumberOfActivations 1
+           m_bOverrideGameOverType 1
+           m_eOverriddenGameOverType LOOSE
+          }
+         }
+         m_eActivationDamageState DESTROYED
+        }
+        SCR_ScenarioFrameworkActionOnDamageStateChanged "{646308D1CF49B62E}" {
+         m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{632881BBA7EF7747}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+          m_sSlotName "RotorTail"
+         }
+         m_aAction {
+          SCR_ScenarioFrameworkActionSpawnObjects "{646308D1F31B9234}" {
+           m_iMaxNumberOfActivations 1
+           m_aNameOfObjectsToSpawnOnActivation {
+            "EMERGENCY_LANDING"
+           }
+          }
+         }
+         m_eActivationDamageState DESTROYED
+        }
+        SCR_ScenarioFrameworkActionOnEngineStartedOrStop "{64A6B4C740E5B9FE}" {
+         m_iMaxNumberOfActivations 1
+         m_aActions {
+          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4C77BE34A61}" {
+           m_iMaxNumberOfActivations 1
+           m_sSequenceName "TAKEOFF"
+           m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EFB33A201D6}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65069EFB190A9F88}" {
+              m_sLayerName "COPILOT_2"
+             }
+             SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E33997AF513CD5}" {
+              m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E33997022D6A26}" {
+               m_sLayerName "COPILOT_2"
+              }
+             }
+            }
+           }
+           m_PlayerGetter SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E339974BDCE6FC}" {
+            m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E339977F949852}" {
+             m_sLayerName "COPILOT_2"
+            }
+           }
+           m_bPlayImmediately 0
+           m_aActions {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{64B4AE5C427FB89D}" {
+             m_iMaxNumberOfActivations 1
+             m_iDelayInSeconds 3
+             m_iDelayInSecondsMax 7
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B4AE5C74701D4F}" {
+               m_iMaxNumberOfActivations 1
+               m_sLineName "TAKEOFF_GUNNER"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65069EECD4BD054B}" {
+                m_sLayerName "GUNNER_01_2"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E339975770AADE}" {
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkOnWeaponAmmoCountChangedAction "{64B692F8A694B7E2}" {
+         m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692F8C146BB12}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+          m_sSlotName "M260CarrierVirtual"
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{64B692FB2F4F20C8}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkWeaponAmmoCondition "{64B692E767C97825}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692E79A94C93C}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+              m_sSlotName "M260CarrierVirtual"
+             }
+             m_eComparisonOperator LESS_OR_EQUAL
+            }
+            SCR_ScenarioFrameworkVariableValueCondition "{64B692E9660D2DDC}" {
+             m_sVariableName "WinchesterCheck_2"
+             m_sVariableValueToCheck "0"
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkSetVariable "{64B692E9613747FE}" {
+             m_sVariableName "WinchesterCheck_2"
+             m_sVariableValue "1"
+            }
+            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64B692E65368E473}" {
+             m_sSequenceName "HELICOPTER_AMMO_OUT"
+             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{650E84F2CE8E68DD}" {
+              m_aGetters {
+               SCR_ScenarioFrameworkGetSpawnedEntity "{650E84F2C0C8F2CE}" {
+                m_sLayerName "COPILOT_2"
+               }
+               SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E33997AF513CD6}" {
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E33997022D6A27}" {
+                 m_sLayerName "COPILOT_2"
+                }
+               }
+              }
+             }
+             m_PlayerGetter SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E339974BDCE6FD}" {
+              m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E339977F949853}" {
+               m_sLayerName "COPILOT_2"
+              }
+             }
+             m_bPlayImmediately 0
+            }
+            SCR_ScenarioFrameworkActionWaitAndExecute "{64B692E97C3350F5}" {
+             m_iDelayInSeconds 10
+             m_aActions {
+              SCR_ScenarioFrameworkSetVariable "{64B692E9741C3D12}" {
+               m_sVariableName "WinchesterCheck_2"
+               m_sVariableValue "0"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkOnWeaponAmmoCountChangedAction "{64B692E8754E21CD}" {
+         m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692F8C146BB12}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+          m_sSlotName "GunnerLeft"
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{64B692FB2F4F20C8}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkWeaponAmmoCondition "{64B692E767C97825}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692E79A94C93C}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+              m_sSlotName "GunnerLeft"
+             }
+             m_eComparisonOperator LESS_OR_EQUAL
+            }
+            SCR_ScenarioFrameworkItemInStorageCondition "{64B69299FAB68A34}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{64B69294818274C8}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+             }
+             m_aPrefabResources {
+              "{423D78F865E8AF8A}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_2Ball_1Tracer.et"
+              "{3D9AD4314FE34F5B}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Ball.et"
+              "{FCC7EBA557AB0E9E}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Base.et"
+              "{F7D5504B665E1375}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Tracer.et"
+             }
+             m_bNegation 1
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B692EFA61C3AAC}" {
+             m_iMaxNumberOfActivations 1
+             m_sLineName "AMMO_OUT_LEFTGUNNER"
+             m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65069EEDB5B518E9}" {
+              m_sLayerName "GUNNER_01_2"
+             }
+             m_PlayerGetter SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E339974BDCE6FE}" {
+              m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E339977F949854}" {
+               m_sLayerName "GUNNER_01_2"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkOnWeaponAmmoCountChangedAction "{64B692E88EC3377F}" {
+         m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692F8C146BB12}" {
+          m_sLayerName "HELICOPTER_SLOT_2"
+          m_sSlotName "GunnerRight"
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{64B692FB2F4F20C8}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkWeaponAmmoCondition "{64B692E767C97825}" {
+             m_Getter SCR_ScenarioFrameworkGetEntityFromSlotManager "{64B692E79A94C93C}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+              m_sSlotName "GunnerRight"
+             }
+             m_eComparisonOperator LESS_OR_EQUAL
+            }
+            SCR_ScenarioFrameworkItemInStorageCondition "{64B692948A7F4423}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{64B69294818274C8}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+             }
+             m_aPrefabResources {
+              "{423D78F865E8AF8A}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_2Ball_1Tracer.et"
+              "{3D9AD4314FE34F5B}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Ball.et"
+              "{FCC7EBA557AB0E9E}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Base.et"
+              "{F7D5504B665E1375}Prefabs/Weapons/Magazines/Box_762x51_M60_500rnd_Tracer.et"
+             }
+             m_bNegation 1
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B692EFB3E8BB8D}" {
+             m_sLineName "AMMO_OUT_RIGHTGUNNER"
+             m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65069EEDA623DAF6}" {
+              m_sLayerName "GUNNER_02_2"
+             }
+             m_PlayerGetter SCR_ScenarioFrameworkGetClosestPlayerEntity "{68E339974BDCE6FF}" {
+              m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{68E339977F949855}" {
+               m_sLayerName "GUNNER_02_2"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{6552BC0BEF507310}" {
+         m_iDelayInSeconds 1
+         m_bLooped 1
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{6552BC0BE66A4E55}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkEntityDistanceCondition "{6552BC0A1DFA5308}" {
+             m_GetterA SCR_ScenarioFrameworkGetEntityByName "{6552BC09DF2FAC5F}" {
+              m_sEntityName "HELICOPTER_SLOT_2"
+             }
+             m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{6552BC0A0B9F44CD}" {
+              m_sLayerName "HELICOPTER_SLOT_2"
+             }
+             m_fMinDistance 3000
+             m_fMaxDistance -1
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionShowHint "{6552BC0A3A24BF58}" {
+             m_iMaxNumberOfActivations 1
+             m_sTitle "#AR-SP02_Hint_Commanding_Title"
+             m_sText "#AR-SP02_Hint_Commanding_Text"
+             m_sActionName "OpenCommandMenu"
+             m_sActionText "#AR-Keybind_CommandMenu"
+            }
+           }
+          }
+         }
+        }
+       }
+       m_sObjectToSpawn "{CB6215B3B44EA463}Prefabs/Vehicles/Helicopters/UH1H/SP02_GUNSHIP.et"
+       m_sID "PLAYER_HELICOPTER_2"
+       m_bCanBeGarbageCollected 0
+      }
+     }
+     coords -19.983 0 0
+     angles 0 90 0
+    }
+   }
+  }
+ }
+}

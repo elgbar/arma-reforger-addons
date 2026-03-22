@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{80A32C91B0B538D6}worlds/SP/SP02/SP02_AirSupportAllObjectivesMP.ent"
+ Configurations {
+  ENTResourceClass PC {
+  }
+  ENTResourceClass XBOX_ONE : PC {
+  }
+  ENTResourceClass XBOX_SERIES : PC {
+  }
+  ENTResourceClass PS4 : PC {
+  }
+  ENTResourceClass PS5 : PC {
+  }
+  ENTResourceClass HEADLESS : PC {
+  }
+ }
+}
