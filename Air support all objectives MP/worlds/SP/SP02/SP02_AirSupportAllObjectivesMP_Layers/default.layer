@@ -52,7 +52,7 @@ SCR_FactionManager FactionManager_USxUSSR : "{589540B35EBA8CDC}Prefabs/MP/Manage
 RadioManagerEntity RadioManager : "{B8E09FAB91C4ECCD}Prefabs/Systems/Radio/RadioManager.et" {
  coords 10167.286 2.531 1514.795
 }
-SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{3A72B4B1D7D64AE6}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
+SCR_BaseGameMode GameModeSF : "{ECEEDB2D3737204B}Prefabs/Systems/ScenarioFramework/GameModeSF.et" {
  components {
   SCR_CommandingManagerComponent "{6552BC2204B9255A}" {
    m_sCommandsConfigPath "{8C24BFC2B5F1249A}Configs/Commanding/SP02_Commands.conf"
@@ -274,7 +274,7 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{3A72B4B1D7D64AE6}Prefabs/Systems/S
    Enabled 0
   }
  }
- coords 10167.266 2.531 1512.782
+ coords 10166.547 2.531 1512.861
 }
 ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
  coords 10167.286 2.531 1516.795
