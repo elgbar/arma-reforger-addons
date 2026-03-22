@@ -4194,7 +4194,7 @@ $grp DecalEntity : "{28DBB1C4928B9FB6}Prefabs/Decals/Dirt/Decal_Dirt_Tracks_03.e
    Hierarchy "{56E0B29FDE2E295F}" {
    }
   }
-  coords 7484.895 0.539 6704.063
+  coords 7487.239 0.724 6704.674
   angles -90 180 157.496
   scale 5
   FarPlane 1.5
@@ -4205,7 +4205,7 @@ $grp DecalEntity : "{28DBB1C4928B9FB6}Prefabs/Decals/Dirt/Decal_Dirt_Tracks_03.e
    Hierarchy "{56E0B29FDE2E295F}" {
    }
   }
-  coords 7487.239 0.724 6704.674
+  coords 7484.895 0.539 6704.063
   angles -90 180 157.496
   scale 5
   FarPlane 1.5
@@ -6481,42 +6481,6 @@ $grp GenericEntity : "{77D49455528ED5E6}Prefabs/Props/Military/MilitaryCrates/Sh
 }
 $grp GenericEntity : "{77F90F896D5145C8}Prefabs/Compositions/Slotted/SlotFlatSmall/LivingArea_S_US_01.et" {
  {
-  coords 5186.467 28.094 10006.266
-  angles -0.165 -108.927 0.001
-  {
-   GenericEntity {
-    ID "5D088D365E56BF25"
-    coords -3.281 0.163 0.608
-    angles 0 -25.922 0
-   }
-   GenericEntity {
-    ID "5D088D365E56BF55"
-    {
-     DecalEntity {
-      ID "56E0B29E01E2AC90"
-      coords 0 0.005 0
-      angles -89.98 -23.934 23.326
-     }
-    }
-   }
-   GenericEntity {
-    ID "5D088D365E56BF0D"
-    coords -3.732 -0.02 1.961
-    angles -1.842 178.398 0.633
-   }
-   GenericEntity {
-    ID "5D088D365E56BF1C"
-    coords -1.884 0.097 5.357
-    angles -0.652 -114.564 -2.065
-   }
-   GenericEntity {
-    ID "5D088D365E56BF32"
-    coords 1.996 0.104 5.961
-    angles 0.825 -92.418 -1.151
-   }
-  }
- }
- {
   coords 3837.12 11.864 8499.465
   angles -1.687 -93.201 1.886
   {
@@ -6552,6 +6516,42 @@ $grp GenericEntity : "{77F90F896D5145C8}Prefabs/Compositions/Slotted/SlotFlatSma
       Enabled 0
      }
     }
+   }
+  }
+ }
+ {
+  coords 5186.467 28.094 10006.266
+  angles -0.165 -108.927 0.001
+  {
+   GenericEntity {
+    ID "5D088D365E56BF25"
+    coords -3.281 0.163 0.608
+    angles 0 -25.922 0
+   }
+   GenericEntity {
+    ID "5D088D365E56BF55"
+    {
+     DecalEntity {
+      ID "56E0B29E01E2AC90"
+      coords 0 0.005 0
+      angles -89.98 -23.934 23.326
+     }
+    }
+   }
+   GenericEntity {
+    ID "5D088D365E56BF0D"
+    coords -3.732 -0.02 1.961
+    angles -1.842 178.398 0.633
+   }
+   GenericEntity {
+    ID "5D088D365E56BF1C"
+    coords -1.884 0.097 5.357
+    angles -0.652 -114.564 -2.065
+   }
+   GenericEntity {
+    ID "5D088D365E56BF32"
+    coords 1.996 0.104 5.961
+    angles 0.825 -92.418 -1.151
    }
   }
  }
