@@ -32800,6 +32800,15 @@ GenericEntity : "{CF84120477F3A54E}Prefabs/Compositions/Misc/SubCompositions/Fur
 }
 MusicManager : "{CF8E5350439E5880}Prefabs/Sounds/Music/MusicManager_SP02.et" {
  coords 10169.807 2.531 1514.615
+ "Time between music" 480
+ Music {
+  SCR_LocationMusic "{65E2A741F01A5301}" {
+   Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
+   Priority 10
+   "Time between repeats" 480
+   Categories 0x1 0
+  }
+ }
 }
 $grp GenericEntity : "{CFFEB23FBEA00322}Prefabs/Props/Military/Sandbags/Sandbag_01_short_burlap.et" {
  {
