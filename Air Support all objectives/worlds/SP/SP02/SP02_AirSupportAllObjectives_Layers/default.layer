@@ -2614,6 +2614,48 @@ $grp ParticleEffectEntity {
   EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
  }
 }
+$grp SCR_PrefabDeleterEntity {
+ {
+  coords 11944.8 19.359 1907
+  m_fRadius 3
+  m_bDeleteRootEntities 0
+  m_bUsePrefabsListAsProtectedList 0
+  m_aPrefabsList {
+   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
+   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
+  }
+ }
+ {
+  coords 11945.75 19.055 1917
+  m_fRadius 3
+  m_bDeleteRootEntities 0
+  m_bUsePrefabsListAsProtectedList 0
+  m_aPrefabsList {
+   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
+   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
+  }
+ }
+ {
+  coords 11949.85 18.539 1929.85
+  m_fRadius 5
+  m_bDeleteRootEntities 0
+  m_bUsePrefabsListAsProtectedList 0
+  m_aPrefabsList {
+   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
+   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
+  }
+ }
+ {
+  coords 11965.75 16.019 1949.35
+  m_fRadius 5
+  m_bDeleteRootEntities 0
+  m_bUsePrefabsListAsProtectedList 0
+  m_aPrefabsList {
+   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
+   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
+  }
+ }
+}
 $grp SCR_DoorOpenerEntity {
  {
   coords 4956.9 28.389 11849.105
@@ -18517,6 +18559,722 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    }
   }
  }
+ FARPArea4 {
+  coords 11924.26 19.871 1895.66
+  {
+   GenericEntity FARP_LANCRE : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_eActivationType ON_TRIGGER_ACTIVATION
+     }
+    }
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      FARP4Mat01 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords 2.433 -0.077 3.449
+       angles -0.775 134.138 -1.188
+      }
+      FARP4Mat02 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords 1.43 -0.06 4.343
+       angles -0.259 134.147 -1.392
+      }
+      FARP4Mat03 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords 3.628 -0.093 2.562
+       angles -0.324 134.165 -1.509
+      }
+      FARP4Mat04 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords -0.759 -0.02 4.951
+       angles -0.742 134.136 -0.679
+      }
+      FARP4Mat05 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords -4.661 0.042 0.924
+       angles -0.643 134.081 -0.623
+      }
+      FARP4Mat06 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords 4.159 -0.064 0.198
+       angles 0.08 134.17 -1.346
+      }
+      FARP4Mat07 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1E9C77D99D7F8A15}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_short.et"
+        }
+       }
+       coords 0.253 0.004 -3.834
+       angles -0.015 134.151 -0.154
+      }
+      FARP4Mat08 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -1.161 0.012 -2.281
+       angles -0.018 134.954 -0.532
+      }
+      FARP4Mat09 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 1.547 -0.031 0.444
+       angles -0.297 134.945 -0.984
+      }
+      FARP4Mat10 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 1.793 -0.049 1.716
+       angles -0.137 134.958 -1.211
+      }
+      FARP4Mat11 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -0.911 0.004 -1.01
+       angles -0.055 134.96 -0.226
+      }
+      FARP4Mat12 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 0.324 -0.023 1.351
+       angles -0.033 134.962 -1.055
+      }
+      FARP4Mat13 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -2.389 0.012 -1.372
+       angles -0.14 134.979 -0.448
+      }
+      FARP4Mat14 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 0.436 -0.034 2.458
+       angles -0.313 134.965 -0.861
+      }
+      FARP4Mat15 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -2.273 0.009 -0.267
+       angles -0.263 134.979 -0.392
+      }
+      FARP4Mat16 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -0.7 -0.018 2.214
+       angles -0.344 134.961 -0.728
+      }
+      FARP4Mat17 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -3.403 0.022 -0.512
+       angles -0.58 134.991 -0.616
+      }
+      FARP4Mat18 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -0.693 -0.02 3.142
+       angles -0.546 134.961 -0.659
+      }
+      FARP4Mat19 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -3.401 0.022 0.418
+       angles -0.608 134.991 -0.625
+      }
+      FARP4Mat20 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -4.229 0.035 0.466
+       angles -0.633 134.984 -0.633
+      }
+      FARP4Mat21 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -1.523 -0.007 3.188
+       angles -0.633 134.957 -0.633
+      }
+      FARP4Mat22 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -0.276 0.003 -2.378
+       angles -0.381 135.015 -0.585
+      }
+      FARP4Mat23 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 2.431 -0.043 0.345
+       angles -0.274 134.951 -0.959
+      }
+      FARP4Mat24 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -0.272 0.006 -3.268
+       angles -0.355 135.035 -0.544
+      }
+      FARP4Mat25 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 2.432 -0.037 -0.544
+       angles -0.181 134.958 -0.701
+      }
+      FARP4Mat26 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords -2.762 0.012 2.918
+       angles -0.634 134.883 -0.632
+      }
+      FARP4Mat27 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{CABCA96DA5450B05}Prefabs/Structures/Military/Camps/AirfieldMatting_01/AirfieldMatting_US_01_long.et"
+        }
+       }
+       coords 2.153 -0.022 -1.839
+       angles 0.235 135.037 -0.631
+      }
+      FARP4Light1 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords -6.668 0.073 0.191
+       angles 0.633 -135 -0.633
+      }
+      FARP4Light2 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords 0.198 -0.048 6.307
+       angles 2.251 -135 -0.891
+      }
+      FARP4Light3 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords 5.777 -0.084 0.007
+       angles 1.059 -135 0.465
+      }
+      FARP4Light4 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords -1.089 0.021 -6.109
+       angles 0.778 -135 -0.161
+      }
+      FARP4Light5 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords 5.89 -0.183 5.89
+       angles 0.145 -135 0.095
+      }
+      FARP4Light6 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords 8.535 -0.226 8.535
+       angles 2.542 -135 -0.868
+      }
+      FARP4Light7 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortable_01/RunwayLightPortable_01_red.et"
+        }
+       }
+       coords 11.172 -0.366 11.172
+       angles 1.812 -135 -0.517
+      }
+      FARP4Repair {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4026}" {
+          }
+         }
+         m_sObjectToSpawn "{7BDAD0F4A6195C01}PrefabsEditable/SupportStationSystems/E_SupportStationSystem_Repair_Helipad_BoundingBox.et"
+        }
+       }
+       coords 0 0 0
+       angles -0.309 135 -0.593
+      }
+      FARP4Rockets {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4027}" {
+          }
+         }
+         m_sObjectToSpawn "{9BCB06640CF586C1}Prefabs/Props/Military/Compositions/US/HeliWeapons_ArsenalBox_US.et"
+        }
+       }
+       coords -8.089 0.095 -4.073
+       angles 0.641 -45.7 0.625
+      }
+      FARP4Fuel1 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{1693A2CCA4BFD922}Prefabs/Props/Military/Compositions/US/FuelService_US_Large.et"
+        }
+       }
+       coords 5.883 0.006 -7.396
+       angles -0.563 -44.1 -0.092
+      }
+      FARP4Fuel2 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{9F35A268E0DD98A4}Prefabs/Props/Military/Fuel/MobileWaterTank_US_01_fuel.et"
+        }
+       }
+       coords 8.443 0.049 -7.891
+       angles 1.064 138 0.017
+      }
+      FARP4Fuel3 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_01.et"
+        }
+       }
+       coords 10.076 0.015 -5.834
+       angles 1.352 120.6 -0.887
+      }
+      FARP4Fuel4 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_01.et"
+        }
+       }
+       coords 6.696 0.043 -9.171
+       angles 1.208 136.7 0.068
+      }
+      FARP4Fuel5 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{8F35193420ED2085}Prefabs/Structures/Infrastructure/Piping/DieselPipe_01_hose_V1.et"
+        }
+       }
+       coords 7.524 0.004 -5.643
+       angles 0.657 136.3 -0.54
+      }
+      FARP4Fuel6 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{E3612DD49C29AFAB}Prefabs/Structures/Infrastructure/Piping/DieselPipe_01_hose_V2.et"
+        }
+       }
+       coords 8.195 0.031 -7.078
+       angles -1.196 -44 0.288
+      }
+      FARP4Net {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{70F4AEC6D6641173}Prefabs/Structures/Military/CamoNets/US/CamoNet_Small_US.et"
+        }
+       }
+       coords -0.26 0.207 -26.66
+       angles -1.041 0 -0.758
+      }
+      FARP4Supply1 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4028}" {
+          }
+         }
+         m_sObjectToSpawn "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_VehicleGadget_US.et"
+        }
+       }
+       coords 2.219 0.763 -25.004
+       angles 0 3.5 0
+      }
+      FARP4Supply2 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{6B961D615D79D6B6}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V3.et"
+        }
+       }
+       coords 1.917 0.256 -27.719
+       angles 0 -82 0
+      }
+      FARP4Supply3 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{6B961D615D79D6B6}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V3.et"
+        }
+       }
+       coords 0.65 0.247 -27.94
+       angles 0 11 0
+      }
+      FARP4Supply4 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4029}" {
+          }
+         }
+         m_sObjectToSpawn "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et"
+        }
+       }
+       coords 2.473 0.803 -26.553
+       angles 0 113.607 0
+      }
+      FARP4Supply5 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{B33E74A024F0C8EA}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V5.et"
+        }
+       }
+       coords -2.445 0.144 -24.978
+       angles 0 131.901 0
+      }
+      FARP4Supply6 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A402A}" {
+          }
+         }
+         m_sObjectToSpawn "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et"
+        }
+       }
+       coords -2.348 0.435 -25.109
+       angles 0 133.353 0
+      }
+      FARP4Supply7 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
+        }
+       }
+       coords 2.211 0.194 -25.224
+       angles 0 2 0
+      }
+      FARP4Supply8 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
+        }
+       }
+       coords 2.269 0.216 -26.47
+       angles 0 112.107 0
+      }
+      FARP4Supply9 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
+        }
+       }
+       coords -3.729 0.168 -28.678
+       angles 0 -29.528 0
+      }
+      FARP4Dirt01 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords -2 0.304 0.5
+       angles 0 -180 0
+      }
+      FARP4Dirt02 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 1.3 0.252 2.1
+       angles 0 0 0
+      }
+      FARP4Dirt03 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 3 0.258 -0.2
+       angles 0 -180 0
+      }
+      FARP4Dirt04 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 0.3 0.297 -2.1
+       angles 0 0 0
+      }
+      FARP4Dirt05 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords -2.7 0.311 3.3
+       angles 0 -180 0
+      }
+      FARP4Dirt06 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords -6.668 0.373 0.191
+       angles 0 0 0
+      }
+      FARP4Dirt07 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 0.198 0.252 6.307
+       angles 0 -180 0
+      }
+      FARP4Dirt08 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 5.777 0.216 0.007
+       angles 0 0 0
+      }
+      FARP4Dirt09 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords -1.089 0.321 -6.109
+       angles 0 -180 0
+      }
+      FARP4Dirt10 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 5.89 0.117 5.89
+       angles 0 0 0
+      }
+      FARP4Dirt11 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 8.535 0.074 8.535
+       angles 0 -180 0
+      }
+      FARP4Dirt12 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 11.172 -0.066 11.172
+       angles 0 0 0
+      }
+      FARP4Dirt13 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords 0.74 0.496 -25.86
+       angles 0 -180 0
+      }
+      FARP4Dirt14 {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{894A1AFDCB71CD0D}Prefabs/Compositions/Misc/CustomEntities/CompositionDecals/CompositionDecal_Dirt_Patch_02.et"
+        }
+       }
+       coords -1.86 0.498 -27.66
+       angles 0 0 0
+      }
+     }
+     GenericEntity FARP4SlotTrigger : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+      components {
+       SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+          m_fAreaRadius 30
+          m_aPrefabFilter {
+           SCR_ScenarioFrameworkPrefabFilter "{65E2A741F01A402B}" {
+            m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
+            m_bIncludeChildren 1
+           }
+          }
+          m_bOnce 1
+          m_aEntityEnteredActions {
+           SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A402C}" {
+            m_iMaxNumberOfActivations 1
+            m_sLineName "AMMO_RELOADING"
+            m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A402D}" {
+             m_sLayerName "COPILOT"
+            }
+            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A402E}" {
+            }
+           }
+          }
+          m_aEntityLeftActions {
+           SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A402F}" {
+            m_iMaxNumberOfActivations 1
+            m_sSequenceName "LEAVING_FARP"
+            m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4030}" {
+             m_aGetters {
+              SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4031}" {
+               m_sLayerName "COPILOT"
+              }
+              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4032}" {
+              }
+             }
+            }
+            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4033}" {
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
+     GenericEntity FARP4AIDefense : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      components {
+       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+        m_sObjectToSpawn "{84E5BBAB25EA23E5}Prefabs/Groups/BLUFOR/Group_US_FireTeam.et"
+        m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A4034}" {
+         m_aLayerName {
+          "FARP4SlotDefendWaypoint"
+         }
+        }
+       }
+      }
+      coords -33.26 0.442 1.34
+      angles 0 -100 0
+     }
+     GenericEntity FARP4SlotDefendWaypoint : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_iDynamicDespawnRange 601
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{65E2A741F01A4035}" {
+         m_fCompletionRadius 18
+        }
+       }
+      }
+      coords -33.26 0.629 6.34
+     }
+     GenericEntity FARP_LANCRE_MARKER : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
+      components {
+       SCR_ScenarioFrameworkSlotMarker "{5EA2BD9901E5E82E}" {
+        m_MapMarkerType SCR_ScenarioFrameworkMarkerMilitary "{65E2A741F01A4036}" {
+         m_sMapMarkerText "#AR-SP02_Marker_FARP"
+         m_eMapMarkerDimension INSTALLATION
+         m_eMapMarkerType1Modifier MAINTENANCE
+         m_eMapMarkerType2Modifier AIRBORNE
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+  }
+ }
  Montignac_US_Presence_Area {
   coords 4783.766 164.879 7088.498
   {
@@ -19985,7 +20743,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    $grp SCR_ScenarioFrameworkLogicCounter : "{6C1792C71DCAFD55}Prefabs/Systems/ScenarioFramework/Components/Logic/LogicCounter.et" {
     TASK_FINISHED_COUNTER {
      coords 53.718 2.365 -1199.613
-     m_iCountTo 19
+     m_iCountTo 20
      m_aOnIncreaseActions {
       SCR_ScenarioFrameworkActionCompareCounterAndExecute "{646A95730927C16F}" {
        m_eComparisonOperator EQUAL
@@ -20000,7 +20758,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
       SCR_ScenarioFrameworkActionCompareCounterAndExecute "{646A9573ACA59B8E}" {
        m_eComparisonOperator EQUAL
-       m_iValue 19
+       m_iValue 20
        m_sCounterName "TASK_FINISHED_COUNTER"
        m_aActions {
         SCR_ScenarioFrameworkActionSetMissionEndScreen "{646AC7644523C90D}" {
@@ -20036,7 +20794,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
       }
      }
-     m_iCountTo 19
+     m_iCountTo 20
     }
    }
   }
@@ -24548,8 +25306,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       m_sTaskTitle "Supply FIA South"
-       m_sTaskDescription "Pick up supplies from our base and deliver them to an FIA partisan group in the southern part of the island near Saint Pierre. They will mark their position with purple smoke grenades."
+       m_sTaskTitle "Supply FIA Lancre"
+       m_sTaskDescription "Pick up supplies from our base and deliver them to an FIA partisan group near Lancre, on the southeast coast. They will mark their position with purple smoke grenades."
        m_eTypeOfTask DELIVER
        m_eTaskUIVisibility LIST_ONLY
        m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
@@ -24581,11 +25339,65 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ECEB85252AD}" {
          }
         }
+        SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A4018}" {
+         m_iMaxNumberOfActivations 1
+         m_aNameOfObjectsToSpawnOnActivation {
+          "HILLS_SUPPLY_CASTLE"
+         }
+        }
+        ASAO_ScenarioFrameworkActionWaitUntilAway "{65E2A741F01A401F}" {
+         m_iMaxNumberOfActivations 1
+         m_Place SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A4020}" {
+          m_sLayerBaseName "HILLS_SUPPLY_B"
+         }
+         m_Watched SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4021}" {
+          m_aGetters {
+           SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4022}" {
+           }
+           SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4023}" {
+            m_sLayerName "HELICOPTER_SLOT"
+           }
+          }
+         }
+         m_fDistance 750
+         m_aActions {
+          ASAO_ScenarioFrameworkActionWaitUntilAway "{65E2A741F01A401A}" {
+           m_iMaxNumberOfActivations 1
+           m_Place SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A401B}" {
+            m_sLayerBaseName "FARP_LANCRE"
+           }
+           m_Watched SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A401C}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A401D}" {
+             }
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A401E}" {
+              m_sLayerName "HELICOPTER_SLOT"
+             }
+            }
+           }
+           m_fDistance 750
+           m_aActions {
+            SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A4019}" {
+             m_iMaxNumberOfActivations 1
+             m_aNameOfObjectsToSpawnOnActivation {
+              "FARP_LANCRE"
+             }
+            }
+           }
+          }
+         }
+        }
        }
        m_aActionsOnFailed {
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8AD6AE6CC}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
+        }
+        SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A4017}" {
+         m_iMaxNumberOfActivations 1
+         m_aNameOfObjectsToSpawnOnActivation {
+          "HILLS_SUPPLY_CASTLE"
+         }
         }
        }
        m_aActionsOnCancelled {
@@ -24606,472 +25418,558 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        coords 0 0 0
        {
-        $grp GenericEntity : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
-         HILLS_SUPPLY_A {
-          components {
-           SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
-            m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
-            m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
-            m_eTaskUIVisibility NONE
-            m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
-            m_sTaskIconName "Icon_M_Task_Unload"
-            m_eTaskNotificationSettings 14
-            m_bIsSubtask 1
-            m_aTriggerActionsOnFinish {
-             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA22350F52DE5}" {
-              m_iDelayInSeconds 60
-              m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-                m_iMaxNumberOfActivations 1
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                 m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
-                }
+        GenericEntity HILLS_SUPPLY_B : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+         components {
+          SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+           m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
+           m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+           m_eTaskUIVisibility NONE
+           m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+           m_sTaskIconName "Icon_M_Task_Unload"
+           m_eTaskNotificationSettings 14
+           m_bIsSubtask 1
+           m_aTriggerActionsOnFinish {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2237F93A542}" {
+             m_iDelayInSeconds 60
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+               m_iMaxNumberOfActivations 1
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
                }
               }
-             }
-            }
-            m_aActionsOnCancelled {
-             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223423B5341}" {
-              m_iDelayInSeconds 60
-              m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                 m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
-                }
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A4024}" {
+               m_iMaxNumberOfActivations 1
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4025}" {
+                m_sLayerName "SlotTrigger4"
                }
               }
              }
             }
            }
-          }
-          coords -239.172 143.977 -744.792
-          {
-           GenericEntity SlotTrigger5 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
-            components {
-             SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
-              m_aPlugins {
-               SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
-                m_fAreaRadius 50
-                m_aPrefabFilter {
-                 SCR_ScenarioFrameworkPrefabFilter "{648695FE58B50831}" {
-                  m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
-                  m_bIncludeChildren 1
-                 }
-                }
-                m_aCustomTriggerConditions {
-                 SCR_ScenarioFrameworkResourceCondition "{648695FE4D31C456}" {
-                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695E7D9271493}" {
-                   m_sLayerName "HELICOPTER_SLOT"
-                  }
-                  m_aRequiredResourceConditions {
-                   SCR_ScenarioFrameworkResourceConditionValue "{648695FE7ECC40D3}" {
-                    m_fTargetValue 200
-                    m_eComparisonOperator GREATER_OR_EQUAL
-                   }
-                  }
-                 }
-                 SCR_CustomTriggerConditionsAltitude "{648695FE7708A463}" {
-                  m_fAltitude 5
-                  m_eComparisonOperator LESS_OR_EQUAL
-                 }
-                }
-                m_fActivationCountdownTimer 15
-               }
-              }
-              m_aTriggerActions {
-               SCR_ScenarioFrameworkResourceComponentAction "{648695FE992736CA}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695FE9A33BFFF}" {
-                 m_sLayerName "HELICOPTER_SLOT"
-                }
-                m_aResourceComponentActions {
-                 SCR_ScenarioFrameworkResourceComponentActionTransfer "{648695FE92D32A77}" {
-                  m_TargetGetter SCR_ScenarioFrameworkGetEntityByName "{648695ED2161CE86}" {
-                   m_sEntityName "Castle_Supply"
-                  }
-                  m_fTransferAmount 200
-                 }
-                }
-               }
-              }
-             }
-            }
-            coords 0 0 0
-           }
-           GenericEntity HILLS_SUPPLY_A_FIA_UNITS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-            coords 0 0 0
-            {
-             $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-              SlotAI11 {
-               components {
-                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                 m_sObjectToSpawn "{58E47E5A4D599432}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_MG.et"
-                 m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-                }
-               }
-               coords 19.129 11.771 20.372
-               angles 0 -91.948 0
-              }
-              SlotAI16 {
-               components {
-                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                 m_sObjectToSpawn "{D25BC9815A9F9E8D}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_AT.et"
-                 m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-                }
-               }
-               coords 13.433 10.936 30.414
-               angles 0 -147.559 0
-              }
-              SlotAI17 {
-               components {
-                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                 m_sObjectToSpawn "{BF1E43FF39AA526B}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Scout.et"
-                 m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-                }
-               }
-               coords -23.934 11.391 35.883
-               angles 0 115.058 0
-              }
-              SlotAI18 {
-               components {
-                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                 m_sObjectToSpawn "{066644E57BA1E26E}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Sapper.et"
-                 m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-                }
-               }
-               coords -24.411 11.211 28.863
-               angles 0 139.242 0
-              }
-              SlotAI19 {
-               components {
-                SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                 m_sObjectToSpawn "{45A02CA25CBA9443}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Medic.et"
-                 m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-                }
-               }
-               coords 5.839 10.233 34.489
-               angles 0 -139.524 0
-              }
-             }
-            }
-           }
-           $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
-            HILLS_SUPPLY_A_SUPPLYAREA {
-             components {
-              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-               m_aActivationActions {
-                SCR_ScenarioFrameworkActionOnResourceConsumerChange "{62C2F31E1A09AAE6}" {
-                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62C2F31E16586250}" {
-                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA"
-                 }
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
-                   m_iMaxNumberOfActivations 1
-                   m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
-                    m_sLayerTaskName "HILLS_SUPPLY_A"
-                   }
-                  }
-                 }
-                 m_iActivationAmount 200
-                 m_eComparisonOperator GREATER_OR_EQUAL
-                }
-                SCR_ScenarioFrameworkActionOnResourceConsumerChange "{648ADBEF740E4A5A}" {
-                 m_Getter SCR_ScenarioFrameworkGetEntityByName "{648ADBEF651DB67F}" {
-                  m_sEntityName "Castle_Supply"
-                 }
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
-                   m_iMaxNumberOfActivations 1
-                   m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
-                    m_sLayerTaskName "HILLS_SUPPLY_A"
-                   }
-                  }
-                 }
-                 m_iActivationAmount 200
-                 m_eComparisonOperator GREATER_OR_EQUAL
-                }
-               }
-               m_sObjectToSpawn "{F6A14A8001A7864C}Prefabs/Scenarios/SP02/SupplyDropArea.et"
-              }
-             }
-             coords 0 0 0
-            }
-            HILLS_SUPPLY_A_SUPPLYAREA_SMOKE {
-             components {
-              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-               m_aActivationActions {
-                SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0ACC3F89DC9}" {
-                 m_iDelayInSeconds 1
-                 m_iDelayInSecondsMax 1
-                 m_bLooped 1
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionBasedOnConditions "{630C8DC074909383}" {
-                   m_aActivationConditions {
-                    SCR_ScenarioFrameworkEntityDistanceCondition "{630C8DC06B28EB33}" {
-                     m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
-                      m_sLayerName "HELICOPTER_SLOT"
-                     }
-                     m_GetterB SCR_ScenarioFrameworkGetLayerBase "{6322A3B9ABC50466}" {
-                      m_sLayerBaseName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
-                     }
-                     m_fMaxDistance 500
-                    }
-                   }
-                   m_aActions {
-                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A890368FA51559}" {
-                     m_iMaxNumberOfActivations 1
-                     m_sSequenceName "SUPPLY_RENDEZVOUS"
-                     m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED4CB917E97}" {
-                      m_aGetters {
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED4C10D5905}" {
-                        m_sLayerName "COPILOT"
-                       }
-                       SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                       }
-                      }
-                     }
-                     m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED4D67F5679}" {
-                     }
-                    }
-                   }
-                  }
-                 }
-                }
-                SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA222F613E911}" {
-                 m_iMaxNumberOfActivations 1
-                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
-                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
-                 }
-                }
-               }
-               m_sObjectToSpawn "{17CACC8BBC442C92}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet_Repeating.et"
-               m_bCanBeGarbageCollected 0
-              }
-             }
-             coords 0.24 0.279 2.455
-            }
-           }
-           GenericEntity SlotTask9 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
-            coords -1620.579 155.635 1958.422
-           }
-          }
-         }
-         HILLS_SUPPLY_B {
-          components {
-           SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
-            m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
-            m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
-            m_eTaskUIVisibility NONE
-            m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
-            m_sTaskIconName "Icon_M_Task_Unload"
-            m_eTaskNotificationSettings 14
-            m_bIsSubtask 1
-            m_aTriggerActionsOnFinish {
-             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2237F93A542}" {
-              m_iDelayInSeconds 60
-              m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-                m_iMaxNumberOfActivations 1
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                 m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
-                }
-               }
-              }
-             }
-            }
-            m_aActionsOnCancelled {
-             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223684A66AC}" {
-              m_iDelayInSeconds 60
-              m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                 m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
-                }
+           m_aActionsOnCancelled {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223684A66AC}" {
+             m_iDelayInSeconds 60
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
                }
               }
              }
             }
            }
           }
-          coords 2240.307 -22.218 357.798
-          {
-           GenericEntity SlotTrigger4 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
-            components {
-             SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
-              m_aPlugins {
-               SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
-                m_fAreaRadius 80
-                m_aPrefabFilter {
-                 SCR_ScenarioFrameworkPrefabFilter "{648695FE58B50831}" {
-                  m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
-                  m_bIncludeChildren 1
-                 }
-                }
-                m_aCustomTriggerConditions {
-                 SCR_ScenarioFrameworkResourceCondition "{648695FE4D31C456}" {
-                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695E7D9271493}" {
-                   m_sLayerName "HELICOPTER_SLOT"
-                  }
-                  m_aRequiredResourceConditions {
-                   SCR_ScenarioFrameworkResourceConditionValue "{648695FE7ECC40D3}" {
-                    m_fTargetValue 200
-                    m_eComparisonOperator GREATER_OR_EQUAL
-                   }
-                  }
-                 }
-                 SCR_CustomTriggerConditionsAltitude "{648695FE7708A463}" {
-                  m_fAltitude 5
-                  m_eComparisonOperator LESS_OR_EQUAL
-                 }
-                }
-                m_fActivationCountdownTimer 15
-               }
-              }
-              m_aTriggerActions {
-               SCR_ScenarioFrameworkResourceComponentAction "{648695FE992736CA}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695FE9A33BFFF}" {
-                 m_sLayerName "HELICOPTER_SLOT"
-                }
-                m_aResourceComponentActions {
-                 SCR_ScenarioFrameworkResourceComponentActionTransfer "{648695FE92D32A77}" {
-                  m_TargetGetter SCR_ScenarioFrameworkGetEntityByName "{648695ED2161CE86}" {
-                   m_sEntityName "Lancre_Supply"
-                  }
-                  m_fTransferAmount 200
-                 }
+         }
+         coords 2240.307 -22.218 357.798
+         {
+          GenericEntity SlotTrigger4 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+           components {
+            SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+             m_aPlugins {
+              SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+               m_fAreaRadius 80
+               m_aPrefabFilter {
+                SCR_ScenarioFrameworkPrefabFilter "{648695FE58B50831}" {
+                 m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
+                 m_bIncludeChildren 1
                 }
                }
+               m_aCustomTriggerConditions {
+                SCR_ScenarioFrameworkResourceCondition "{648695FE4D31C456}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695E7D9271493}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_aRequiredResourceConditions {
+                  SCR_ScenarioFrameworkResourceConditionValue "{648695FE7ECC40D3}" {
+                   m_fTargetValue 200
+                   m_eComparisonOperator GREATER_OR_EQUAL
+                  }
+                 }
+                }
+                SCR_CustomTriggerConditionsAltitude "{648695FE7708A463}" {
+                 m_fAltitude 5
+                 m_eComparisonOperator LESS_OR_EQUAL
+                }
+               }
+               m_fActivationCountdownTimer 15
               }
              }
-            }
-            coords 0 0 0
-           }
-           GenericEntity HILLS_SUPPLY_B_FIA : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-            coords 0 0 0
-            {
-             GenericEntity HILLS_SUPPLY_B_DEFENDERS : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-              components {
-               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-                m_sObjectToSpawn "{1BB20A4B3A53D0F5}Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et"
+             m_aTriggerActions {
+              SCR_ScenarioFrameworkResourceComponentAction "{648695FE992736CA}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695FE9A33BFFF}" {
+                m_sLayerName "HELICOPTER_SLOT"
                }
-              }
-              coords -26.184 0 -5.559
-              angles 0 85.073 0
-             }
-             GenericEntity HILLS_SUPPLY_B_CAR : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
-              components {
-               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-                m_sObjectToSpawn "{F7E9AA0C813EABDA}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et"
-               }
-              }
-              coords -30.78 -0.326 -5.58
-              angles 0 150.953 0
-             }
-            }
-           }
-           $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
-            HILLS_SUPPLY_B_SUPPLYAREA {
-             components {
-              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-               m_aActivationActions {
-                SCR_ScenarioFrameworkActionOnResourceConsumerChange "{630A92EF93D4AAB3}" {
-                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62C2F31E16586250}" {
-                  m_sLayerName "HILLS_SUPPLY_B_SUPPLYAREA"
-                 }
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
-                   m_iMaxNumberOfActivations 1
-                   m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
-                    m_sLayerTaskName "HILLS_SUPPLY_B"
-                   }
-                  }
-                 }
-                 m_iActivationAmount 200
-                 m_eComparisonOperator GREATER_OR_EQUAL
-                }
-                SCR_ScenarioFrameworkActionOnResourceConsumerChange "{648ADBEFB3A5D847}" {
-                 m_Getter SCR_ScenarioFrameworkGetEntityByName "{648ADBEFA20FE451}" {
+               m_aResourceComponentActions {
+                SCR_ScenarioFrameworkResourceComponentActionTransfer "{648695FE92D32A77}" {
+                 m_TargetGetter SCR_ScenarioFrameworkGetEntityByName "{648695ED2161CE86}" {
                   m_sEntityName "Lancre_Supply"
                  }
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
-                   m_iMaxNumberOfActivations 1
-                   m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
-                    m_sLayerTaskName "HILLS_SUPPLY_B"
-                   }
-                  }
-                 }
-                 m_iActivationAmount 200
-                 m_eComparisonOperator GREATER_OR_EQUAL
+                 m_fTransferAmount 200
                 }
                }
-               m_sObjectToSpawn "{F6A14A8001A7864C}Prefabs/Scenarios/SP02/SupplyDropArea.et"
               }
              }
-             coords 0 0 0
             }
-            HILLS_SUPPLY_B_SMOKE_FIA {
+           }
+           coords 0 0 0
+          }
+          GenericEntity HILLS_SUPPLY_B_FIA : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+           coords 0 0 0
+           {
+            GenericEntity HILLS_SUPPLY_B_DEFENDERS : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+             components {
+              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+               m_sObjectToSpawn "{1BB20A4B3A53D0F5}Prefabs/Groups/INDFOR/Group_FIA_LightFireTeam.et"
+              }
+             }
+             coords -26.184 0 -5.559
+             angles 0 85.073 0
+            }
+            GenericEntity HILLS_SUPPLY_B_CAR : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
              components {
               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-               m_aActivationActions {
-                SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0AD5A8058B8}" {
-                 m_iDelayInSeconds 1
-                 m_iDelayInSecondsMax 1
-                 m_bLooped 1
-                 m_aActions {
-                  SCR_ScenarioFrameworkActionBasedOnConditions "{630C8DC074909383}" {
-                   m_aActivationConditions {
-                    SCR_ScenarioFrameworkEntityDistanceCondition "{630C8DC06B28EB33}" {
-                     m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
-                      m_sLayerName "HELICOPTER_SLOT"
-                     }
-                     m_GetterB SCR_ScenarioFrameworkGetLayerBase "{6322A3B9ABC50466}" {
-                      m_sLayerBaseName "HILLS_SUPPLY_B_SMOKE_FIA"
-                     }
-                     m_fMaxDistance 500
+               m_sObjectToSpawn "{F7E9AA0C813EABDA}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_FIA.et"
+              }
+             }
+             coords -30.78 -0.326 -5.58
+             angles 0 150.953 0
+            }
+           }
+          }
+          $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+           HILLS_SUPPLY_B_SUPPLYAREA {
+            components {
+             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionOnResourceConsumerChange "{630A92EF93D4AAB3}" {
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62C2F31E16586250}" {
+                 m_sLayerName "HILLS_SUPPLY_B_SUPPLYAREA"
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
+                   m_sLayerTaskName "HILLS_SUPPLY_B"
+                  }
+                 }
+                }
+                m_iActivationAmount 200
+                m_eComparisonOperator GREATER_OR_EQUAL
+               }
+               SCR_ScenarioFrameworkActionOnResourceConsumerChange "{648ADBEFB3A5D847}" {
+                m_Getter SCR_ScenarioFrameworkGetEntityByName "{648ADBEFA20FE451}" {
+                 m_sEntityName "Lancre_Supply"
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
+                   m_sLayerTaskName "HILLS_SUPPLY_B"
+                  }
+                 }
+                }
+                m_iActivationAmount 200
+                m_eComparisonOperator GREATER_OR_EQUAL
+               }
+              }
+              m_sObjectToSpawn "{F6A14A8001A7864C}Prefabs/Scenarios/SP02/SupplyDropArea.et"
+             }
+            }
+            coords 0 0 0
+           }
+           HILLS_SUPPLY_B_SMOKE_FIA {
+            components {
+             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0AD5A8058B8}" {
+                m_iDelayInSeconds 1
+                m_iDelayInSecondsMax 1
+                m_bLooped 1
+                m_aActions {
+                 SCR_ScenarioFrameworkActionBasedOnConditions "{630C8DC074909383}" {
+                  m_aActivationConditions {
+                   SCR_ScenarioFrameworkEntityDistanceCondition "{630C8DC06B28EB33}" {
+                    m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
+                     m_sLayerName "HELICOPTER_SLOT"
                     }
+                    m_GetterB SCR_ScenarioFrameworkGetLayerBase "{6322A3B9ABC50466}" {
+                     m_sLayerBaseName "HILLS_SUPPLY_B_SMOKE_FIA"
+                    }
+                    m_fMaxDistance 500
                    }
-                   m_aActions {
-                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89036B7861F21}" {
-                     m_iMaxNumberOfActivations 1
-                     m_sSequenceName "SUPPLY_RENDEZVOUS"
-                     m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED521852426}" {
-                      m_aGetters {
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED4C10D5905}" {
-                        m_sLayerName "COPILOT"
-                       }
-                       SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                       }
+                  }
+                  m_aActions {
+                   SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89036B7861F21}" {
+                    m_iMaxNumberOfActivations 1
+                    m_sSequenceName "SUPPLY_RENDEZVOUS"
+                    m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED521852426}" {
+                     m_aGetters {
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED4C10D5905}" {
+                       m_sLayerName "COPILOT"
+                      }
+                      SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                       }
                      }
-                     m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED52323DC99}" {
-                     }
+                    }
+                    m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED52323DC99}" {
                     }
                    }
                   }
                  }
                 }
-                SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA2233A1E3504}" {
-                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
-                  m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
-                 }
+               }
+               SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA2233A1E3504}" {
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
+                 m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
                 }
                }
-               m_sObjectToSpawn "{17CACC8BBC442C92}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet_Repeating.et"
-               m_bCanBeGarbageCollected 0
               }
+              m_sObjectToSpawn "{17CACC8BBC442C92}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet_Repeating.et"
+              m_bCanBeGarbageCollected 0
              }
-             coords -5.779 0.656 -2.205
             }
+            coords -5.779 0.656 -2.205
            }
-           GenericEntity SlotTask10 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
-            coords -0.016 0.001 -0.022
-           }
+          }
+          GenericEntity SlotTask10 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
+           coords -0.016 0.001 -0.022
           }
          }
         }
        }
       }
       GenericEntity SlotTask32 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
+       coords 0 0 0
+      }
+     }
+    }
+    HILLS_SUPPLY_CASTLE {
+     components {
+      SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+       m_eActivationType ON_TRIGGER_ACTIVATION
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionSetParentTask "{65E2A741F01A400B}" {
+         m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A400C}" {
+          m_sLayerBaseName "SUPPLY_LOAD_3"
+         }
+         m_sParentTaskLayerName "HILLS_SUPPLY_CASTLE"
+        }
+        SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A400D}" {
+         m_aNameOfObjectsToSpawnOnActivation {
+          "SUPPLY_LOAD_3"
+         }
+        }
+       }
+       m_sTaskTitle "Supply FIA Castle"
+       m_sTaskDescription "Pick up supplies from our base and deliver them to an FIA partisan group at Montfort Castle, near Saint Pierre. They will mark their position with purple smoke grenades."
+       m_eTypeOfTask DELIVER
+       m_eTaskUIVisibility LIST_ONLY
+       m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+       m_sTaskIconName "Icon_M_Task_Ressupply"
+       m_bTaskFunctionsOnItsOwn 0
+       m_bPlaceMarkerOnSubjectSlot 1
+       m_eTaskNotificationSettings 12
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A400E}" {
+         m_iMaxNumberOfActivations 1
+         m_sCounterName "TASK_PROGRESS_COUNTER"
+        }
+        SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A400F}" {
+         m_iMaxNumberOfActivations 1
+         m_sCounterName "TASK_FINISHED_COUNTER"
+        }
+        SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A4010}" {
+         m_iMaxNumberOfActivations 1
+         m_sSequenceName "SUPPLY_LEAVING"
+         m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4011}" {
+          m_aGetters {
+           SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4012}" {
+            m_sLayerName "COPILOT"
+           }
+           SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4013}" {
+           }
+          }
+         }
+         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4014}" {
+         }
+        }
+       }
+       m_aActionsOnFailed {
+        SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A4015}" {
+         m_iMaxNumberOfActivations 1
+         m_sCounterName "TASK_PROGRESS_COUNTER"
+        }
+       }
+       m_aActionsOnCancelled {
+        SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A4016}" {
+         m_iMaxNumberOfActivations 1
+         m_sCounterName "TASK_PROGRESS_COUNTER"
+        }
+       }
+      }
+     }
+     coords 1628.733 -168.212 -562.584
+     {
+      GenericEntity HILLS_SUPPLY_CASTLE_VARIANTS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+       components {
+        SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+         m_SpawnChildren RANDOM_ONE
+        }
+       }
+       coords 0 0 0
+       {
+        GenericEntity HILLS_SUPPLY_A : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
+         components {
+          SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+           m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
+           m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+           m_eTaskUIVisibility NONE
+           m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+           m_sTaskIconName "Icon_M_Task_Unload"
+           m_eTaskNotificationSettings 14
+           m_bIsSubtask 1
+           m_aTriggerActionsOnFinish {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{655CA22350F52DE5}" {
+             m_iDelayInSeconds 60
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+               m_iMaxNumberOfActivations 1
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+               }
+              }
+             }
+            }
+           }
+           m_aActionsOnCancelled {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223423B5341}" {
+             m_iDelayInSeconds 60
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+         coords -239.172 143.977 -744.792
+         {
+          GenericEntity SlotTrigger5 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+           components {
+            SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+             m_aPlugins {
+              SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+               m_fAreaRadius 50
+               m_aPrefabFilter {
+                SCR_ScenarioFrameworkPrefabFilter "{648695FE58B50831}" {
+                 m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
+                 m_bIncludeChildren 1
+                }
+               }
+               m_aCustomTriggerConditions {
+                SCR_ScenarioFrameworkResourceCondition "{648695FE4D31C456}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695E7D9271493}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_aRequiredResourceConditions {
+                  SCR_ScenarioFrameworkResourceConditionValue "{648695FE7ECC40D3}" {
+                   m_fTargetValue 200
+                   m_eComparisonOperator GREATER_OR_EQUAL
+                  }
+                 }
+                }
+                SCR_CustomTriggerConditionsAltitude "{648695FE7708A463}" {
+                 m_fAltitude 5
+                 m_eComparisonOperator LESS_OR_EQUAL
+                }
+               }
+               m_fActivationCountdownTimer 15
+              }
+             }
+             m_aTriggerActions {
+              SCR_ScenarioFrameworkResourceComponentAction "{648695FE992736CA}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{648695FE9A33BFFF}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_aResourceComponentActions {
+                SCR_ScenarioFrameworkResourceComponentActionTransfer "{648695FE92D32A77}" {
+                 m_TargetGetter SCR_ScenarioFrameworkGetEntityByName "{648695ED2161CE86}" {
+                  m_sEntityName "Castle_Supply"
+                 }
+                 m_fTransferAmount 200
+                }
+               }
+              }
+             }
+            }
+           }
+           coords 0 0 0
+          }
+          GenericEntity HILLS_SUPPLY_A_FIA_UNITS : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+           coords 0 0 0
+           {
+            $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+             SlotAI11 {
+              components {
+               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                m_sObjectToSpawn "{58E47E5A4D599432}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_MG.et"
+                m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+               }
+              }
+              coords 19.129 11.771 20.372
+              angles 0 -91.948 0
+             }
+             SlotAI16 {
+              components {
+               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                m_sObjectToSpawn "{D25BC9815A9F9E8D}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_AT.et"
+                m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+               }
+              }
+              coords 13.433 10.936 30.414
+              angles 0 -147.559 0
+             }
+             SlotAI17 {
+              components {
+               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                m_sObjectToSpawn "{BF1E43FF39AA526B}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Scout.et"
+                m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+               }
+              }
+              coords -23.934 11.391 35.883
+              angles 0 115.058 0
+             }
+             SlotAI18 {
+              components {
+               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                m_sObjectToSpawn "{066644E57BA1E26E}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Sapper.et"
+                m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+               }
+              }
+              coords -24.411 11.211 28.863
+              angles 0 139.242 0
+             }
+             SlotAI19 {
+              components {
+               SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+                m_sObjectToSpawn "{45A02CA25CBA9443}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Medic.et"
+                m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+               }
+              }
+              coords 5.839 10.233 34.489
+              angles 0 -139.524 0
+             }
+            }
+           }
+          }
+          $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+           HILLS_SUPPLY_A_SUPPLYAREA {
+            components {
+             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionOnResourceConsumerChange "{62C2F31E1A09AAE6}" {
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{62C2F31E16586250}" {
+                 m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA"
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
+                   m_sLayerTaskName "HILLS_SUPPLY_A"
+                  }
+                 }
+                }
+                m_iActivationAmount 200
+                m_eComparisonOperator GREATER_OR_EQUAL
+               }
+               SCR_ScenarioFrameworkActionOnResourceConsumerChange "{648ADBEF740E4A5A}" {
+                m_Getter SCR_ScenarioFrameworkGetEntityByName "{648ADBEF651DB67F}" {
+                 m_sEntityName "Castle_Supply"
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
+                   m_sLayerTaskName "HILLS_SUPPLY_A"
+                  }
+                 }
+                }
+                m_iActivationAmount 200
+                m_eComparisonOperator GREATER_OR_EQUAL
+               }
+              }
+              m_sObjectToSpawn "{F6A14A8001A7864C}Prefabs/Scenarios/SP02/SupplyDropArea.et"
+             }
+            }
+            coords 0 0 0
+           }
+           HILLS_SUPPLY_A_SUPPLYAREA_SMOKE {
+            components {
+             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_aActivationActions {
+               SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0ACC3F89DC9}" {
+                m_iDelayInSeconds 1
+                m_iDelayInSecondsMax 1
+                m_bLooped 1
+                m_aActions {
+                 SCR_ScenarioFrameworkActionBasedOnConditions "{630C8DC074909383}" {
+                  m_aActivationConditions {
+                   SCR_ScenarioFrameworkEntityDistanceCondition "{630C8DC06B28EB33}" {
+                    m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
+                     m_sLayerName "HELICOPTER_SLOT"
+                    }
+                    m_GetterB SCR_ScenarioFrameworkGetLayerBase "{6322A3B9ABC50466}" {
+                     m_sLayerBaseName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+                    }
+                    m_fMaxDistance 500
+                   }
+                  }
+                  m_aActions {
+                   SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A890368FA51559}" {
+                    m_iMaxNumberOfActivations 1
+                    m_sSequenceName "SUPPLY_RENDEZVOUS"
+                    m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED4CB917E97}" {
+                     m_aGetters {
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED4C10D5905}" {
+                       m_sLayerName "COPILOT"
+                      }
+                      SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                      }
+                     }
+                    }
+                    m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED4D67F5679}" {
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+               SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA222F613E911}" {
+                m_iMaxNumberOfActivations 1
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
+                 m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+                }
+               }
+              }
+              m_sObjectToSpawn "{17CACC8BBC442C92}Prefabs/Weapons/Grenades/M18/Smoke_M18_Violet_Repeating.et"
+              m_bCanBeGarbageCollected 0
+             }
+            }
+            coords 0.24 0.279 2.455
+           }
+          }
+          GenericEntity SlotTask9 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
+           coords -1620.579 155.635 1958.422
+          }
+         }
+        }
+       }
+      }
+      GenericEntity SlotTask_HILLS_SUPPLY_CASTLE : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
        coords 0 0 0
       }
      }
@@ -28467,6 +29365,79 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        coords 0 0 0
       }
       GenericEntity SlotTask_SUPPLY_LOAD_2 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
+       coords 15.777 -0.017 0.467
+      }
+     }
+    }
+    SUPPLY_LOAD_3 {
+     components {
+      SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+       m_eActivationType ON_TRIGGER_ACTIVATION
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionOnResourceChanged "{65E2A741F01A4001}" {
+         m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4002}" {
+          m_sLayerName "HELICOPTER_SLOT"
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A4003}" {
+           m_iMaxNumberOfActivations 1
+           m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A4004}" {
+            m_sLayerTaskName "SUPPLY_LOAD_3"
+           }
+          }
+         }
+         m_iActivationPercentage 100
+         m_eComparisonOperator EQUAL
+        }
+       }
+       m_sTaskTitle "#AR-SP02_Subtask_Title_LoadSupplies"
+       m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_LoadSupplies"
+       m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+       m_sTaskIconName "Icon_M_Task_Ressupply"
+       m_eTaskNotificationSettings 12
+       m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A4005}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A4006}" {
+          m_sLayerTaskName "SUPPLY_LOAD_3"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741F01A4007}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
+      }
+     }
+     coords 146.689 -2.648 -577.229
+     {
+      GenericEntity SUPPLY_TRIGGER_CLOSE_3 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+       components {
+        SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+           m_fAreaRadius 100
+           m_eActivationPresence PLAYER
+           m_bOnce 1
+           m_aEntityEnteredActions {
+            SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4008}" {
+             m_iMaxNumberOfActivations 1
+             m_sLineName "SUPPLY_DEPOARRIVAL"
+             m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4009}" {
+              m_sLayerName "COPILOT"
+             }
+             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A400A}" {
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       coords 0 0 0
+      }
+      GenericEntity SlotTask_SUPPLY_LOAD_3 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
        coords 15.777 -0.017 0.467
       }
      }
