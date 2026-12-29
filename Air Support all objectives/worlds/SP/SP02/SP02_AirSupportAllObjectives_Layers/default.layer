@@ -23712,6 +23712,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C1F62}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C1F73}" {
+          m_sLayerTaskName "SUPPLY_LOAD"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8CE3A4CBA}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -23743,6 +23750,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5001}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5002}" {
+          m_sLayerTaskName "SUPPLY_LOAD"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8C3447081}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25316,6 +25330,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2184}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2195}" {
+          m_sLayerTaskName "SUPPLY_LOAD_2"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{62DE96FF635B18BD}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25389,6 +25410,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5003}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5004}" {
+          m_sLayerTaskName "SUPPLY_LOAD_2"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8AD6AE6CC}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25671,6 +25699,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A4005}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A4006}" {
+          m_sLayerTaskName "SUPPLY_LOAD_3"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A400E}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25696,6 +25731,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5005}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5006}" {
+          m_sLayerTaskName "SUPPLY_LOAD_3"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
         SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A4015}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -29203,13 +29245,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C1F62}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C1F73}" {
-          m_sLayerTaskName "SUPPLY_LOAD"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2C41}" {
          m_iMaxNumberOfActivations 1
         }
@@ -29324,13 +29359,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2184}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2195}" {
-          m_sLayerTaskName "SUPPLY_LOAD_2"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2D52}" {
          m_iMaxNumberOfActivations 1
         }
@@ -29397,13 +29425,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A4005}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A4006}" {
-          m_sLayerTaskName "SUPPLY_LOAD_3"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741F01A4007}" {
          m_iMaxNumberOfActivations 1
         }

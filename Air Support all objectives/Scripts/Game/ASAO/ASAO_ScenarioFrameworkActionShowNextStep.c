@@ -33,5 +33,10 @@ class ASAO_ScenarioFrameworkActionShowNextStep : SCR_ScenarioFrameworkActionBase
 			if (step.GetTaskUIVisibility() == SCR_ETaskUIVisibility.NONE)
 				taskSystem.SetTaskUIVisibility(step, SCR_ETaskUIVisibility.ALL);
 		}
+
+		// An open task list has no entry for a hidden step, so it wouldn't notice the change
+		SCR_TaskManagerUIComponent taskManager = SCR_TaskManagerUIComponent.GetInstance();
+		if (taskManager)
+			taskManager.RefreshTaskList();
 	}
 }
