@@ -24669,7 +24669,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_sTaskTitle "#AR-SP02_Task_Title_SearchAndRescue"
-       m_sTaskDescription "#AR-SP02_Task_Description_SAR"
+       m_sTaskDescription "#AR-SP02_Task_Description_SAR_A"
        m_eTypeOfTask EXTRACTION
        m_eTaskUIVisibility LIST_ONLY
        m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
