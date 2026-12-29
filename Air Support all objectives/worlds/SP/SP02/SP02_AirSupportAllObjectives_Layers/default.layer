@@ -15504,6 +15504,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     StPierrePatrollRandomization1 {
      components {
       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_eActivationType ON_TRIGGER_ACTIVATION
        m_SpawnChildren RANDOM_ONE
       }
      }
@@ -15659,7 +15660,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     ENTERVehicleSlotWaypoint13 {
      components {
       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-       Enabled 0
        m_Waypoint SCR_ScenarioFrameworkWaypointGetIn "{62D67304675051A3}" {
         m_sEntityName "BTR1"
        }
@@ -15805,7 +15805,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     StPierra_DespawnVehicleSlot12 {
      components {
       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+       m_aActivationActions {
+        SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A3C01}" {
+         m_iMaxNumberOfActivations 1
+         m_aNameOfObjectsToSpawnOnActivation {
+          "StPierrePatrollRandomization1"
+         }
+        }
+       }
        m_sObjectToSpawn "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et"
+       m_sID "BTR1"
       }
      }
      coords 86.878 0.443 25.661
@@ -15816,12 +15825,14 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
        m_aActivationActions {
         SCR_ScenarioFrameworkActionSpawnObjects "{646E8EF40D1E1406}" {
+         m_iMaxNumberOfActivations 1
          m_aNameOfObjectsToSpawnOnActivation {
           "USSR_BASE_AI2"
          }
         }
        }
        m_sObjectToSpawn "{254289B9C09904AB}Prefabs/Vehicles/Wheeled/BRDM2/BRDM2.et"
+       m_sID "BRDM4"
       }
      }
      coords -1.956 0.606 61.81
@@ -15832,12 +15843,14 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
        m_aActivationActions {
         SCR_ScenarioFrameworkActionSpawnObjects "{646E8EF7E8DB72FC}" {
+         m_iMaxNumberOfActivations 1
          m_aNameOfObjectsToSpawnOnActivation {
           "USSR_BASE_AI1"
          }
         }
        }
        m_sObjectToSpawn "{254289B9C09904AB}Prefabs/Vehicles/Wheeled/BRDM2/BRDM2.et"
+       m_sID "BRDM3"
       }
      }
      coords -118.337 0.255 -10.466
