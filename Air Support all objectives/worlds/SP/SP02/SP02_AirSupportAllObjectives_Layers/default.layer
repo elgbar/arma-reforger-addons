@@ -2614,48 +2614,6 @@ $grp ParticleEffectEntity {
   EffectPath "{5A8C0DFF10B4CF3D}Particles/Fire_Building_Shop.ptc"
  }
 }
-$grp SCR_PrefabDeleterEntity {
- {
-  coords 11944.8 19.359 1907
-  m_fRadius 3
-  m_bDeleteRootEntities 0
-  m_bUsePrefabsListAsProtectedList 0
-  m_aPrefabsList {
-   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
-   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
-  }
- }
- {
-  coords 11945.75 19.055 1917
-  m_fRadius 3
-  m_bDeleteRootEntities 0
-  m_bUsePrefabsListAsProtectedList 0
-  m_aPrefabsList {
-   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
-   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
-  }
- }
- {
-  coords 11949.85 18.539 1929.85
-  m_fRadius 5
-  m_bDeleteRootEntities 0
-  m_bUsePrefabsListAsProtectedList 0
-  m_aPrefabsList {
-   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
-   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
-  }
- }
- {
-  coords 11965.75 16.019 1949.35
-  m_fRadius 5
-  m_bDeleteRootEntities 0
-  m_bUsePrefabsListAsProtectedList 0
-  m_aPrefabsList {
-   "{388AE316D09D0680}Prefabs/Vegetation/Core/Tree_Base.et"
-   "{D7163D1B571F4C0C}Prefabs/Vegetation/Core/Bush_Base.et"
-  }
- }
-}
 $grp SCR_DoorOpenerEntity {
  {
   coords 4956.9 28.389 11849.105
@@ -2717,6 +2675,28 @@ SCR_LoadoutManager LoadoutManager_USxUSSR {
 SCR_MapLocator {
  coords 10167.482 2.531 1514.152
  m_WorldDirections SCR_MapLocationQuadHint "{5AAA8B37D1168EEB}" : "{ABA21F381437DFE8}Configs/Map/MapLocatorHints/LocationHintsEveron.conf" {
+ }
+}
+$grp ASAO_TreeClearingEntity {
+ {
+  coords 11944.8 19.359 1907
+  m_fRadius 3
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11945.75 19.055 1917
+  m_fRadius 3
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11949.85 18.539 1929.85
+  m_fRadius 5
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11965.75 16.019 1949.35
+  m_fRadius 5
+  m_sLayerName "FARP_LANCRE"
  }
 }
 SplineShapeEntity {
@@ -5084,8 +5064,8 @@ $grp GenericEntity : "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes
     }
    }
   }
-  coords 3051.656 24.163 1864.521
-  angles 0 93.5 0
+  coords 3051.674 24.163 1864.688
+  angles 0 -37.615 0
  }
 }
 GenericEntity : "{44F9B9567125F735}Prefabs/Compositions/Misc/FreeRoamBuilding/CamoNetMedium_S_USSR_01.et" {
