@@ -6586,7 +6586,7 @@ GenericEntity : "{7A4078C035F198C1}Prefabs/Structures/Military/CamoNets/FIA/Camo
  coords 9332.051 191.115 1112.128
 }
 GenericEntity : "{7A40BF128BB47EFD}Prefabs/Compositions/Slotted/SlotFlatSmall/MachineGunNest_S_USSR_01.et" {
- coords 7012.375 149.337 2254.816
+ coords 7059.663 156.125 2091.876
 }
 $grp GenericEntity : "{7A63C828383500F9}Prefabs/Props/Military/SupplyBox/SupplyStack/SupplyStack_01/SupplyStack_01_V5.et" {
  {
@@ -9517,7 +9517,7 @@ $grp GenericEntity : "{B547CF929FCC6BB7}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0.327 -129.259 -2.803
  }
  {
-  coords 7026.632 151.567 2079.076
+  coords 7055.843 156.589 2071.106
   angles 0 -62.641 0
  }
  {
@@ -10211,11 +10211,11 @@ $grp GenericEntity : "{BE16EE8FAA315FE2}Prefabs/Props/Military/Sandbags/Sandbag_
   angles -0.144 48.877 3.373
  }
  {
-  coords 7024.996 150.932 2073.589
+  coords 7054.207 156.184 2065.619
   angles 0.656 -79.216 -8.657
  }
  {
-  coords 7025.744 151.347 2076.635
+  coords 7054.955 156.475 2068.665
   angles 1.038 -72.612 -5.057
  }
  {
@@ -15273,7 +15273,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
-          coords -201.892 20.072 -216.642
+          coords -199.022 20.072 -216.642
          }
         }
        }
@@ -15307,7 +15307,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
       }
       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       ReginaDefendSlotWaypoint13 {
+       ReginaDefendSlotWaypointNearHeli {
         components {
          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
           m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{62DA5D4A709497E9}" {
@@ -15316,14 +15316,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
         coords 11.624 1.004 65.648
        }
-       ReginaDefendSlotWaypoint22 {
+       ReginaDefendSlotWaypointHQ {
         components {
          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
           m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{62DA5D4A709497E9}" {
+           m_fCompletionRadius 50
           }
          }
         }
-        coords 11.015 1.004 -53.177
+        coords 6.617 1.536 -82.046
        }
       }
      }
@@ -15511,8 +15512,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     StPierrePatrollRandomization1 {
      components {
       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-       m_eActivationType ON_TRIGGER_ACTIVATION
        m_SpawnChildren RANDOM_ONE
+       m_eActivationType ON_TRIGGER_ACTIVATION
       }
      }
      coords 0 0 0
@@ -28067,32 +28068,30 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      }
      coords 146.689 -2.648 -577.229
      {
-      $grp GenericEntity : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
-       SUPPLY_TRIGGER_CLOSE_2 {
-        components {
-         SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
-          m_aPlugins {
-           SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
-            m_fAreaRadius 100
-            m_eActivationPresence PLAYER
-            m_bOnce 1
-            m_aEntityEnteredActions {
-             SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B4AE4B50BB6C0C}" {
-              m_iMaxNumberOfActivations 1
-              m_sLineName "SUPPLY_DEPOARRIVAL"
-              m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65067414078B19AB}" {
-               m_sLayerName "COPILOT"
-              }
-              m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-              }
+      GenericEntity SUPPLY_TRIGGER_CLOSE_2 : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+       components {
+        SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+         m_aPlugins {
+          SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+           m_fAreaRadius 100
+           m_eActivationPresence PLAYER
+           m_bOnce 1
+           m_aEntityEnteredActions {
+            SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B4AE4B50BB6C0C}" {
+             m_iMaxNumberOfActivations 1
+             m_sLineName "SUPPLY_DEPOARRIVAL"
+             m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65067414078B19AB}" {
+              m_sLayerName "COPILOT"
+             }
+             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
              }
             }
            }
           }
          }
         }
-        coords 0 0 0
        }
+       coords 0 0 0
       }
       GenericEntity SlotTask_SUPPLY_LOAD_2 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
        coords 15.777 -0.017 0.467
