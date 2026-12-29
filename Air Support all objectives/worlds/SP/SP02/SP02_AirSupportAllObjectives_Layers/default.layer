@@ -15276,7 +15276,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{97D45056CFC22FF2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_RifleSquad_KLMK.et"
-          m_sID "ReginaSlotAI3"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{62DA5D499FDF7AA3}" {
            m_aLayerName {
             ""
@@ -15290,7 +15289,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{97D45056CFC22FF2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_RifleSquad_KLMK.et"
-          m_sID "ReginaSlotAI3"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{62DA5D499FDF7AA3}" {
            m_aLayerName {
             "DefendSlotWaypoint22"
@@ -19063,7 +19061,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_bPlayImmediately 0
              m_aActions {
               SCR_ScenarioFrameworkActionWaitAndExecute "{64B4AE5C427FB89D}" {
-               m_iMaxNumberOfActivations 1
                m_iDelayInSeconds 3
                m_iDelayInSecondsMax 7
                m_aActions {
@@ -20742,6 +20739,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sTaskIconName "Icon_M_Task_Get_In"
             m_bIsSubtask 1
             m_aTriggerActionsOnFinish {
+             ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A3196}" {
+              m_iMaxNumberOfActivations 1
+             }
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA224D8607E04}" {
               m_iDelayInSeconds 60
               m_aActions {
@@ -20916,8 +20916,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                     m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEED96BF13}" {
                      m_sLayerName "HELICOPTER_SLOT"
                     }
-                    m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEDF95A6EA}" {
-                     m_sLayerName "CENTRAL_EXTRACTION_PINEWOODLAKE_SMOKE"
+                    m_GetterB SCR_ScenarioFrameworkGetLayerBase "{630374DEDF95A6EA}" {
+                     m_sLayerBaseName "CENTRAL_EXTRACTION_PINEWOODLAKE_SMOKE"
                     }
                     m_fMaxDistance 500
                    }
@@ -20982,6 +20982,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sTaskIconName "Icon_M_Task_Get_In"
             m_bIsSubtask 1
             m_aTriggerActionsOnFinish {
+             ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A32A7}" {
+              m_iMaxNumberOfActivations 1
+             }
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2247E31DD59}" {
               m_iDelayInSeconds 60
               m_aActions {
@@ -21158,8 +21161,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                     m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEED96BF13}" {
                      m_sLayerName "HELICOPTER_SLOT"
                     }
-                    m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEDF95A6EA}" {
-                     m_sLayerName "CENTRAL_EXTRACTION_MORTONVALLEY_SMOKE"
+                    m_GetterB SCR_ScenarioFrameworkGetLayerBase "{630374DEDF95A6EA}" {
+                     m_sLayerBaseName "CENTRAL_EXTRACTION_MORTONVALLEY_SMOKE"
                     }
                     m_fMaxDistance 500
                    }
@@ -21182,12 +21185,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                    }
                   }
                  }
-                 SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA22402CE64D6}" {
-                  m_iMaxNumberOfActivations 1
-                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEBBF88098}" {
-                   m_sLayerName "CENTRAL_EXTRACTION_MORTONVALLEY_SMOKE"
-                  }
-                 }
+                }
+               }
+               SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA22402CE64D6}" {
+                m_iMaxNumberOfActivations 1
+                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630374DEBBF88098}" {
+                 m_sLayerName "CENTRAL_EXTRACTION_MORTONVALLEY_SMOKE"
                 }
                }
               }
@@ -22501,7 +22504,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         SCR_ScenarioFrameworkPlugin "{62CE91779C8D571D}" {
         }
        }
-       m_sTaskTitle "#AR-SP02_Task_Title_SupplyTransport"
+       m_sTaskTitle "Supply FIA North"
        m_sTaskDescription "Pick up supplies from our base and deliver them to an FIA partisan group near André's Beacon. They will mark their position with purple smoke grenades."
        m_eTypeOfTask DELIVER
        m_eTaskUIVisibility LIST_ONLY
@@ -22577,6 +22580,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Unload"
             m_eTaskNotificationSettings 14
@@ -22585,6 +22589,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA22238A86994}" {
               m_aActions {
                SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
+                m_iMaxNumberOfActivations 1
                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
                  m_sLayerName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
                 }
@@ -22676,6 +22681,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 SCR_ScenarioFrameworkActionOnResourceConsumerChange "{62C2F31E1A09AAE6}" {
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "EASTCOAST_SUPPLY_ANDRESBEACON"
                    }
@@ -22690,6 +22696,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{648695FD292290B1}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "EASTCOAST_SUPPLY_ANDRESBEACON"
                    }
@@ -22719,8 +22726,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
                       m_sLayerName "HELICOPTER_SLOT"
                      }
-                     m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{64A890365D96569D}" {
-                      m_sLayerName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
+                     m_GetterB SCR_ScenarioFrameworkGetLayerBase "{64A890365D96569D}" {
+                      m_sLayerBaseName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
                      }
                      m_fMaxDistance 500
                     }
@@ -22786,6 +22793,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Unload"
             m_eTaskNotificationSettings 14
@@ -22794,6 +22802,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2225896E090}" {
               m_aActions {
                SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
+                m_iMaxNumberOfActivations 1
                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
                  m_sLayerName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
                 }
@@ -22885,6 +22894,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 SCR_ScenarioFrameworkActionOnResourceConsumerChange "{62C2F31E1A09AAE6}" {
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "EASTCOAST_SUPPLY_CROSSROAD"
                    }
@@ -22899,6 +22909,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{648695FD292290B1}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "EASTCOAST_SUPPLY_CROSSROAD"
                    }
@@ -22928,8 +22939,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC06C74750E}" {
                       m_sLayerName "HELICOPTER_SLOT"
                      }
-                     m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{64A890369DF7E537}" {
-                      m_sLayerName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
+                     m_GetterB SCR_ScenarioFrameworkGetLayerBase "{64A890369DF7E537}" {
+                      m_sLayerBaseName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
                      }
                      m_fMaxDistance 500
                     }
@@ -23081,6 +23092,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
             m_eTypeOfTask NONE
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_In"
             m_eTaskNotificationSettings 14
@@ -23229,6 +23241,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
             m_eTypeOfTask NONE
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_In"
             m_eTaskNotificationSettings 14
@@ -23461,6 +23474,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -23617,6 +23631,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -23765,6 +23780,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -24092,7 +24108,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       m_sTaskTitle "#AR-SP02_Task_Title_SupplyTransport"
+       m_sTaskTitle "Supply FIA South"
        m_sTaskDescription "Pick up supplies from our base and deliver them to an FIA partisan group in the southern part of the island near Saint Pierre. They will mark their position with purple smoke grenades."
        m_eTypeOfTask DELIVER
        m_eTaskUIVisibility LIST_ONLY
@@ -24156,6 +24172,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Unload"
             m_eTaskNotificationSettings 14
@@ -24165,6 +24182,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_iDelayInSeconds 60
               m_aActions {
                SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+                m_iMaxNumberOfActivations 1
                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
                 }
@@ -24307,6 +24325,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "HILLS_SUPPLY_A"
                    }
@@ -24321,6 +24340,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                  m_aActions {
                   SCR_ScenarioFrameworkActionChangeTaskState "{62C2F31E0F6AB8CB}" {
+                   m_iMaxNumberOfActivations 1
                    m_Getter SCR_ScenarioFrameworkGetTask "{62C2F315F9A24B1C}" {
                     m_sLayerTaskName "HILLS_SUPPLY_A"
                    }
@@ -24374,12 +24394,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                     }
                    }
                   }
-                  SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA222F613E911}" {
-                   m_iMaxNumberOfActivations 1
-                   m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
-                    m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
-                   }
-                  }
+                 }
+                }
+                SCR_ScenarioFrameworkActionSetGrenadeLive "{655CA222F613E911}" {
+                 m_iMaxNumberOfActivations 1
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{630C8DC09D9EF5E1}" {
+                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
                  }
                 }
                }
@@ -24400,6 +24420,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Unload"
             m_eTaskNotificationSettings 14
@@ -24409,6 +24430,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_iDelayInSeconds 60
               m_aActions {
                SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+                m_iMaxNumberOfActivations 1
                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
                  m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
                 }
@@ -27056,6 +27078,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskIconName "Icon_M_Task_Get_In"
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C23A6}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C23B7}" {
+          m_sLayerTaskName "PICK_UP_1"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2E63}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
       }
      }
      coords -1170.044 -20.29 -2119.198
@@ -27215,6 +27249,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskIconName "Icon_M_Task_Get_In"
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C25C8}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C25D9}" {
+          m_sLayerTaskName "PICK_UP_2"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2F74}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
       }
      }
      coords -1170.044 -20.29 -2119.198
@@ -27374,6 +27420,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskIconName "Icon_M_Task_Get_In"
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C27EA}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C27FB}" {
+          m_sLayerTaskName "PICK_UP_3"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A3085}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
       }
      }
      coords -1170.044 -20.29 -2119.198
@@ -27528,8 +27586,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eActivationType ON_TRIGGER_ACTIVATION
        m_sTaskTitle "#AR-SP02_Subtask_Title_Transport"
        m_sTaskDescription "#AR-SP02_Subtask_Description_Extraction_Transport"
-       m_eTaskNotificationSettings 29
+       m_eTaskUIVisibility NONE
+       m_eTaskNotificationSettings 28
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2A0C}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2A1D}" {
+          m_sLayerTaskName "DROP_OFF_HOSPITAL"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+       }
       }
      }
      coords -1169.955 -20.29 -2118.604
@@ -27640,6 +27708,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskDescription "#AR-SP02_Subtask_Description_Extraction_Transport"
        m_eTaskNotificationSettings 29
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2C2E}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2C3F}" {
+          m_sLayerTaskName "DROP_OFF_HOSPITAL_SAR"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+       }
       }
      }
      coords -1169.955 -20.29 -2118.604
@@ -27787,6 +27864,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskIconName "Icon_M_Task_Ressupply"
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C1F62}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C1F73}" {
+          m_sLayerTaskName "SUPPLY_LOAD"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2C41}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
       }
      }
      coords 146.689 -2.648 -577.229
@@ -27896,6 +27985,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskIconName "Icon_M_Task_Ressupply"
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
+       m_aTriggerActionsOnFinish {
+        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2184}" {
+         m_iMaxNumberOfActivations 1
+         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2195}" {
+          m_sLayerTaskName "SUPPLY_LOAD_2"
+         }
+         m_eTaskUIVisibility LIST_ONLY
+        }
+        ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2D52}" {
+         m_iMaxNumberOfActivations 1
+        }
+       }
       }
      }
      coords 146.689 -2.648 -577.229
@@ -28883,6 +28984,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -29048,6 +29150,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -29194,6 +29297,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
@@ -29340,6 +29444,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
             m_sTaskTitle "#AR-SP02_Subtask_Title_DropOff"
             m_sTaskDescription "#AR-SP02_Subtask_Description_Transport_DropOff"
+            m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
             m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
