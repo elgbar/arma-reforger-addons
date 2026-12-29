@@ -20163,11 +20163,25 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           ASAO_ScenarioFrameworkActionWatchVehicleDamage "{65E2A741F01A411D}" {
            m_iMaxNumberOfActivations 1
            m_aWarnings {
+            ASAO_VehicleDamageWarning "{65E2A741F01A4130}" {
+             m_bFire 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A412D}" {
+               m_sLineName "DAMAGE_ENGINE"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A412E}" {
+                m_sLayerName "COPILOT"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A412F}" {
+               }
+              }
+             }
+            }
             ASAO_VehicleDamageWarning "{65E2A741F01A4104}" {
              m_aParts {
               ENGINE
              }
-             m_fHealth 0.4
+             m_fHealth 0.7
+             m_bSkipOnFire 1
              m_aActions {
               SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4101}" {
                m_sLineName "DAMAGE_ENGINE"
@@ -20184,6 +20198,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               DRIVE_TRAIN
              }
              m_fHealth 0.7
+             m_bSkipOnFire 1
              m_aActions {
               SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4105}" {
                m_sLineName "DAMAGE_HULL"
@@ -20229,7 +20244,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_aParts {
               ROTOR_ASSEMBLY
              }
-             m_fHealth 0.4
+             m_fHealth 0.7
              m_aActions {
               SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4110}" {
                m_sLineName "DAMAGE_MAINROTOR"
@@ -20246,6 +20261,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               FUEL_TANKS
              }
              m_fHealth 0.7
+             m_bSkipOnFire 1
              m_aActions {
               SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4114}" {
                m_sLineName "DAMAGE_FUELTANK"

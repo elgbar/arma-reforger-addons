@@ -11,6 +11,12 @@ class ASAO_VehicleDamageWarning
 	[Attribute(defvalue: "0", desc: "Skip this warning if another one already applies")]
 	bool m_bOnlyIfRestIntact;
 
+	[Attribute(defvalue: "0", desc: "Warn when the vehicle is about to catch fire or burns, instead of watching parts. Does not wait for the pause between warnings.")]
+	bool m_bFire;
+
+	[Attribute(defvalue: "0", desc: "Skip this warning if the vehicle is about to catch fire or burns. Fire damages the parts too, so a line about a hit would be wrong.")]
+	bool m_bSkipOnFire;
+
 	[Attribute(desc: "What to do when the warning applies")]
 	ref array<ref SCR_ScenarioFrameworkActionBase> m_aActions;
 
@@ -65,16 +71,36 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 		array<HitZone> hitZones = {};
 		damageManager.GetAllHitZonesInHierarchy(hitZones);
 
+		SCR_EBurningState fireState = SCR_EBurningState.NONE;
+		SCR_FlammableHitZone hull = SCR_FlammableHitZone.Cast(damageManager.GetDefaultHitZone());
+		if (hull)
+			fireState = hull.GetFireState();
+
+		// From here on the smoke always turns into fire
+		bool onFire = fireState >= SCR_EBurningState.SMOKING_IGNITING;
+
 		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
 		{
-			SCR_HitZone damagedPart = FindDamagedPart(warning, hitZones);
-			if (!damagedPart)
+			SCR_HitZone damagedPart;
+			if (!warning.m_bFire)
+				damagedPart = FindDamagedPart(warning, hitZones);
+
+			if (!damagedPart && !(warning.m_bFire && onFire))
 			{
 				warning.m_bGiven = false;
 				continue;
 			}
 
-			if (warning.m_bGiven || m_iSecondsToWait > 0)
+			if (warning.m_bGiven)
+				continue;
+
+			if (warning.m_bSkipOnFire && onFire)
+			{
+				warning.m_bGiven = true;
+				continue;
+			}
+
+			if (m_iSecondsToWait > 0 && !warning.m_bFire)
 				continue;
 
 			bool skip = warning.m_bOnlyIfRestIntact && IsAnyWarningGiven();
@@ -82,7 +108,11 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 			if (skip)
 				continue;
 
-			Print(string.Format("ASAO: Damage warning, %1 is at %2 percent", damagedPart.GetName(), Math.Round(damagedPart.GetHealthScaled() * 100)), LogLevel.NORMAL);
+			if (damagedPart)
+				Print(string.Format("ASAO: Damage warning, %1 is at %2 percent", damagedPart.GetName(), Math.Round(damagedPart.GetHealthScaled() * 100)), LogLevel.NORMAL);
+			else
+				Print(string.Format("ASAO: Fire warning, the state is %1", typename.EnumToString(SCR_EBurningState, fireState)), LogLevel.NORMAL);
+
 			m_iSecondsToWait = m_iPause;
 
 			foreach (SCR_ScenarioFrameworkActionBase action : warning.m_aActions)
