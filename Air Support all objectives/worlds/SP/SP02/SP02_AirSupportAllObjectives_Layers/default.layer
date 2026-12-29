@@ -15285,7 +15285,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{97D45056CFC22FF2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_RifleSquad_KLMK.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{62DA5D499FDF7AA3}" {
            m_aLayerName {
-            ""
+            "ReginaDefendSlotWaypoint13"
            }
           }
          }
@@ -15298,7 +15298,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{97D45056CFC22FF2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_RifleSquad_KLMK.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{62DA5D499FDF7AA3}" {
            m_aLayerName {
-            "DefendSlotWaypoint22"
+            "ReginaDefendSlotWaypoint22"
            }
           }
          }
