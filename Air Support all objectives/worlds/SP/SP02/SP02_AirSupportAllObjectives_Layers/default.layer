@@ -629,11 +629,6 @@ $grp GenericEntity {
     coords 0.141 0.001 -7.545
    }
    GenericEntity : "{540DB055F56C9310}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Vehicle_USSR.et" {
-    components {
-     Hierarchy "{5E331960ABDEC5C0}" {
-      Enabled 1
-     }
-    }
     coords -5.653 -0.036 7.474
     angles 1.205 -48.164 -1.423
    }
@@ -1219,20 +1214,10 @@ $grp GenericEntity {
    }
    $grp GenericEntity : "{E149B20BCA1BC51B}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Supplies_USSR.et" {
     {
-     components {
-      Hierarchy "{5E331960ABA24652}" {
-       Enabled 1
-      }
-     }
      coords 4.532 0 -7.936
      angles 0.101 100.798 -0.713
     }
     {
-     components {
-      Hierarchy "{5E331960ABB6772A}" {
-       Enabled 1
-      }
-     }
      coords 4.596 0.002 3.843
      angles 0.235 -160.102 -1.486
     }
@@ -1889,11 +1874,6 @@ $grp GenericEntity {
     }
    }
    GenericEntity : "{540DB055F56C9310}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Vehicle_USSR.et" {
-    components {
-     Hierarchy "{5E33196039472DE0}" {
-      Enabled 1
-     }
-    }
     coords 10.429 -0.537 -3.493
     angles -0.601 109.031 1.096
    }
@@ -7718,11 +7698,6 @@ $grp GenericEntity : "{92BE346D5E0BD792}Prefabs/Props/Military/Fuel/MobileWaterT
  }
 }
 GenericEntity : "{92EA309B969AE787}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Fuel_US.et" {
- components {
-  Hierarchy "{5E64C0FB328B2DCD}" {
-   Enabled 1
-  }
- }
  coords -10.812 -0.014 0.674
  angles -0.236 83.612 0.41
 }
