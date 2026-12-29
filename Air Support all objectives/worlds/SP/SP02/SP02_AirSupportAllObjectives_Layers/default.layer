@@ -256,6 +256,9 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{F059F2762322F0AE}Prefabs/Systems/S
   SCR_RespawnBriefingComponent "{613C99B6F7129751}" {
    m_sJournalConfigPath "{B650DB4E30A3ED7A}Configs/Journal/Journal_SP02.conf"
   }
+  SCR_RespawnSystemComponent "{56B2B4793051E7C9}" {
+   m_bEnablePauseMenuRespawn 0
+  }
   SCR_SpawnerAIGroupManagerComponent "{5D24928789534FCF}" {
    Enabled 0
   }
@@ -4321,11 +4324,6 @@ $grp GenericEntity : "{2B2ADD56B888EBC0}Prefabs/Compositions/Misc/SubComposition
   angles 0 -25.979 0
  }
 }
-Tree : "{2B532EC12F7FB1DE}Prefabs/Vegetation/Tree/t_betula_pendula/t_betula_pendula_3s.et" {
- coords 5178.296 0 10052.145
- angles -4.957 -160.72 -4.204
- scale 1.054
-}
 GameEntity : "{2CB0AA2A87842C18}Prefabs/Props/Civilian/LampKerosene_01/LampKerosene_01_military_USSR.et" {
  coords 974.946 3.858 6283.645
 }
@@ -5624,11 +5622,6 @@ $grp GenericEntity : "{5040D5BB29F06E43}Prefabs/Props/Military/Sandbags/Sandbag_
   coords -11.059 0 8.971
   angles 0 170.089 0
  }
-}
-SCR_IndestructibleEnvironmentalEntity : "{50E63E69B37539DB}Prefabs/Rocks/Granite/GraniteSurfaceStone_01.et" {
- coords 7107.108 153.508 2053.602
- angles 0 -48.233 0
- scale 0.959
 }
 GenericEntity : "{5126FF34E2B56707}Prefabs/Compositions/Misc/SubCompositions/Storage/Slotted/Storage_Supplies_USSR_11.et" {
  components {
@@ -8913,17 +8906,6 @@ GenericEntity : "{A4E14002C47285EE}Prefabs/Systems/Compositions/PatrolPoint/Patr
  coords 4893.364 28.584 11739.227
  angles 0 96.433 0
 }
-$grp Tree : "{A5DE58FC9FB6BA60}Prefabs/Vegetation/Bush/b_corylus_avellana_2.et" {
- {
-  coords 3657.713 -1.415 5835.589
-  angles -0.768 -154.918 1.413
-  scale 0.973
- }
- {
-  coords 5181.341 0.001 10051.391
-  angles -1.35 78.913 3.232
- }
-}
 GenericEntity : "{A66F463388DB616E}Prefabs/Compositions/Misc/SubCompositions/Storage/Slotted/Storage_Supplies_US_02.et" {
  components {
   SCR_ResourceComponent "{5D8AA552F85C2FBB}" {
@@ -9198,37 +9180,6 @@ $grp DecalEntity : "{AF4AA779A4546D51}Prefabs/Decals/Dirt/Decal_Dirt_Patch_02.et
   coords 3963.35 0 7356.202
   angles -87.269 -164.202 99.321
   scale 5
- }
-}
-$grp Tree : "{AF4BFBE29028A9FD}Prefabs/Vegetation/Bush/b_corylus_avellana_1l.et" {
- {
-  coords 3645.443 -0.222 5815.633
-  angles -0.619 -80.024 0.837
-  scale 0.528
- }
- {
-  coords 3655.272 0 5814.779
-  angles 0.735 64.81 0.839
-  scale 0.519
- }
- {
-  coords 3660.533 -0.096 5818.913
-  angles -3.162 23.829 12.221
-  scale 0.41
- }
- {
-  coords 3653.28 -1.546 5844.843
-  angles -6.404 116.968 0.498
-  scale 0.968
- }
- {
-  coords 3995.35 0.74 7332.566
-  angles 6.841 83.608 0.53
- }
- {
-  coords 3990.76 0.255 7337.362
-  angles 2.447 142.827 6.717
-  scale 0.888
  }
 }
 $grp StaticModelEntity : "{B03F9691E961C4CA}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v3.et" {
@@ -9672,11 +9623,6 @@ $grp GenericEntity : "{B6F0B7461EDFD186}Prefabs/Compositions/Misc/FreeRoamBuildi
   }
  }
 }
-Tree : "{B78F72C338993EA1}Prefabs/Vegetation/Tree/t_betula_pendula/t_betula_pendula_1f.et" {
- coords 3994.941 0.369 7334.601
- angles -17.484 17.108 -8.866
- scale 0.956
-}
 $grp GenericEntity : "{B898D2A1F45058F6}Prefabs/Props/Garbage/Military/Food/GarbageFoodMilitaryUSSR_01.et" {
  {
   components {
@@ -9788,11 +9734,6 @@ $grp DecalEntity : "{BAA55688399B3545}Prefabs/Decals/Dirt/Decal_Dirt_Patch_01.et
   angles -90 -180 -180
   scale 2.5
  }
-}
-Tree : "{BAB8054438C72A04}Prefabs/Vegetation/Bush/b_sambucus_nigra_2.et" {
- coords 3659.819 -1.183 5832.846
- angles -1.865 -142.588 -0.246
- scale 1.25
 }
 GenericEntity : "{BB6E3F9C566319BA}Prefabs/Props/Military/Sandbags/Sandbag_01_end_base.et" {
  coords 3787.893 10.656 8495.016
@@ -18583,64 +18524,79 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_bOnce 1
          m_bActivateOnEmpty 1
          m_aFinishedActions {
-          SCR_ScenarioFrameworkActionRandomAction "{665883A021E37C53}" {
-           m_iMaxNumberOfActivations 1
-           m_aActions {
-            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883A298247855}" {
-             m_iMaxNumberOfActivations 1
-             m_sSequenceName "FLYAWAY_1"
-             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
-              m_aGetters {
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
-                m_sLayerName "COPILOT"
-               }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
-                m_sLayerName "GUNNER_02"
-               }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
-                m_sLayerName "GUNNER_01"
-               }
-              }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{66D4DCB33D84CB26}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkMedicalCondition "{66D4DCB32D2A5162}" {
+             m_Getter SCR_ScenarioFrameworkGetPlayerEntity "{66D4DCB32ED7C25D}" {
              }
-             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
+             m_aRequiredMedicalConditions {
+              SCR_ScenarioFrameworkMedicalConditionHealth "{66D4DCB323CC3585}" {
+               m_fHealthMaximum 0
+              }
              }
             }
-            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA4333F288}" {
+           }
+           m_aFailedActions {
+            SCR_ScenarioFrameworkActionRandomAction "{66D6964E1DF17056}" {
              m_iMaxNumberOfActivations 1
-             m_sSequenceName "FLYAWAY_2"
-             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
-              m_aGetters {
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
-                m_sLayerName "COPILOT"
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883A298247855}" {
+               m_iMaxNumberOfActivations 1
+               m_sSequenceName "FLYAWAY_1"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
+                  m_sLayerName "GUNNER_02"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
+                  m_sLayerName "GUNNER_01"
+                 }
+                }
                }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
-                m_sLayerName "GUNNER_02"
-               }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
-                m_sLayerName "GUNNER_01"
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
                }
               }
-             }
-             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
-             }
-            }
-            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA452647D9}" {
-             m_iMaxNumberOfActivations 1
-             m_sSequenceName "FLYAWAY_3"
-             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
-              m_aGetters {
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
-                m_sLayerName "COPILOT"
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA4333F288}" {
+               m_iMaxNumberOfActivations 1
+               m_sSequenceName "FLYAWAY_2"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
+                  m_sLayerName "GUNNER_02"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
+                  m_sLayerName "GUNNER_01"
+                 }
+                }
                }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
-                m_sLayerName "GUNNER_02"
-               }
-               SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
-                m_sLayerName "GUNNER_01"
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
                }
               }
-             }
-             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA452647D9}" {
+               m_iMaxNumberOfActivations 1
+               m_sSequenceName "FLYAWAY_3"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A3263CA0A8}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A35FCCE823}" {
+                  m_sLayerName "GUNNER_02"
+                 }
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{665883A349E235DC}" {
+                  m_sLayerName "GUNNER_01"
+                 }
+                }
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{665883A325CDCA16}" {
+               }
+              }
              }
             }
            }
@@ -18878,7 +18834,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
          }
-         m_sObjectToSpawn "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et"
+         m_sObjectToSpawn "{AB4E850DD3410C7C}Prefabs/MP/Spawning/SpawnPoint_US_Eden_Airbase.et"
         }
        }
        coords 0.079 0.182 0.016
@@ -19417,8 +19373,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-       m_sTaskTitle "EMERGENCY LANDING"
-       m_sTaskDescription "Attempt landing"
+       m_sTaskTitle "#AR-SP02_Task_Title_EmergencyLanding"
+       m_sTaskDescription "#AR-SP02_Task_Description_EmergencyLanding"
        m_eTypeOfTask NONE
        m_eTaskUIVisibility LIST_ONLY
        m_aActionsOnCreated {
@@ -30129,18 +30085,6 @@ $grp GenericEntity : "{C8684DCC4658226F}Prefabs/Props/Construction/ContainerMeta
  {
   coords 10105.247 2.547 1388.518
   angles 0.043 135.523 0.01
- }
-}
-$grp Tree : "{C98A6C1C2372354E}Prefabs/Vegetation/Bush/b_corylus_avellana_1.et" {
- {
-  coords 3661.171 -1.126 5828.956
-  angles -2.666 -148.158 -0.075
-  scale 1.113
- }
- {
-  coords 5175.899 0 10053.969
-  angles -0.087 -135.739 -1.617
-  scale 0.787
  }
 }
 $grp GenericEntity : "{CA3B72D3341FEE40}Prefabs/Compositions/Misc/SubCompositions/Storage/Slotted/Storage_Supplies_US_01.et" {
