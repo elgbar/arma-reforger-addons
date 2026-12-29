@@ -22167,7 +22167,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableValue "CENTRAL_EXTRACTION_PINEWOODLAKE_AI"
                }
               }
-              m_sObjectToSpawn "{5E98DCEB06C4B581}Prefabs/Scenarios/SP02/AS_SF_GROUP.et"
+              m_sObjectToSpawn "{013481F049CB12ED}Prefabs/Groups/BLUFOR/OmegaGroups/KS05_SF_GROUP_A.et"
               m_bCanBeGarbageCollected 0
              }
             }
@@ -22414,7 +22414,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableValue "CENTRAL_EXTRACTION_MORTONVALLEY_AI"
                }
               }
-              m_sObjectToSpawn "{5E98DCEB06C4B581}Prefabs/Scenarios/SP02/AS_SF_GROUP.et"
+              m_sObjectToSpawn "{013481F049CB12ED}Prefabs/Groups/BLUFOR/OmegaGroups/KS05_SF_GROUP_A.et"
               m_bCanBeGarbageCollected 0
              }
             }
@@ -28807,7 +28807,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
          }
-         m_sObjectToSpawn "{5E98DCEB06C4B581}Prefabs/Scenarios/SP02/AS_SF_GROUP.et"
+         m_sObjectToSpawn "{013481F049CB12ED}Prefabs/Groups/BLUFOR/OmegaGroups/KS05_SF_GROUP_A.et"
          m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
          m_eAIGroupFormation Line
          m_eAISkill CYLON
@@ -28979,7 +28979,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
          }
-         m_sObjectToSpawn "{5E98DCEB06C4B581}Prefabs/Scenarios/SP02/AS_SF_GROUP.et"
+         m_sObjectToSpawn "{013481F049CB12ED}Prefabs/Groups/BLUFOR/OmegaGroups/KS05_SF_GROUP_A.et"
          m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
          m_eAIGroupFormation Line
          m_eAISkill CYLON
@@ -29151,7 +29151,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
           }
          }
-         m_sObjectToSpawn "{5E98DCEB06C4B581}Prefabs/Scenarios/SP02/AS_SF_GROUP.et"
+         m_sObjectToSpawn "{013481F049CB12ED}Prefabs/Groups/BLUFOR/OmegaGroups/KS05_SF_GROUP_A.et"
          m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
          m_eAIGroupFormation Line
          m_eAISkill CYLON
