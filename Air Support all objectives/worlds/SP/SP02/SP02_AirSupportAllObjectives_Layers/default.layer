@@ -14948,9 +14948,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_aAIActions {
                SCR_ScenarioFrameworkAIActionDisableLOD "{646A8936E095522D}" {
                }
+               SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C71}" {
+                m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C72}" {
+                 m_sLayerName "NoMansLandSovietVehicle1"
+                }
+                m_bCheckSlots 1
+                m_bAllowCargo 0
+               }
                SCR_ScenarioFrameworkAIAddWaypoint "{646A8936F86149F9}" {
                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{646A8936FF443D2E}" {
-                 m_sLayerBaseName "NoMansLandSovietWPGetInNearest1"
+                 m_sLayerBaseName "NoMansLandSovietWPCycle"
                 }
                 m_bAddOnTopOfQueue 1
                 m_bClearPreviousWaypoints 1
