@@ -23793,13 +23793,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C1F62}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C1F73}" {
-          m_sLayerTaskName "SUPPLY_LOAD"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8CE3A4CBA}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -23832,12 +23825,28 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5001}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5002}" {
-          m_sLayerTaskName "SUPPLY_LOAD"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5201}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5202}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5203}" {
+            m_sLayerTaskName "SUPPLY_LOAD"
+           }
+           m_aAcceptableTaskStates {
+            CREATED
+            ASSIGNED
+            PROGRESSED
+           }
+          }
          }
-         m_eTaskUIVisibility LIST_ONLY
+         m_aActions {
+          SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5001}" {
+           m_iMaxNumberOfActivations 1
+           m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5002}" {
+            m_sLayerTaskName "SUPPLY_LOAD"
+           }
+           m_eTaskUIVisibility LIST_ONLY
+          }
+         }
         }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8C3447081}" {
          m_iMaxNumberOfActivations 1
@@ -25426,13 +25435,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2184}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2195}" {
-          m_sLayerTaskName "SUPPLY_LOAD_2"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         SCR_ScenarioFrameworkActionIncrementCounter "{62DE96FF635B18BD}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25567,12 +25569,28 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5003}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5004}" {
-          m_sLayerTaskName "SUPPLY_LOAD_2"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5204}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5205}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5206}" {
+            m_sLayerTaskName "SUPPLY_LOAD_2"
+           }
+           m_aAcceptableTaskStates {
+            CREATED
+            ASSIGNED
+            PROGRESSED
+           }
+          }
          }
-         m_eTaskUIVisibility LIST_ONLY
+         m_aActions {
+          SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5003}" {
+           m_iMaxNumberOfActivations 1
+           m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5004}" {
+            m_sLayerTaskName "SUPPLY_LOAD_2"
+           }
+           m_eTaskUIVisibility LIST_ONLY
+          }
+         }
         }
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D8AD6AE6CC}" {
          m_iMaxNumberOfActivations 1
@@ -25879,13 +25897,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A4005}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A4006}" {
-          m_sLayerTaskName "SUPPLY_LOAD_3"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A400E}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_PROGRESS_COUNTER"
@@ -25912,12 +25923,28 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        m_aActionsOnFailed {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5005}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5006}" {
-          m_sLayerTaskName "SUPPLY_LOAD_3"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5207}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5208}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5209}" {
+            m_sLayerTaskName "SUPPLY_LOAD_3"
+           }
+           m_aAcceptableTaskStates {
+            CREATED
+            ASSIGNED
+            PROGRESSED
+           }
+          }
          }
-         m_eTaskUIVisibility LIST_ONLY
+         m_aActions {
+          SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741F01A5005}" {
+           m_iMaxNumberOfActivations 1
+           m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5006}" {
+            m_sLayerTaskName "SUPPLY_LOAD_3"
+           }
+           m_eTaskUIVisibility LIST_ONLY
+          }
+         }
         }
         SCR_ScenarioFrameworkActionIncrementCounter "{65E2A741F01A4015}" {
          m_iMaxNumberOfActivations 1
@@ -26635,7 +26662,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                    m_aActionsOnWaypointCompleted {
                     SCR_ScenarioFrameworkActionAI "{64F495A688C40946}" {
                      m_Getter SCR_ScenarioFrameworkGetLayerBase "{64F495A6627F18B7}" {
-                      m_sLayerBaseName "HILLS_SAR_A_PILOT"
+                      m_sLayerBaseName "HILLS_SAR_B_PILOT"
                      }
                      m_aAIActions {
                       SCR_ScenarioFrameworkAIAddDummyPriorityAction "{64F495A676E4A351}" {
@@ -26855,7 +26882,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                    m_aActionsOnWaypointCompleted {
                     SCR_ScenarioFrameworkActionAI "{64F495A68322B6E1}" {
                      m_Getter SCR_ScenarioFrameworkGetLayerBase "{64F495A6627F18B7}" {
-                      m_sLayerBaseName "HILLS_SAR_A_PILOT"
+                      m_sLayerBaseName "HILLS_SAR_C_PILOT"
                      }
                      m_aAIActions {
                       SCR_ScenarioFrameworkAIAddDummyPriorityAction "{64F495A676E4A351}" {
@@ -28672,13 +28699,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C23A6}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C23B7}" {
-          m_sLayerTaskName "PICK_UP_1"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2E63}" {
          m_iMaxNumberOfActivations 1
         }
@@ -28844,13 +28864,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C25C8}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C25D9}" {
-          m_sLayerTaskName "PICK_UP_2"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A2F74}" {
          m_iMaxNumberOfActivations 1
         }
@@ -29016,13 +29029,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskNotificationSettings 12
        m_bIsSubtask 1
        m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C27EA}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C27FB}" {
-          m_sLayerTaskName "PICK_UP_3"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
         ASAO_ScenarioFrameworkActionShowNextStep "{65E2A741D01A3085}" {
          m_iMaxNumberOfActivations 1
         }
@@ -29185,15 +29191,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eTaskUIVisibility NONE
        m_eTaskNotificationSettings 28
        m_bIsSubtask 1
-       m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2A0C}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2A1D}" {
-          m_sLayerTaskName "DROP_OFF_HOSPITAL"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
-       }
       }
      }
      coords -1169.955 -20.29 -2118.604
@@ -29304,15 +29301,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskDescription "#AR-SP02_Subtask_Description_Extraction_Transport"
        m_eTaskNotificationSettings 29
        m_bIsSubtask 1
-       m_aTriggerActionsOnFinish {
-        SCR_ScenarioFrameworkActionChangeTaskTaskUIVisibility "{65E2A741E02C2C2E}" {
-         m_iMaxNumberOfActivations 1
-         m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741E02C2C3F}" {
-          m_sLayerTaskName "DROP_OFF_HOSPITAL_SAR"
-         }
-         m_eTaskUIVisibility LIST_ONLY
-        }
-       }
       }
      }
      coords -1169.955 -20.29 -2118.604
