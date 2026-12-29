@@ -20160,6 +20160,127 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            m_eActivationDamageState DESTROYED
           }
+          ASAO_ScenarioFrameworkActionWatchVehicleDamage "{65E2A741F01A411D}" {
+           m_iMaxNumberOfActivations 1
+           m_aWarnings {
+            ASAO_VehicleDamageWarning "{65E2A741F01A4104}" {
+             m_aParts {
+              ENGINE
+             }
+             m_fHealth 0.4
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4101}" {
+               m_sLineName "DAMAGE_ENGINE"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4102}" {
+                m_sLayerName "COPILOT"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4103}" {
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A4108}" {
+             m_aParts {
+              DRIVE_TRAIN
+             }
+             m_fHealth 0.7
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4105}" {
+               m_sLineName "DAMAGE_HULL"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4106}" {
+                m_sLayerName "GUNNER_01"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4107}" {
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A410F}" {
+             m_aParts {
+              ENGINE
+              DRIVE_TRAIN
+             }
+             m_fHealth 0
+             m_aActions {
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A410C}" {
+               m_aActivationConditions {
+                SCR_CustomTriggerConditionsAltitude "{65E2A741F01A410D}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A410E}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_fAltitude 5
+                 m_eComparisonOperator GREATER_THEN
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4109}" {
+                 m_sLineName "MAYDAY"
+                 m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A410A}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A410B}" {
+                 }
+                }
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A4113}" {
+             m_aParts {
+              ROTOR_ASSEMBLY
+             }
+             m_fHealth 0.4
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4110}" {
+               m_sLineName "DAMAGE_MAINROTOR"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4111}" {
+                m_sLayerName "COPILOT"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4112}" {
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A4117}" {
+             m_aParts {
+              FUEL_TANKS
+             }
+             m_fHealth 0.7
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4114}" {
+               m_sLineName "DAMAGE_FUELTANK"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4115}" {
+                m_sLayerName "COPILOT"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4116}" {
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A411C}" {
+             m_aParts {
+              HULL
+             }
+             m_fHealth 0.7
+             m_bOnlyIfRestIntact 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A411A}" {
+               m_sSequenceName "DAMAGE_OVERALL"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4118}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4119}" {
+                  m_sLayerName "COPILOT"
+                 }
+                }
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A411B}" {
+               }
+               m_bPlayImmediately 0
+              }
+             }
+            }
+           }
+          }
           SCR_ScenarioFrameworkActionOnEngineStartedOrStop "{64A6B4C740E5B9FE}" {
            m_iMaxNumberOfActivations 1
            m_aActions {
@@ -20485,6 +20606,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
          m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EEE6E430EE3}" {
          }
+        }
+        SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A411E}" {
+         m_iMaxNumberOfActivations 1
+         m_sLineName "MAYDAY"
+         m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A411F}" {
+          m_sLayerName "COPILOT"
+         }
+         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4120}" {
+         }
+         m_bPlayImmediately 0
         }
        }
        m_sTaskTitle "#AR-SP02_Task_Title_EmergencyLanding"
@@ -25326,6 +25457,32 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
          m_bPlayImmediately 0
         }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A4126}" {
+         m_iDelayInSeconds 30
+         m_iDelayInSecondsMax 30
+         m_aActions {
+          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A412B}" {
+           m_iMaxNumberOfActivations 1
+           m_sSequenceName "CHATTER"
+           m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4127}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4128}" {
+              m_sLayerName "COPILOT"
+             }
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4129}" {
+              m_sLayerName "GUNNER_02"
+             }
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A412A}" {
+              m_sLayerName "GUNNER_01"
+             }
+            }
+           }
+           m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A412C}" {
+           }
+           m_bPlayImmediately 0
+          }
+         }
+        }
         SCR_ScenarioFrameworkActionAI "{65E2A741F01A4018}" {
          m_iMaxNumberOfActivations 1
          m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A4019}" {
@@ -27196,6 +27353,22 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         SCR_ScenarioFrameworkActionIncrementCounter "{64A8906B446FF721}" {
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_FINISHED_COUNTER"
+        }
+        SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A4124}" {
+         m_iMaxNumberOfActivations 1
+         m_sSequenceName "SAD_CONVOY_COMPLETION"
+         m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4121}" {
+          m_aGetters {
+           SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4122}" {
+            m_sLayerName "COPILOT"
+           }
+           SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4123}" {
+           }
+          }
+         }
+         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4125}" {
+         }
+         m_bPlayImmediately 0
         }
        }
        m_aActionsOnFailed {

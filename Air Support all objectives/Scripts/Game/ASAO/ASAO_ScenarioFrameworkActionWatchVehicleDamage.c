@@ -1,0 +1,152 @@
+//! One warning of ASAO_ScenarioFrameworkActionWatchVehicleDamage.
+[BaseContainerProps()]
+class ASAO_VehicleDamageWarning
+{
+	[Attribute(desc: "Parts to watch. One damaged part is enough.", uiwidget: UIWidgets.ComboBox, enumType: EVehicleHitZoneGroup)]
+	ref array<EVehicleHitZoneGroup> m_aParts;
+
+	[Attribute(defvalue: "0.7", desc: "Warn when a part has this much health or less. 1 is intact, 0 is destroyed.", params: "0 1 0.01")]
+	float m_fHealth;
+
+	[Attribute(defvalue: "0", desc: "Skip this warning if another one already applies")]
+	bool m_bOnlyIfRestIntact;
+
+	[Attribute(desc: "What to do when the warning applies")]
+	ref array<ref SCR_ScenarioFrameworkActionBase> m_aActions;
+
+	bool m_bGiven;
+}
+
+//! Watches the parts of a vehicle and runs actions when they get damaged, for example to play a voice line.
+//! Each warning is given once, and again only if the part has been repaired in between.
+[BaseContainerProps(), SCR_ContainerActionTitle()]
+class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActionBase
+{
+	[Attribute(desc: "Vehicle to watch (Optional if action is attached on Slot that spawns target entity)")]
+	ref SCR_ScenarioFrameworkGet m_Getter;
+
+	[Attribute(desc: "Warnings, most important first. Only one is given at a time.")]
+	ref array<ref ASAO_VehicleDamageWarning> m_aWarnings;
+
+	[Attribute(defvalue: "8", desc: "Shortest time between two warnings, in seconds", params: "0 inf 1")]
+	int m_iPause;
+
+	protected int m_iSecondsToWait;
+
+	protected static const int CHECK_INTERVAL_MS = 1000;
+
+	//------------------------------------------------------------------------------------------------
+	override void OnActivate(IEntity object)
+	{
+		if (!CanActivate())
+			return;
+
+		if (!ValidateInputEntity(object, m_Getter, m_Entity))
+			return;
+
+		ScriptCallQueue queue = SCR_ScenarioFrameworkSystem.GetCallQueuePausable();
+		queue.Remove(CheckDamage);
+		queue.CallLater(CheckDamage, CHECK_INTERVAL_MS, true);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected void CheckDamage()
+	{
+		if (m_iSecondsToWait > 0)
+			m_iSecondsToWait--;
+
+		if (!m_Entity)
+			return;
+
+		SCR_DamageManagerComponent damageManager = SCR_DamageManagerComponent.GetDamageManager(m_Entity);
+		if (!damageManager)
+			return;
+
+		array<HitZone> hitZones = {};
+		damageManager.GetAllHitZonesInHierarchy(hitZones);
+
+		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
+		{
+			SCR_HitZone damagedPart = FindDamagedPart(warning, hitZones);
+			if (!damagedPart)
+			{
+				warning.m_bGiven = false;
+				continue;
+			}
+
+			if (warning.m_bGiven || m_iSecondsToWait > 0)
+				continue;
+
+			bool skip = warning.m_bOnlyIfRestIntact && IsAnyWarningGiven();
+			warning.m_bGiven = true;
+			if (skip)
+				continue;
+
+			Print(string.Format("ASAO: Damage warning, %1 is at %2 percent", damagedPart.GetName(), Math.Round(damagedPart.GetHealthScaled() * 100)), LogLevel.NORMAL);
+			m_iSecondsToWait = m_iPause;
+
+			foreach (SCR_ScenarioFrameworkActionBase action : warning.m_aActions)
+			{
+				action.OnActivate(m_Entity);
+			}
+		}
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected SCR_HitZone FindDamagedPart(notnull ASAO_VehicleDamageWarning warning, notnull array<HitZone> hitZones)
+	{
+		foreach (HitZone hitZone : hitZones)
+		{
+			SCR_HitZone part = SCR_HitZone.Cast(hitZone);
+			if (!part || part.GetHealthScaled() > warning.m_fHealth)
+				continue;
+
+			// The body parts of the crew use the same group numbers as the parts of a vehicle
+			if (warning.m_aParts.Contains(part.GetHitZoneGroup()) && !ChimeraCharacter.Cast(part.GetOwner()))
+				return part;
+		}
+
+		return null;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool IsAnyWarningGiven()
+	{
+		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
+		{
+			if (warning.m_bGiven)
+				return true;
+		}
+
+		return false;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	override array<ref SCR_ScenarioFrameworkActionBase> GetSubActions()
+	{
+		array<ref SCR_ScenarioFrameworkActionBase> allActions = {};
+		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
+		{
+			foreach (SCR_ScenarioFrameworkActionBase action : warning.m_aActions)
+			{
+				allActions.Insert(action);
+			}
+		}
+
+		return allActions;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	override void RestoreToDefault()
+	{
+		super.RestoreToDefault();
+
+		SCR_ScenarioFrameworkSystem.GetCallQueuePausable().Remove(CheckDamage);
+		m_iSecondsToWait = 0;
+
+		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
+		{
+			warning.m_bGiven = false;
+		}
+	}
+}
