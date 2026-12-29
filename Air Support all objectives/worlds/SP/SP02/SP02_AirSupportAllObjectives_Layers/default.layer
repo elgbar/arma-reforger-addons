@@ -283,6 +283,28 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{F059F2762322F0AE}Prefabs/Systems/S
 ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
  coords 10167.286 2.531 1516.795
 }
+$grp ASAO_TreeClearingEntity {
+ {
+  coords 11944.8 19.359 1907
+  m_fRadius 3
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11945.75 19.055 1917
+  m_fRadius 3
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11949.85 18.539 1929.85
+  m_fRadius 5
+  m_sLayerName "FARP_LANCRE"
+ }
+ {
+  coords 11965.75 16.019 1949.35
+  m_fRadius 5
+  m_sLayerName "FARP_LANCRE"
+ }
+}
 $grp GenericEntity {
  Loudspeaker {
   components {
@@ -2675,28 +2697,6 @@ SCR_LoadoutManager LoadoutManager_USxUSSR {
 SCR_MapLocator {
  coords 10167.482 2.531 1514.152
  m_WorldDirections SCR_MapLocationQuadHint "{5AAA8B37D1168EEB}" : "{ABA21F381437DFE8}Configs/Map/MapLocatorHints/LocationHintsEveron.conf" {
- }
-}
-$grp ASAO_TreeClearingEntity {
- {
-  coords 11944.8 19.359 1907
-  m_fRadius 3
-  m_sLayerName "FARP_LANCRE"
- }
- {
-  coords 11945.75 19.055 1917
-  m_fRadius 3
-  m_sLayerName "FARP_LANCRE"
- }
- {
-  coords 11949.85 18.539 1929.85
-  m_fRadius 5
-  m_sLayerName "FARP_LANCRE"
- }
- {
-  coords 11965.75 16.019 1949.35
-  m_fRadius 5
-  m_sLayerName "FARP_LANCRE"
  }
 }
 SplineShapeEntity {
@@ -19019,8 +19019,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
         }
        }
-       coords -33.341 0.768 10.243
-       angles -1.546 114 1.271
+       coords -0.171 -0.026 -7.185
+       angles -1.764 162.712 -0.279
       }
       FARP4Equipment {
        components {
@@ -19032,8 +19032,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_VehicleGadget_US.et"
         }
        }
-       coords -33.132 1.331 10.135
-       angles -1.546 115.5 1.271
+       coords -0.133 0.551 -7.42
+       angles 1.719 -14.892 0.311
       }
       FARP4MedicalStack {
        components {
@@ -19041,8 +19041,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{B33E74A024F0C8EA}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V5.et"
         }
        }
-       coords -32.76 0.809 11.84
-       angles -1.3 104 1.516
+       coords -1.878 0.036 -7.095
+       angles 1.137 23.504 1.259
       }
       FARP4Medical {
        components {
@@ -19054,8 +19054,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et"
         }
        }
-       coords -32.607 1.095 11.763
-       angles -1.3 105.5 1.516
+       coords -1.828 0.415 -6.901
+       angles 1.143 25.004 1.323
       }
       FARP4AmmoStack {
        components {
@@ -19063,8 +19063,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
         }
        }
-       coords -32.179 0.85 13.437
-       angles -1.468 119 1.2
+       coords -3.352 0.045 -6.276
+       angles 0.952 38.502 1.582
       }
       FARP4Ammo {
        components {
@@ -19076,8 +19076,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et"
         }
        }
-       coords -31.979 1.431 13.312
-       angles -1.468 120.5 1.2
+       coords -3.208 0.624 -6.121
+       angles 0.842 43.418 1.699
       }
       FARP4Dirt01 {
        components {
