@@ -18550,6 +18550,55 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     }
     coords 0 0 0
     {
+     GenericEntity FARP4SlotTrigger : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
+      components {
+       SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
+          m_fAreaRadius 30
+          m_aPrefabFilter {
+           SCR_ScenarioFrameworkPrefabFilter "{65E2A741F01A4034}" {
+            m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
+            m_bIncludeChildren 1
+           }
+          }
+          m_bOnce 1
+          m_aEntityEnteredActions {
+           SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4035}" {
+            m_iMaxNumberOfActivations 1
+            m_sLineName "AMMO_RELOADING"
+            m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4036}" {
+             m_sLayerName "COPILOT"
+            }
+            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4037}" {
+            }
+            m_bPlayImmediately 0
+           }
+          }
+          m_aEntityLeftActions {
+           SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A4038}" {
+            m_iMaxNumberOfActivations 1
+            m_sSequenceName "LEAVING_FARP"
+            m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4039}" {
+             m_aGetters {
+              SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A403A}" {
+               m_sLayerName "COPILOT"
+              }
+              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A403B}" {
+              }
+             }
+            }
+            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A403C}" {
+            }
+            m_bPlayImmediately 0
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
      $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
       FARP4Mat01 {
        components {
@@ -18964,6 +19013,72 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        coords -39.315 1.053 10.29
        angles 0 -60.677 0
       }
+      FARP4EquipmentStack {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
+        }
+       }
+       coords -33.341 0.768 10.243
+       angles -1.546 114 1.271
+      }
+      FARP4Equipment {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4040}" {
+          }
+         }
+         m_sObjectToSpawn "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_VehicleGadget_US.et"
+        }
+       }
+       coords -33.132 1.331 10.135
+       angles -1.546 115.5 1.271
+      }
+      FARP4MedicalStack {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{B33E74A024F0C8EA}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V5.et"
+        }
+       }
+       coords -32.76 0.809 11.84
+       angles -1.3 104 1.516
+      }
+      FARP4Medical {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4041}" {
+          }
+         }
+         m_sObjectToSpawn "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et"
+        }
+       }
+       coords -32.607 1.095 11.763
+       angles -1.3 105.5 1.516
+      }
+      FARP4AmmoStack {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_sObjectToSpawn "{DF6A4040983447C4}Prefabs/Props/Military/AmmoBoxes/EquipmentBoxStack/US/EquipmentBoxStack_US_01_V6.et"
+        }
+       }
+       coords -32.179 0.85 13.437
+       angles -1.468 119 1.2
+      }
+      FARP4Ammo {
+       components {
+        SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+         m_aActivationActions {
+          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4042}" {
+          }
+         }
+         m_sObjectToSpawn "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et"
+        }
+       }
+       coords -31.979 1.431 13.312
+       angles -1.468 120.5 1.2
+      }
       FARP4Dirt01 {
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
@@ -18980,7 +19095,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 1.3 0.252 2.1
-       angles 0 0 0
       }
       FARP4Dirt03 {
        components {
@@ -18998,7 +19112,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 0.3 0.297 -2.1
-       angles 0 0 0
       }
       FARP4Dirt05 {
        components {
@@ -19016,7 +19129,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords -6.668 0.373 0.191
-       angles 0 0 0
       }
       FARP4Dirt07 {
        components {
@@ -19034,7 +19146,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 5.777 0.216 0.007
-       angles 0 0 0
       }
       FARP4Dirt09 {
        components {
@@ -19052,7 +19163,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 5.89 0.117 5.89
-       angles 0 0 0
       }
       FARP4Dirt11 {
        components {
@@ -19070,55 +19180,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 11.172 -0.066 11.172
-       angles 0 0 0
       }
-     }
-     GenericEntity FARP4SlotTrigger : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
-      components {
-       SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
-        m_aPlugins {
-         SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
-          m_fAreaRadius 30
-          m_aPrefabFilter {
-           SCR_ScenarioFrameworkPrefabFilter "{65E2A741F01A4034}" {
-            m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
-            m_bIncludeChildren 1
-           }
-          }
-          m_bOnce 1
-          m_aEntityEnteredActions {
-           SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A4035}" {
-            m_iMaxNumberOfActivations 1
-            m_sLineName "AMMO_RELOADING"
-            m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4036}" {
-             m_sLayerName "COPILOT"
-            }
-            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4037}" {
-            }
-           }
-          }
-          m_aEntityLeftActions {
-           SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A4038}" {
-            m_iMaxNumberOfActivations 1
-            m_sSequenceName "LEAVING_FARP"
-            m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4039}" {
-             m_aGetters {
-              SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A403A}" {
-               m_sLayerName "COPILOT"
-              }
-              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A403B}" {
-              }
-             }
-            }
-            m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A403C}" {
-            }
-           }
-          }
-         }
-        }
-       }
-      }
-      coords 0 0 0
      }
      GenericEntity FARP_LANCRE_MARKER : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
       components {
