@@ -264,6 +264,7 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{F059F2762322F0AE}Prefabs/Systems/S
   }
   SCR_TimeAndWeatherHandlerComponent "{613C99B78F9E5161}" {
    m_fDayTimeAcceleration 0.1
+   m_fNightTimeAcceleration 0.1
    m_bUsePredefineStartingTimeAndWeather 1
    m_aStartingWeatherAndTime {
     SCR_TimeAndWeatherState "{6488A00F6CBEE40A}" {
