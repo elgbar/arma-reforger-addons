@@ -26350,11 +26350,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sTaskIconName "Icon_M_Task_Search"
          m_bIsSubtask 1
          m_aTriggerActionsOnFinish {
-          SCR_ScenarioFrameworkActionChangeTaskState "{645E917BAA716ED2}" {
-           m_Getter SCR_ScenarioFrameworkGetTask "{62ACE4DC27B277BE}" {
-            m_sLayerTaskName "HILLS_SAR"
+          SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5401}" {
+           m_iDelayInSeconds 1
+           m_aActions {
+            SCR_ScenarioFrameworkActionChangeTaskState "{645E917BAA716ED2}" {
+             m_Getter SCR_ScenarioFrameworkGetTask "{62ACE4DC27B277BE}" {
+              m_sLayerTaskName "HILLS_SAR"
+             }
+             m_eTaskState PROGRESSED
+            }
            }
-           m_eTaskState PROGRESSED
           }
           SCR_ScenarioFrameworkActionDeleteMarker "{64CE90F5AEB1B0C4}" {
            m_iMaxNumberOfActivations 1
