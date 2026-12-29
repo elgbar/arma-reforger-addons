@@ -15567,17 +15567,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_aActivationActions {
         SCR_ScenarioFrameworkActionAI "{65E2A741F01A3C11}" {
          m_aAIActions {
-          SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A3C12}" {
-           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C13}" {
-            m_sLayerBaseName "ENTERVehicleSlotWaypoint14"
+          SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C12}" {
+           m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C13}" {
+            m_sLayerName "StPierra_DespawnVehicleForBoarding03"
            }
-           m_bAddOnTopOfQueue 1
-           m_bClearPreviousWaypoints 1
+           m_bCheckSlots 1
+           m_bAllowCargo 0
           }
          }
         }
        }
        m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+       m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
        m_eAISkill VETERAN
       }
      }
@@ -15630,17 +15631,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_aActivationActions {
         SCR_ScenarioFrameworkActionAI "{65E2A741F01A3C21}" {
          m_aAIActions {
-          SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A3C22}" {
-           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C23}" {
-            m_sLayerBaseName "ENTERVehicleSlotWaypoint15"
+          SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C22}" {
+           m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C23}" {
+            m_sLayerName "StPierra_DespawnVehicleForBoarding01"
            }
-           m_bAddOnTopOfQueue 1
-           m_bClearPreviousWaypoints 1
+           m_bCheckSlots 1
+           m_bAllowCargo 0
           }
          }
         }
        }
        m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+       m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
        m_eAISkill VETERAN
       }
      }
@@ -15846,6 +15848,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           "USSR_BASE_AI2"
          }
         }
+        SCR_ScenarioFrameworkActionAI "{65E2A741F01A3C51}" {
+         m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C52}" {
+          m_sLayerBaseName "USSR_BASE_AI2"
+         }
+         m_aAIActions {
+          SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C53}" {
+           m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C54}" {
+            m_sLayerName "StPierra_DespawnVehicleForBoarding01"
+           }
+           m_bCheckSlots 1
+           m_bAllowCargo 0
+          }
+         }
+        }
        }
        m_sObjectToSpawn "{254289B9C09904AB}Prefabs/Vehicles/Wheeled/BRDM2/BRDM2.et"
        m_sID "BRDM4"
@@ -15862,6 +15878,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_iMaxNumberOfActivations 1
          m_aNameOfObjectsToSpawnOnActivation {
           "USSR_BASE_AI1"
+         }
+        }
+        SCR_ScenarioFrameworkActionAI "{65E2A741F01A3C61}" {
+         m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C62}" {
+          m_sLayerBaseName "USSR_BASE_AI1"
+         }
+         m_aAIActions {
+          SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C63}" {
+           m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C64}" {
+            m_sLayerName "StPierra_DespawnVehicleForBoarding03"
+           }
+           m_bCheckSlots 1
+           m_bAllowCargo 0
+          }
          }
         }
        }
@@ -28535,17 +28565,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_aAIActions {
                 SCR_ScenarioFrameworkAIActionDisableLOD "{645CB52110C7E361}" {
                 }
-                SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A3C32}" {
-                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C33}" {
-                  m_sLayerBaseName "WEST_COAST_CAS_A_USSR_WP_GETIN"
+                SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C32}" {
+                 m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C33}" {
+                  m_sLayerName "WEST_COAST_CAS_A_USSR_VEHICLE"
                  }
-                 m_bAddOnTopOfQueue 1
-                 m_bClearPreviousWaypoints 1
+                 m_bCheckSlots 1
+                 m_bAllowCargo 0
                 }
                }
               }
              }
              m_sObjectToSpawn "{701EB3E07E9AC55A}Prefabs/Scenarios/SP02/Group_USSR_Crew.et"
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
             }
            }
            coords 69.793 -2.204 8.305
@@ -28876,12 +28907,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_aActivationActions {
               SCR_ScenarioFrameworkActionAI "{65E2A741F01A3C41}" {
                m_aAIActions {
-                SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A3C42}" {
-                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A3C43}" {
-                  m_sLayerBaseName "WEST_COAST_CAS_A_US_WP_GETIN"
+                SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A3C42}" {
+                 m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3C43}" {
+                  m_sLayerName "WEST_COAST_CAS_A_US_CAR"
                  }
-                 m_bAddOnTopOfQueue 1
-                 m_bClearPreviousWaypoints 1
+                 m_bCheckSlots 1
+                 m_bAllowCargo 0
                 }
                }
               }
@@ -28905,6 +28936,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               }
              }
              m_sObjectToSpawn "{3BF36BDEEB33AEC9}Prefabs/Groups/BLUFOR/Group_US_SentryTeam.et"
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
             }
            }
            coords 62.735 -6.973 35.078
