@@ -32830,18 +32830,21 @@ MusicManager : "{CF8E5350439E5880}Prefabs/Sounds/Music/MusicManager_SP02.et" {
    Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
    "Music Name" "SOUND_COASTLINE"
    Priority 10
+   Interruptible 0
    Categories 0x1 0
   }
   ASAO_BackgroundMusic "{65E2A741F01A5303}" {
    Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
    "Music Name" "SOUND_FOREST"
    Priority 10
+   Interruptible 0
    Categories 0x1 0
   }
   ASAO_BackgroundMusic "{65E2A741F01A5304}" {
    Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
    "Music Name" "SOUND_VILLAGE"
    Priority 10
+   Interruptible 0
    Categories 0x1 0
   }
  }
