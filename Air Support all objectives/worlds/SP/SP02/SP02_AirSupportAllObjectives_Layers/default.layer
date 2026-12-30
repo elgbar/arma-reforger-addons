@@ -26569,6 +26569,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                 }
                }
+               SCR_ScenarioFrameworkActionAI "{65E2A741F01A5608}" {
+                m_aAIActions {
+                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5609}" {
+                  m_aActionsOnAICountChanged {
+                   SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A560A}" {
+                    m_aActivationConditions {
+                     SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A560B}" {
+                      m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A560C}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_aAcceptableTaskStates {
+                       CREATED
+                       ASSIGNED
+                       PROGRESSED
+                      }
+                     }
+                    }
+                    m_aActions {
+                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A560D}" {
+                      m_iMaxNumberOfActivations 1
+                      m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A560E}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_eTaskState FAILED
+                     }
+                    }
+                   }
+                  }
+                  m_eComparisonOperator LESS_OR_EQUAL
+                 }
+                }
+               }
               }
               m_sObjectToSpawn "{A3983F27553517D5}Prefabs/Scenarios/SP02/US_Pilots.et"
              }
@@ -26791,6 +26823,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  }
                 }
                }
+               SCR_ScenarioFrameworkActionAI "{65E2A741F01A560F}" {
+                m_aAIActions {
+                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5610}" {
+                  m_aActionsOnAICountChanged {
+                   SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5611}" {
+                    m_aActivationConditions {
+                     SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5612}" {
+                      m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5613}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_aAcceptableTaskStates {
+                       CREATED
+                       ASSIGNED
+                       PROGRESSED
+                      }
+                     }
+                    }
+                    m_aActions {
+                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A5614}" {
+                      m_iMaxNumberOfActivations 1
+                      m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5615}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_eTaskState FAILED
+                     }
+                    }
+                   }
+                  }
+                  m_eComparisonOperator LESS_OR_EQUAL
+                 }
+                }
+               }
               }
               m_sObjectToSpawn "{A3983F27553517D5}Prefabs/Scenarios/SP02/US_Pilots.et"
              }
@@ -27010,6 +27074,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  SCR_ScenarioFrameworkActionEndMission "{648EC65C5CDC9510}" {
                   m_bOverrideGameOverType 1
                   m_eOverriddenGameOverType END4
+                 }
+                }
+               }
+               SCR_ScenarioFrameworkActionAI "{65E2A741F01A5616}" {
+                m_aAIActions {
+                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5617}" {
+                  m_aActionsOnAICountChanged {
+                   SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5618}" {
+                    m_aActivationConditions {
+                     SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5619}" {
+                      m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A561A}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_aAcceptableTaskStates {
+                       CREATED
+                       ASSIGNED
+                       PROGRESSED
+                      }
+                     }
+                    }
+                    m_aActions {
+                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A561B}" {
+                      m_iMaxNumberOfActivations 1
+                      m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A561C}" {
+                       m_sLayerTaskName "HILLS_SAR"
+                      }
+                      m_eTaskState FAILED
+                     }
+                    }
+                   }
+                  }
+                  m_eComparisonOperator LESS_OR_EQUAL
                  }
                 }
                }
