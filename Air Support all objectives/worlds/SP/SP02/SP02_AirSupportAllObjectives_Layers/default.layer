@@ -19809,6 +19809,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SCR_ScenarioFrameworkPluginSpawnPoint "{6306920C1DD6E59D}" {
            m_bPassSpawnedEntity 0
            m_aActionsOnSpawnPointUsed {
+            ASAO_ScenarioFrameworkActionBackgroundMusic "{65E2A741F01A5305}" {
+             m_iMaxNumberOfActivations 1
+             m_iInterval 330
+            }
             SCR_ScenarioFrameworkActionShowLayout "{64F897180C9BB3A2}" {
              m_sLayout "{265245C299401BF6}UI/layouts/Menus/ContentBrowser/DownloadManager/ScrollBackground.layout"
              m_fFadeIn 0.1
@@ -32821,12 +32825,23 @@ GenericEntity : "{CF84120477F3A54E}Prefabs/Compositions/Misc/SubCompositions/Fur
 }
 MusicManager : "{CF8E5350439E5880}Prefabs/Sounds/Music/MusicManager_SP02.et" {
  coords 10169.807 2.531 1514.615
- "Time between music" 480
  Music {
-  SCR_LocationMusic "{65E2A741F01A5301}" {
+  ASAO_BackgroundMusic "{65E2A741F01A5302}" {
    Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
+   "Music Name" "SOUND_COASTLINE"
    Priority 10
-   "Time between repeats" 480
+   Categories 0x1 0
+  }
+  ASAO_BackgroundMusic "{65E2A741F01A5303}" {
+   Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
+   "Music Name" "SOUND_FOREST"
+   Priority 10
+   Categories 0x1 0
+  }
+  ASAO_BackgroundMusic "{65E2A741F01A5304}" {
+   Acp "{3C1FA7E70061D313}Sounds/Music/SP02/Music_SP02.acp"
+   "Music Name" "SOUND_VILLAGE"
+   Priority 10
    Categories 0x1 0
   }
  }
