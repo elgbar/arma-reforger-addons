@@ -26929,6 +26929,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                   m_sLayerTaskName "HILLS_SAR_SEARCH"
                  }
                 }
+                ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A5512}" {
+                 m_iMaxNumberOfActivations 1
+                 m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5513}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_sSquadSlot "HILLS_SAR_C_PILOT"
+                 m_sLandingTriggerSlot "HILLS_SAR_C_TRIGGER_LANDING"
+                 m_sBoardingWaypointSlot "HILLS_SAR_C_WP_GETIN"
+                }
                }
               }
              }
@@ -27113,7 +27122,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{A3983F27553517D5}Prefabs/Scenarios/SP02/US_Pilots.et"
              }
             }
-            coords 17.842 -0.156 -12.388
+            coords 9.272 1.41 -4.778
            }
            GenericEntity HILLS_SAR_C_HELICOPTER : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
             components {
@@ -27135,8 +27144,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{70BAEEFC2D3FEE64}Prefabs/Vehicles/Helicopters/UH1H/UH1H.et"
              }
             }
-            coords 24.473 -0.938 -17.116
-            angles 0 90.542 0
+            coords 33.033 -0.157 -21.683
+            angles 0 120.707 0
            }
            GenericEntity HILLS_SAR_C_WP_GETIN : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
             components {
@@ -28168,14 +28177,24 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sSpecificPrefabName "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
                 }
                }
-               m_bOnce 1
               }
              }
              m_aTriggerActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{647691567E9E72F2}" {
-               m_iMaxNumberOfActivations 1
-               m_Getter SCR_ScenarioFrameworkGetLayerBase "{64769156400F5704}" {
-                m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DOTS1"
+              ASAO_ScenarioFrameworkActionOncePerPass "{65E2A741F01A5601}" {
+               m_aActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047DD552C6C}" {
+                 m_sLineName "SAD_CONVOY_CP1"
+                 m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65067414078B19AB}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65067417A8B2D7EE}" {
+                 }
+                 m_bPlayImmediately 0
+                }
+                ASAO_ScenarioFrameworkActionRandomWait "{65E2A741F01A5602}" {
+                 m_sFirstWaypointSlot "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_SHORT"
+                 m_sLastWaypointSlot "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_LONG"
+                }
                }
               }
               SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047DD552C6C}" {
