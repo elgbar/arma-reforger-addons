@@ -24419,7 +24419,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_eTypeOfTask NONE
             m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
-            m_sTaskIconName "Icon_M_Task_Get_In"
+            m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
             m_bIsSubtask 1
             m_aTriggerActionsOnFinish {
@@ -24570,7 +24570,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_eTypeOfTask NONE
             m_eTaskUIVisibility NONE
             m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
-            m_sTaskIconName "Icon_M_Task_Get_In"
+            m_sTaskIconName "Icon_M_Task_Get_Out"
             m_eTaskNotificationSettings 14
             m_bIsSubtask 1
             m_aTriggerActionsOnFinish {
@@ -26515,6 +26515,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_eActivationType ON_TRIGGER_ACTIVATION
               m_sTaskTitle "#AR-SP02_Subtask_Title_PickUp"
               m_sTaskDescription "#AR-SP02_Subtask_Description_SAR_PickUp"
+              m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+              m_sTaskIconName "Icon_M_Task_Get_In"
               m_bIsSubtask 1
               m_sParentLayerTask "HILLS_SAR"
               m_aTriggerActionsOnFinish {
@@ -26735,6 +26737,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_eActivationType ON_TRIGGER_ACTIVATION
               m_sTaskTitle "#AR-SP02_Subtask_Title_PickUp"
               m_sTaskDescription "#AR-SP02_Subtask_Description_SAR_PickUp"
+              m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+              m_sTaskIconName "Icon_M_Task_Get_In"
               m_bIsSubtask 1
               m_sParentLayerTask "HILLS_SAR"
               m_aTriggerActionsOnFinish {
@@ -26955,6 +26959,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_eActivationType ON_TRIGGER_ACTIVATION
               m_sTaskTitle "#AR-SP02_Subtask_Title_PickUp"
               m_sTaskDescription "#AR-SP02_Subtask_Description_SAR_PickUp"
+              m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+              m_sTaskIconName "Icon_M_Task_Get_In"
               m_bIsSubtask 1
               m_sParentLayerTask "HILLS_SAR"
               m_aTriggerActionsOnFinish {
@@ -29214,6 +29220,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_sTaskTitle "#AR-SP02_Subtask_Title_Transport"
        m_sTaskDescription "#AR-SP02_Subtask_Description_Extraction_Transport"
        m_eTaskUIVisibility NONE
+       m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+       m_sTaskIconName "Icon_M_Task_Get_Out"
        m_eTaskNotificationSettings 28
        m_bIsSubtask 1
       }
@@ -29323,7 +29331,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
        m_eActivationType ON_TRIGGER_ACTIVATION
        m_sTaskTitle "#AR-SP02_Subtask_Title_Transport"
-       m_sTaskDescription "#AR-SP02_Subtask_Description_Extraction_Transport"
+       m_sTaskDescription "Transport the rescued pilots to the military hospital at FOB Arizona."
+       m_sTaskIconSet "{10C0A9A305E8B3A4}UI/Imagesets/Tasks/Task_Icons.imageset"
+       m_sTaskIconName "Icon_M_Task_Get_Out"
        m_eTaskNotificationSettings 29
        m_bIsSubtask 1
       }
