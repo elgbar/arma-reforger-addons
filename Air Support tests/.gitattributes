@@ -1,0 +1,2 @@
+# Git on Windows would turn this into a file that bash cannot run
+*.sh text eol=lf
