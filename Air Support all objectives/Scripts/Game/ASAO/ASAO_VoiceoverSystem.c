@@ -1,42 +1,26 @@
 //! Some voice lines of SP02 have a wrong sound name, subtitle or speaker in the voice data of the game.
 //! Corrects them when they are played.
-//! Also lets warnings end the small talk of the crew.
 modded class SCR_VoiceoverSystem
 {
-	protected string m_sASAO_SmallTalk;
-
-	//! World time in milliseconds
-	protected float m_fASAO_QuietUntil;
+	protected bool m_bASAO_ReginaReported;
 
 	//------------------------------------------------------------------------------------------------
-	bool ASAO_CanStartSmallTalk()
+	//! The conversations about the helicopter and the radio station both start with "Regina in sight", it is only said once
+	override protected void PlayFromQueue(bool start = false)
 	{
-		return !IsPlaying() && GetWorld().GetWorldTime() >= m_fASAO_QuietUntil;
-	}
+		if (!m_aQueue.IsEmpty())
+		{
+			string eventName = m_aQueue[0].GetSoundEventName();
+			if (eventName == "SOUND_VO_DESTROYHELICOPTER_ARRIVAL_GOOSE_01" || eventName == "SOUND_VO_DESTROYRADIOSTATION_ARRIVAL_GOOSE_01")
+			{
+				if (m_bASAO_ReginaReported)
+					m_aQueue.RemoveOrdered(0);
 
-	//------------------------------------------------------------------------------------------------
-	//! \param sequenceName Conversation that ASAO_StopSmallTalk may end
-	void ASAO_SetSmallTalk(string sequenceName)
-	{
-		m_sASAO_SmallTalk = sequenceName;
-	}
+				m_bASAO_ReginaReported = true;
+			}
+		}
 
-	//------------------------------------------------------------------------------------------------
-	//! Ends the small talk of the crew, other conversations go on
-	//! \param quietTime How long no new small talk may start, in seconds
-	void ASAO_StopSmallTalk(int quietTime)
-	{
-		m_fASAO_QuietUntil = Math.Max(m_fASAO_QuietUntil, GetWorld().GetWorldTime() + quietTime * 1000);
-
-		if (m_sASAO_SmallTalk.IsEmpty() || m_sCurrentSequence != m_sASAO_SmallTalk)
-			return;
-
-		m_sASAO_SmallTalk = string.Empty;
-		if (!IsPlaying())
-			return;
-
-		m_aQueue.Clear();
-		Stop();
+		super.PlayFromQueue(start);
 	}
 
 	//------------------------------------------------------------------------------------------------

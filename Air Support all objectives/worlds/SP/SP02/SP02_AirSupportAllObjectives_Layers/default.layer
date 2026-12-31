@@ -19650,7 +19650,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkActionRandomAction "{66D6964E1DF17056}" {
              m_iMaxNumberOfActivations 1
              m_aActions {
-              ASAO_ScenarioFrameworkActionSmallTalk "{665883A298247855}" {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883A298247855}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_1"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -19670,7 +19670,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                m_bPlayImmediately 0
               }
-              ASAO_ScenarioFrameworkActionSmallTalk "{665883DA4333F288}" {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA4333F288}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_2"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -19690,7 +19690,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                m_bPlayImmediately 0
               }
-              ASAO_ScenarioFrameworkActionSmallTalk "{665883DA452647D9}" {
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA452647D9}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_3"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -20618,9 +20618,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
         }
-        ASAO_ScenarioFrameworkActionStopSmallTalk "{65E2A741F01A5702}" {
-         m_iQuietTime 600
-        }
         SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B0D3D995302B61}" {
          m_iMaxNumberOfActivations 1
          m_sLineName "DAMAGE_TAILROTOR"
@@ -21434,6 +21431,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      components {
       SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
        m_aActivationActions {
+        SCR_ScenarioFrameworkCreateVariable "{65E2A741F01A570F}" {
+         m_sVariableName "MONTIGNAC_CALLED"
+         m_sVariableValue "0"
+        }
         SCR_ScenarioFrameworkActionWaitAndExecute "{645D04D3EAD14A9B}" {
          m_iDelayInSeconds 1
          m_iDelayInSecondsMax 0
@@ -21468,21 +21469,35 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              m_eTaskState PROGRESSED
             }
-            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4F88783A90E}" {
-             m_iMaxNumberOfActivations 1
-             m_sSequenceName "CAS_MONTIGNAC_ARRIVAL"
-             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC17862D5E3}" {
-              m_aGetters {
-               SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC17AAE293B}" {
-                m_sLayerName "COPILOT"
-               }
-               SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-               }
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5705}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkVariableValueCondition "{65E2A741F01A5703}" {
+               m_sVariableName "MONTIGNAC_CALLED"
+               m_sVariableValueToCheck "0"
               }
              }
-             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC14EFD7A67}" {
+             m_aActions {
+              SCR_ScenarioFrameworkSetVariable "{65E2A741F01A5704}" {
+               m_sVariableName "MONTIGNAC_CALLED"
+               m_sVariableValue "1"
+              }
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4F88783A90E}" {
+               m_iMaxNumberOfActivations 1
+               m_sSequenceName "CAS_MONTIGNAC_ARRIVAL"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC17862D5E3}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC17AAE293B}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                 }
+                }
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC14EFD7A67}" {
+               }
+               m_bPlayImmediately 0
+              }
              }
-             m_bPlayImmediately 0
             }
            }
           }
@@ -21542,21 +21557,35 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_FINISHED_COUNTER"
         }
-        SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4F8A5860EFC}" {
-         m_iMaxNumberOfActivations 1
-         m_sSequenceName "CAS_MONTIGNAC_COMPLETION"
-         m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC11CD6354C}" {
-          m_aGetters {
-           SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC11EC6870C}" {
-            m_sLayerName "COPILOT"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5708}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5706}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5707}" {
+            m_sLayerTaskName "CAS_MONTIGNAC_EAST"
            }
-           SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+           m_aAcceptableTaskStates {
+            COMPLETED
            }
           }
          }
-         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC0DC56E266}" {
+         m_aActions {
+          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4F8A5860EFC}" {
+           m_iMaxNumberOfActivations 1
+           m_sSequenceName "CAS_MONTIGNAC_COMPLETION"
+           m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC11CD6354C}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC11EC6870C}" {
+              m_sLayerName "COPILOT"
+             }
+             SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+             }
+            }
+           }
+           m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC0DC56E266}" {
+           }
+           m_bPlayImmediately 0
+          }
          }
-         m_bPlayImmediately 0
         }
         SCR_ScenarioFrameworkActionWaitAndExecute "{655CA214A1E51B41}" {
          m_iDelayInSeconds 10
@@ -23248,21 +23277,35 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              m_eTaskState PROGRESSED
             }
-            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FB1DEA6546}" {
-             m_iMaxNumberOfActivations 1
-             m_sSequenceName "CAS_MONTIGNAC_ARRIVAL"
-             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC5A441394D}" {
-              m_aGetters {
-               SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC5A66DFC53}" {
-                m_sLayerName "COPILOT"
-               }
-               SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-               }
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A570B}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkVariableValueCondition "{65E2A741F01A5709}" {
+               m_sVariableName "MONTIGNAC_CALLED"
+               m_sVariableValueToCheck "0"
               }
              }
-             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC5C1BE0251}" {
+             m_aActions {
+              SCR_ScenarioFrameworkSetVariable "{65E2A741F01A570A}" {
+               m_sVariableName "MONTIGNAC_CALLED"
+               m_sVariableValue "1"
+              }
+              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FB1DEA6546}" {
+               m_iMaxNumberOfActivations 1
+               m_sSequenceName "CAS_MONTIGNAC_ARRIVAL"
+               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC5A441394D}" {
+                m_aGetters {
+                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC5A66DFC53}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                 }
+                }
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC5C1BE0251}" {
+               }
+               m_bPlayImmediately 0
+              }
              }
-             m_bPlayImmediately 0
             }
             SCR_ScenarioFrameworkActionAI "{655CA20AD16F64B7}" {
              m_iMaxNumberOfActivations 1
@@ -23337,21 +23380,35 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_iMaxNumberOfActivations 1
          m_sCounterName "TASK_FINISHED_COUNTER"
         }
-        SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FB3415946B}" {
-         m_iMaxNumberOfActivations 1
-         m_sSequenceName "CAS_MONTIGNAC_COMPLETION"
-         m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC63419A35A}" {
-          m_aGetters {
-           SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC6299BBCD6}" {
-            m_sLayerName "COPILOT"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A570E}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A570C}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A570D}" {
+            m_sLayerTaskName "CAS_TASK_MONTIGNAC_SOUTH"
            }
-           SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+           m_aAcceptableTaskStates {
+            COMPLETED
            }
           }
          }
-         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC63201F8E2}" {
+         m_aActions {
+          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FB3415946B}" {
+           m_iMaxNumberOfActivations 1
+           m_sSequenceName "CAS_MONTIGNAC_COMPLETION"
+           m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC63419A35A}" {
+            m_aGetters {
+             SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC6299BBCD6}" {
+              m_sLayerName "COPILOT"
+             }
+             SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+             }
+            }
+           }
+           m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC63201F8E2}" {
+           }
+           m_bPlayImmediately 0
+          }
          }
-         m_bPlayImmediately 0
         }
         SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2146F90CE33}" {
          m_iDelayInSeconds 10
@@ -25486,7 +25543,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_iDelayInSeconds 30
          m_iDelayInSecondsMax 30
          m_aActions {
-          ASAO_ScenarioFrameworkActionSmallTalk "{65E2A741F01A412B}" {
+          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A412B}" {
            m_iMaxNumberOfActivations 1
            m_sSequenceName "CHATTER"
            m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4127}" {

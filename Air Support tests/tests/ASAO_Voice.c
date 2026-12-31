@@ -1,4 +1,12 @@
-class ASAO_VoiceSuite : ASAO_SuiteBase
+class ASAO_SmallTalkSuite : ASAO_SuiteBase
+{
+}
+
+class ASAO_ReginaSuite : ASAO_SuiteBase
+{
+}
+
+class ASAO_MontignacSuite : ASAO_SuiteBase
 {
 }
 
@@ -20,9 +28,15 @@ modded class SCR_VoiceoverSystem
 	}
 
 	//------------------------------------------------------------------------------------------------
-	void ASAO_TestFinish()
+	//! Ends the current line, the next one of the conversation follows
+	void ASAO_TestNext()
 	{
-		m_aQueue.Clear();
+		if (!m_aQueue.IsEmpty())
+		{
+			PlayFromQueue();
+			return;
+		}
+
 		Enable(false);
 		OnFinished();
 	}
@@ -38,41 +52,20 @@ modded class SCR_VoiceoverSystem
 	}
 }
 
-//! Damage to the helicopter ends the small talk of the crew, and it stays quiet for a while after that
-[Test(ASAO_VoiceSuite, 60)]
-class ASAO_Voice_SmallTalk : ASAO_CaseBase
+class ASAO_VoiceBase : ASAO_CaseBase
 {
 	protected SCR_VoiceoverSystem m_System;
-	protected ref ASAO_ScenarioFrameworkActionSmallTalk m_Waiting;
-	protected float m_fDamaged;
 
 	//------------------------------------------------------------------------------------------------
-	protected void SetHealth(string part, float health)
+	protected int CountLine(string name)
 	{
-		array<HitZone> hitZones = {};
-		SCR_DamageManagerComponent.GetDamageManager(GetSpawned("HELICOPTER_SLOT")).GetAllHitZonesInHierarchy(hitZones);
 		int count;
-		foreach (HitZone hitZone : hitZones)
-		{
-			SCR_HitZone zone = SCR_HitZone.Cast(hitZone);
-			if (!zone || ChimeraCharacter.Cast(zone.GetOwner()) || typename.EnumToString(EVehicleHitZoneGroup, zone.GetHitZoneGroup()) != part)
-				continue;
-
-			zone.SetHealthScaled(health);
-			count++;
-		}
-		Print(string.Format("ASAO TEST: %1 parts of %2 set to %3", count, part, health));
-	}
-
-	//------------------------------------------------------------------------------------------------
-	protected bool HasLine(string start)
-	{
 		foreach (string line : m_System.m_aASAO_TestLines)
 		{
-			if (line.StartsWith(start))
-				return true;
+			if (line == name)
+				count++;
 		}
-		return false;
+		return count;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -84,6 +77,58 @@ class ASAO_Voice_SmallTalk : ASAO_CaseBase
 			text += " " + line;
 		}
 		return text;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! Lets the crew talk, one line per second
+	//! \return true once the time is over and nobody speaks
+	protected bool Listened(float seconds)
+	{
+		if (IsNewSecond() && m_System.IsPlaying())
+			m_System.ASAO_TestNext();
+
+		return Waited(seconds);
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! The briefing at the start cuts off every other conversation, so the tests begin after it
+	protected bool IsBriefingOver()
+	{
+		if (!IsMissionReady())
+			return false;
+
+		m_System = SCR_VoiceoverSystem.GetInstance();
+		if (CountLine("SOUND_VO_SCENARIOSTART_COMMANOFFICER") == 0)
+			return false;
+
+		if (IsNewSecond() && m_System.IsPlaying())
+			m_System.ASAO_TestNext();
+
+		return !m_System.IsPlaying();
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected void CheckOnce(string name)
+	{
+		Check(CountLine(name) == 1, string.Format("%1 is heard once, it was %2", name, CountLine(name)));
+	}
+}
+
+//! Damage to the helicopter ends the small talk of the crew
+[Test(ASAO_SmallTalkSuite, 60)]
+class ASAO_Voice_SmallTalk : ASAO_VoiceBase
+{
+	//------------------------------------------------------------------------------------------------
+	protected void SetHealth(string part, float health)
+	{
+		array<HitZone> hitZones = {};
+		SCR_DamageManagerComponent.GetDamageManager(GetSpawned("HELICOPTER_SLOT")).GetAllHitZonesInHierarchy(hitZones);
+		foreach (HitZone hitZone : hitZones)
+		{
+			SCR_HitZone zone = SCR_HitZone.Cast(hitZone);
+			if (zone && !ChimeraCharacter.Cast(zone.GetOwner()) && typename.EnumToString(EVehicleHitZoneGroup, zone.GetHitZoneGroup()) == part)
+				zone.SetHealthScaled(health);
+		}
 	}
 
 	[TestStep(TestStage.Main)]
@@ -101,14 +146,10 @@ class ASAO_Voice_SmallTalk : ASAO_CaseBase
 	[TestStep(TestStage.Main, 90)]
 	bool Step2_SmallTalkStarts()
 	{
-		if (!IsNewSecond())
-			return false;
-
 		if (m_System.IsPlaying() && m_System.ASAO_TestGetSequence().StartsWith("FLYAWAY"))
 			return true;
 
-		if (m_System.IsPlaying())
-			m_System.ASAO_TestFinish();
+		Listened(1);
 		return false;
 	}
 
@@ -116,27 +157,8 @@ class ASAO_Voice_SmallTalk : ASAO_CaseBase
 	void Step3_Damage()
 	{
 		Check(m_System.ASAO_TestCountQueue() > 0, "The crew has small talk with more lines to come, " + m_System.ASAO_TestCountQueue());
-
-		// more small talk waits for its turn
-		SCR_ScenarioFrameworkGetArrayOfEntities speakers = new SCR_ScenarioFrameworkGetArrayOfEntities();
-		speakers.m_aGetters = {};
-		array<string> crew = {"COPILOT", "GUNNER_02", "GUNNER_01"};
-		foreach (string member : crew)
-		{
-			SCR_ScenarioFrameworkGetSpawnedEntity getter = new SCR_ScenarioFrameworkGetSpawnedEntity();
-			getter.m_sLayerName = member;
-			speakers.m_aGetters.Insert(getter);
-		}
-		m_Waiting = new ASAO_ScenarioFrameworkActionSmallTalk();
-		m_Waiting.m_iMaxNumberOfActivations = -1;
-		m_Waiting.m_sSequenceName = "CHATTER";
-		m_Waiting.m_ActorGetter = speakers;
-		m_Waiting.m_PlayerGetter = new SCR_ScenarioFrameworkGetPlayerEntity();
-		m_Waiting.OnActivate(null);
-
 		m_System.m_aASAO_TestLines.Clear();
 		SetHealth("ENGINE", 0.5);
-		m_fDamaged = Now();
 	}
 
 	[TestStep(TestStage.Main)]
@@ -147,64 +169,107 @@ class ASAO_Voice_SmallTalk : ASAO_CaseBase
 
 		Check(GetLines() == " SOUND_VO_ENGINEDAMAGE_GOOSE", "Only the engine warning is heard after the damage, it was" + GetLines());
 		Check(m_System.ASAO_TestCountQueue() == 0, "The rest of the small talk is dropped, lines left " + m_System.ASAO_TestCountQueue());
-		m_System.ASAO_TestFinish();
+		SetHealth("ENGINE", 1);
+		return true;
+	}
+}
+
+//! The helicopter and the radio station of Regina have their own conversations, but both start with the same line
+[Test(ASAO_ReginaSuite, 60)]
+class ASAO_Voice_Regina : ASAO_VoiceBase
+{
+	[TestStep(TestStage.Main, 90)]
+	bool Step1_FlyThere()
+	{
+		if (!IsBriefingOver())
+			return false;
+
+		m_System.m_aASAO_TestLines.Clear();
+		HoverNear("HILLS_ATTACK_REGINA_TARGET_MI8");
 		return true;
 	}
 
 	[TestStep(TestStage.Main, 60)]
-	bool Step5_StaysQuiet()
+	bool Step2_Listen()
 	{
-		if (!Waited(30))
+		if (!Listened(20))
 			return false;
 
-		Check(!HasLine("SOUND_VO_CHATTER") && !HasLine("SOUND_VO_FLYAWAY"), "No small talk half a minute after the warning, heard" + GetLines());
+		int greetings = CountLine("SOUND_VO_DESTROYHELICOPTER_ARRIVAL_GOOSE_01") + CountLine("SOUND_VO_DESTROYRADIOSTATION_ARRIVAL_GOOSE_01");
+		Check(greetings == 1, string.Format("Regina in sight is heard once, it was %1", greetings));
+		CheckOnce("SOUND_VO_DESTROYHELICOPTER_ARRIVAL_CRUCIBLE");
+		CheckOnce("SOUND_VO_DESTROYHELICOPTER_ARRIVAL_GOOSE_02");
+		CheckOnce("SOUND_VO_DESTROYRADIOSTATION_ARRIVAL_CRUCIBLE");
+		CheckOnce("SOUND_VO_DESTROYRADIOSTATION_ARRIVAL_GOOSE_02");
 		return true;
+	}
+}
+
+//! Both objectives in Montignac use the same conversations. -asaoSite A ends the eastern one first, else the southern one
+[Test(ASAO_MontignacSuite, 60)]
+class ASAO_Voice_Montignac : ASAO_VoiceBase
+{
+	protected string m_sFirst = "CAS_TASK_MONTIGNAC_SOUTH";
+	protected string m_sSecond = "CAS_MONTIGNAC_EAST";
+
+	//------------------------------------------------------------------------------------------------
+	protected void Complete(string name)
+	{
+		SCR_ScenarioFrameworkLayerTask.Cast(GetLayer(name)).ASAO_TestComplete();
+		Print("ASAO TEST: " + name + " is " + GetState(name));
 	}
 
 	[TestStep(TestStage.Main, 90)]
-	bool Step6_ComesLater()
+	bool Step1_FlyThere()
 	{
-		if (m_System.IsPlaying() && !HasLine("SOUND_VO_CHATTER"))
-			m_System.ASAO_TestFinish();
-
-		if (!HasLine("SOUND_VO_CHATTER"))
+		if (!IsBriefingOver())
 			return false;
 
-		Check(Now() - m_fDamaged >= 60, "The waiting small talk comes at least a minute after the warning, it was " + (Now() - m_fDamaged) + " s");
-		SetHealth("ENGINE", 1);
-		return true;
-	}
-
-	[TestStep(TestStage.Main)]
-	bool Step7_LightDamage()
-	{
-		// the warning counts as over once the engine is repaired
-		if (!Waited(3))
-			return false;
+		string site;
+		System.GetCLIParam("asaoSite", site);
+		if (site == "A")
+		{
+			m_sFirst = "CAS_MONTIGNAC_EAST";
+			m_sSecond = "CAS_TASK_MONTIGNAC_SOUTH";
+		}
 
 		m_System.m_aASAO_TestLines.Clear();
-		SetHealth("HULL", 0.65);
+		HoverNear(m_sFirst);
 		return true;
 	}
 
-	[TestStep(TestStage.Main, 30)]
-	bool Step8_LightDamageAtOnce()
+	[TestStep(TestStage.Main, 60)]
+	bool Step2_CallForHelp()
 	{
-		if (!Waited(3))
+		if (!Listened(20))
 			return false;
 
-		Check(m_System.ASAO_TestCountQueue() == 0, "Light damage ends the small talk too, lines left " + m_System.ASAO_TestCountQueue());
-		m_System.ASAO_TestFinish();
+		Check(GetState(m_sFirst) == "PROGRESSED" && GetState(m_sSecond) == "PROGRESSED", string.Format("Both objectives noticed the helicopter, they are %1 and %2", GetState(m_sFirst), GetState(m_sSecond)));
+		CheckOnce("SOUND_VO_CASMONTIGNAC_ARRIVAL_MARAUDER");
+		CheckOnce("SOUND_VO_CASMONTIGNAC_ARRIVAL_GOOSE");
+		Complete(m_sFirst);
 		return true;
 	}
 
-	[TestStep(TestStage.Main)]
-	bool Step9_LightDamageLine()
+	[TestStep(TestStage.Main, 60)]
+	bool Step3_FirstDone()
 	{
-		if (!Waited(2))
+		if (!Listened(5))
 			return false;
 
-		Check(HasLine("SOUND_VO_DAMAGEOVERALL_GOOSE_01"), "The copilot reports the hit, heard" + GetLines());
+		Check(CountLine("SOUND_VO_CASMONTIGNAC_COMPLETION_MARAUDER") == 0, "The enemy does not pull out while the other half of Montignac is under attack");
+		Complete(m_sSecond);
+		return true;
+	}
+
+	[TestStep(TestStage.Main, 60)]
+	bool Step4_BothDone()
+	{
+		if (!Listened(6))
+			return false;
+
+		CheckOnce("SOUND_VO_CASMONTIGNAC_COMPLETION_MARAUDER");
+		CheckOnce("SOUND_VO_CASMONTIGNAC_COMPLETION_GOOSE");
 		return true;
 	}
 }
