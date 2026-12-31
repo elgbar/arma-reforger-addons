@@ -37,6 +37,9 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 	[Attribute(defvalue: "8", desc: "Shortest time between two warnings, in seconds", params: "0 inf 1")]
 	int m_iPause;
 
+	[Attribute(defvalue: "60", desc: "How long the crew has no small talk after a warning, in seconds. A warning also ends the small talk that is going on.", params: "0 inf 1")]
+	int m_iQuietTime;
+
 	protected int m_iSecondsToWait;
 
 	protected static const int CHECK_INTERVAL_MS = 1000;
@@ -78,6 +81,8 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 
 		// From here on the smoke always turns into fire
 		bool onFire = fireState >= SCR_EBurningState.SMOKING_IGNITING;
+		if (onFire)
+			StopSmallTalk();
 
 		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
 		{
@@ -114,12 +119,21 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 				Print(string.Format("ASAO: Fire warning, the state is %1", typename.EnumToString(SCR_EBurningState, fireState)), LogLevel.NORMAL);
 
 			m_iSecondsToWait = m_iPause;
+			StopSmallTalk();
 
 			foreach (SCR_ScenarioFrameworkActionBase action : warning.m_aActions)
 			{
 				action.OnActivate(m_Entity);
 			}
 		}
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected void StopSmallTalk()
+	{
+		SCR_VoiceoverSystem voiceoverSystem = SCR_VoiceoverSystem.GetInstance();
+		if (voiceoverSystem)
+			voiceoverSystem.ASAO_StopSmallTalk(m_iQuietTime);
 	}
 
 	//------------------------------------------------------------------------------------------------

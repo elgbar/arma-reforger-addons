@@ -19650,7 +19650,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkActionRandomAction "{66D6964E1DF17056}" {
              m_iMaxNumberOfActivations 1
              m_aActions {
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883A298247855}" {
+              ASAO_ScenarioFrameworkActionSmallTalk "{665883A298247855}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_1"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -19670,7 +19670,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                m_bPlayImmediately 0
               }
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA4333F288}" {
+              ASAO_ScenarioFrameworkActionSmallTalk "{665883DA4333F288}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_2"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -19690,7 +19690,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                m_bPlayImmediately 0
               }
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{665883DA452647D9}" {
+              ASAO_ScenarioFrameworkActionSmallTalk "{665883DA452647D9}" {
                m_iMaxNumberOfActivations 1
                m_sSequenceName "FLYAWAY_3"
                m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{665883A32422A50C}" {
@@ -19836,7 +19836,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 SCR_ScenarioFrameworkActionWaitAndExecute "{64E693D002A6B282}" {
                  m_iDelayInSeconds 4
                  m_aActions {
-                  SCR_ScenarioFrameworkActionPlayMusic "{64E693D0385FE66A}" {
+                  ASAO_ScenarioFrameworkActionPlayMusic "{64E693D0385FE66A}" {
                    m_iMaxNumberOfActivations 1
                    m_sMusic "SP02_ON_SPAWN"
                   }
@@ -20033,7 +20033,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            SCR_ScenarioFrameworkActionAI "{64F495D9497A1363}" {
             m_aAIActions {
-             SCR_ScenarioFrameworkAIActionJoinGroup "{6552BC34001A7671}" {
+             ASAO_ScenarioFrameworkAIActionJoinPlayerSquad "{6552BC34001A7671}" {
               m_iPlayerId 1
              }
             }
@@ -20075,7 +20075,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            SCR_ScenarioFrameworkActionAI "{64F495D94DC58F7F}" {
             m_aAIActions {
-             SCR_ScenarioFrameworkAIActionJoinGroup "{6552BC34293537EB}" {
+             ASAO_ScenarioFrameworkAIActionJoinPlayerSquad "{6552BC34293537EB}" {
               m_iPlayerId 1
              }
             }
@@ -20618,6 +20618,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
         }
+        ASAO_ScenarioFrameworkActionStopSmallTalk "{65E2A741F01A5702}" {
+         m_iQuietTime 600
+        }
         SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B0D3D995302B61}" {
          m_iMaxNumberOfActivations 1
          m_sLineName "DAMAGE_TAILROTOR"
@@ -20648,7 +20651,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_eIgnoredTaskStates 60
          m_eNewTaskState CANCELLED
         }
-        SCR_ScenarioFrameworkActionPlayMusic "{64D4932B85EBBC0F}" {
+        ASAO_ScenarioFrameworkActionPlayMusic "{64D4932B85EBBC0F}" {
          m_sMusic "SP02_EMERGENCY_LANDING"
         }
        }
@@ -20690,7 +20693,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
          m_aActions {
-          SCR_ScenarioFrameworkActionPlayMusic "{6510820D266FC978}" {
+          ASAO_ScenarioFrameworkActionPlayMusic "{6510820D266FC978}" {
            m_iMaxNumberOfActivations 1
            m_sMusic "SP02_RETURN_TO_BASE"
           }
@@ -20712,7 +20715,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
          m_aFailedActions {
-          SCR_ScenarioFrameworkActionPlayMusic "{6510820D57886B79}" {
+          ASAO_ScenarioFrameworkActionPlayMusic "{6510820D57886B79}" {
            m_iMaxNumberOfActivations 1
            m_sMusic "SP02_RETURN_TO_BASE_FAIL"
           }
@@ -22168,7 +22171,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                     }
                     m_aActions {
-                     SCR_ScenarioFrameworkActionChangeTaskState "{645ADCFEA42DDA81}" {
+                     ASAO_ScenarioFrameworkActionFailObjective "{645ADCFEA42DDA81}" {
                       m_iMaxNumberOfActivations 1
                       m_Getter SCR_ScenarioFrameworkGetTask "{645ACBD792F3FB26}" {
                        m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
@@ -22415,7 +22418,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                     }
                     m_aActions {
-                     SCR_ScenarioFrameworkActionChangeTaskState "{645ADCFEA42DDA81}" {
+                     ASAO_ScenarioFrameworkActionFailObjective "{645ADCFEA42DDA81}" {
                       m_iMaxNumberOfActivations 1
                       m_Getter SCR_ScenarioFrameworkGetTask "{645ACBD792F3FB26}" {
                        m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
@@ -25483,7 +25486,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_iDelayInSeconds 30
          m_iDelayInSecondsMax 30
          m_aActions {
-          SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A412B}" {
+          ASAO_ScenarioFrameworkActionSmallTalk "{65E2A741F01A412B}" {
            m_iMaxNumberOfActivations 1
            m_sSequenceName "CHATTER"
            m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4127}" {
@@ -26587,7 +26590,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                     }
                     m_aActions {
-                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A560D}" {
+                     ASAO_ScenarioFrameworkActionFailObjective "{65E2A741F01A560D}" {
                       m_iMaxNumberOfActivations 1
                       m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A560E}" {
                        m_sLayerTaskName "HILLS_SAR"
@@ -26841,7 +26844,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                     }
                     m_aActions {
-                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A5614}" {
+                     ASAO_ScenarioFrameworkActionFailObjective "{65E2A741F01A5614}" {
                       m_iMaxNumberOfActivations 1
                       m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A5615}" {
                        m_sLayerTaskName "HILLS_SAR"
@@ -27104,7 +27107,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                     }
                     m_aActions {
-                     SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741F01A561B}" {
+                     ASAO_ScenarioFrameworkActionFailObjective "{65E2A741F01A561B}" {
                       m_iMaxNumberOfActivations 1
                       m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741F01A561C}" {
                        m_sLayerTaskName "HILLS_SAR"
@@ -28197,16 +28200,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
               }
-              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047DD552C6C}" {
-               m_iMaxNumberOfActivations 1
-               m_sLineName "SAD_CONVOY_CP1"
-               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65067414078B19AB}" {
-                m_sLayerName "COPILOT"
-               }
-               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65067417A8B2D7EE}" {
-               }
-               m_bPlayImmediately 0
-              }
              }
             }
            }
@@ -28223,22 +28216,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sSpecificPrefabName "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
                 }
                }
-               m_bOnce 1
               }
              }
              m_aTriggerActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{6476915646648D32}" {
-               m_iMaxNumberOfActivations 1
-               m_Getter SCR_ScenarioFrameworkGetLayerBase "{64769156400F5704}" {
-                m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DOTS2"
+              ASAO_ScenarioFrameworkActionOncePerPass "{65E2A741F01A5603}" {
+               m_aActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047E2F6B0C3}" {
+                 m_sLineName "SAD_CONVOY_CP2"
+                 m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                 }
+                 m_bPlayImmediately 0
+                }
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047E2F6B0C3}" {
-               m_iMaxNumberOfActivations 1
-               m_sLineName "SAD_CONVOY_CP2"
-               m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-               }
-               m_bPlayImmediately 0
               }
              }
             }
@@ -28256,22 +28245,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sSpecificPrefabName "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
                 }
                }
-               m_bOnce 1
               }
              }
              m_aTriggerActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{647691564CAF5E0D}" {
-               m_iMaxNumberOfActivations 1
-               m_Getter SCR_ScenarioFrameworkGetLayerBase "{64769156400F5704}" {
-                m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DOTS3"
+              ASAO_ScenarioFrameworkActionOncePerPass "{65E2A741F01A5604}" {
+               m_aActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A890401292C7D2}" {
+                 m_sLineName "SAD_CONVOY_CP3"
+                 m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                 }
+                 m_bPlayImmediately 0
+                }
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A890401292C7D2}" {
-               m_iMaxNumberOfActivations 1
-               m_sLineName "SAD_CONVOY_CP3"
-               m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-               }
-               m_bPlayImmediately 0
               }
              }
             }
@@ -28289,22 +28274,23 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sSpecificPrefabName "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
                 }
                }
-               m_bOnce 1
               }
              }
              m_aTriggerActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{6476915677AD86B2}" {
-               m_iMaxNumberOfActivations 1
-               m_Getter SCR_ScenarioFrameworkGetLayerBase "{64769156400F5704}" {
-                m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DOTS4"
+              ASAO_ScenarioFrameworkActionOncePerPass "{65E2A741F01A5605}" {
+               m_iQuietTime 480
+               m_aActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047ADCF5C74}" {
+                 m_sLineName "SAD_CONVOY_CP4"
+                 m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                 }
+                 m_bPlayImmediately 0
+                }
+                ASAO_ScenarioFrameworkActionRandomWait "{65E2A741F01A5606}" {
+                 m_sFirstWaypointSlot "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_SHORT"
+                 m_sLastWaypointSlot "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_LONG"
+                }
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64A89047ADCF5C74}" {
-               m_iMaxNumberOfActivations 1
-               m_sLineName "SAD_CONVOY_CP4"
-               m_ActorGetter SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-               }
-               m_bPlayImmediately 0
               }
              }
             }
@@ -28338,6 +28324,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              SCR_ScenarioFrameworkActionAI "{6304912DD710DCBF}" {
               m_aAIActions {
+               SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5501}" {
+               }
                SCR_ScenarioFrameworkAIAddWaypoint "{6304EAF193F66D6C}" {
                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304EAF1940A1A13}" {
                  m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_MIDDLE"
@@ -28353,6 +28341,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                SCR_ScenarioFrameworkAIAddWaypoint "{6304912DD9267C69}" {
                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304912DDD7C517D}" {
                  m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_END"
+                }
+               }
+               SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5502}" {
+                m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5503}" {
+                 m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_CYCLE_A"
                 }
                }
               }
@@ -28424,9 +28417,14 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6304912EA887BDEA}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DRIVER_A"
+             SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5700}" {
+              m_iDelayInSeconds 3
+              m_aActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6304912EA887BDEA}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DRIVER_A"
+                }
+               }
               }
              }
              SCR_ScenarioFrameworkActionOnDamageStateChanged "{6304EAFA7E2F6094}" {
@@ -28471,12 +28469,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
              SCR_ScenarioFrameworkActionAI "{6304912DA7AF8F9B}" {
               m_aAIActions {
+               SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5504}" {
+               }
+               SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5505}" {
+                m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5506}" {
+                 m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_FIRST"
+                }
+                m_bAddOnTopOfQueue 1
+                m_bClearPreviousWaypoints 1
+               }
                SCR_ScenarioFrameworkAIAddWaypoint "{6304EAF193F66D6C}" {
                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304EAF1940A1A13}" {
                  m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_MIDDLE"
                 }
-                m_bAddOnTopOfQueue 1
-                m_bClearPreviousWaypoints 1
                }
                SCR_ScenarioFrameworkAIAddWaypoint "{6470F4F1DE96AE1E}" {
                 m_Getter SCR_ScenarioFrameworkGetLayerBase "{6470F4F1B44FAC0E}" {
@@ -28488,6 +28493,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_END"
                 }
                 m_bAddOnTopOfQueue 0
+               }
+               SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5507}" {
+                m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5508}" {
+                 m_sLayerBaseName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_CYCLE_B"
+                }
                }
               }
              }
@@ -28555,9 +28565,14 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
-             SCR_ScenarioFrameworkActionSpawnObjects "{6304912ED3694431}" {
-              m_aNameOfObjectsToSpawnOnActivation {
-               "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DRIVER_B"
+             SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5701}" {
+              m_iDelayInSeconds 3
+              m_aActions {
+               SCR_ScenarioFrameworkActionSpawnObjects "{6304912ED3694431}" {
+                m_aNameOfObjectsToSpawnOnActivation {
+                 "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DRIVER_B"
+                }
+               }
               }
              }
              SCR_ScenarioFrameworkActionOnDamageStateChanged "{6304EAFA6E04311D}" {
@@ -28628,6 +28643,129 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
         coords -4566.213 -89.886 1450.269
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_LEMOULE {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A5509}" {
+           m_fCompletionRadius 20
+          }
+         }
+        }
+        coords -4566.213 -89.886 1450.269
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_MIDDLE {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A550A}" {
+           m_fCompletionRadius 20
+          }
+         }
+        }
+        coords -2282.861 -167.407 81.401
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_START {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A550B}" {
+           m_fCompletionRadius 20
+          }
+         }
+        }
+        coords 2045.062 -125.615 -1849.356
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_LONG {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A550C}" {
+           m_fCompletionRadius 50
+           m_fHoldingTime 330
+          }
+         }
+        }
+        coords -4388.93 -100.4 2515.762
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_SHORT {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A550D}" {
+           m_fCompletionRadius 50
+           m_fHoldingTime 240
+          }
+         }
+        }
+        coords -4388.93 -100.4 2515.762
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_LONG {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A550E}" {
+           m_fCompletionRadius 150
+           m_fHoldingTime 330
+          }
+         }
+        }
+        coords 2045.062 -125.615 -1849.356
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_FIRST {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A5607}" {
+           m_fCompletionRadius 150
+           m_fHoldingTime 30
+          }
+         }
+        }
+        coords 2045.062 -125.615 -1849.356
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_SHORT {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A550F}" {
+           m_fCompletionRadius 150
+           m_fHoldingTime 240
+          }
+         }
+        }
+        coords 2045.062 -125.615 -1849.356
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_CYCLE_A {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{65E2A741F01A5510}" {
+           m_aLayersWithWaypointsToCycle {
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_LONG"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_LEMOULE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_MIDDLE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_START"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_SHORT"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_MIDDLE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_LEMOULE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_END"
+           }
+          }
+         }
+        }
+        coords -4388.93 -100.4 2515.762
+       }
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_CYCLE_B {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{65E2A741F01A5511}" {
+           m_aLayersWithWaypointsToCycle {
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_END_SHORT"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_LEMOULE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_MIDDLE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_BACK_START"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_WAIT_START_LONG"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_MIDDLE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_LEMOULE"
+            "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_END"
+           }
+          }
+         }
+        }
+        coords -4388.93 -100.4 2515.762
        }
       }
      }
@@ -28958,7 +29096,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
                m_aActions {
-                SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741C22B018E}" {
+                ASAO_ScenarioFrameworkActionFailObjective "{65E2A741C22B018E}" {
                  m_iMaxNumberOfActivations 1
                  m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741C24A3755}" {
                   m_sLayerTaskName "EAST_COAST_TRANSPORT_TASK"
@@ -29123,7 +29261,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
                m_aActions {
-                SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741C2A7D8AA}" {
+                ASAO_ScenarioFrameworkActionFailObjective "{65E2A741C2A7D8AA}" {
                  m_iMaxNumberOfActivations 1
                  m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741C2C70E71}" {
                   m_sLayerTaskName "HILLS_TRANSPORT"
@@ -29288,7 +29426,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
                m_aActions {
-                SCR_ScenarioFrameworkActionChangeTaskState "{65E2A741C324AFC6}" {
+                ASAO_ScenarioFrameworkActionFailObjective "{65E2A741C324AFC6}" {
                  m_iMaxNumberOfActivations 1
                  m_Getter SCR_ScenarioFrameworkGetTask "{65E2A741C343E58D}" {
                   m_sLayerTaskName "WEST_COAST_TRANSPORT"
