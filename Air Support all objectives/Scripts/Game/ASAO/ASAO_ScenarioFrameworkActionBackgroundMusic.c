@@ -112,9 +112,9 @@ class ASAO_ScenarioFrameworkActionBackgroundMusic : SCR_ScenarioFrameworkActionB
 	}
 }
 
-//! Keeps the background music away while the mission plays its own music.
+//! Plays music of the mission and keeps the background music away meanwhile.
 [BaseContainerProps(), SCR_ContainerActionTitle()]
-modded class SCR_ScenarioFrameworkActionPlayMusic
+class ASAO_ScenarioFrameworkActionPlayMusic : SCR_ScenarioFrameworkActionPlayMusic
 {
 	//------------------------------------------------------------------------------------------------
 	override void OnActivate(IEntity object)
