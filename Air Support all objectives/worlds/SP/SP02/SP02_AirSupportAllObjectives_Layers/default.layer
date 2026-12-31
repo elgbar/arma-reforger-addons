@@ -27514,7 +27514,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       GenericEntity SlotTask16 : "{D5F479FD905C73C1}Prefabs/Systems/ScenarioFramework/Components/SlotTask.et" {
        components {
         SCR_ScenarioFrameworkSlotTask "{609CCA8A5D36FACD}" {
-         m_sObjectToSpawn "{EC95FBEA75AE409B}Prefabs/Markers/MapMarkerDotCircle.et"
          m_sTaskDescription "#AR-SP02_Task_Description_SAD_BRDM"
         }
        }
@@ -27567,6 +27566,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        m_sTaskTitle "#AR-SP02_Task_Title_SearchAndDestroy"
        m_sTaskDescription "#AR-SP02_Task_Description_SAD_Convoy"
+       m_bPlaceMarkerOnSubjectSlot 1
        m_eTaskNotificationSettings 12
        m_aTriggerActionsOnFinish {
         SCR_ScenarioFrameworkActionIncrementCounter "{64A8906B4F8E7827}" {
@@ -28668,7 +28668,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sTaskDescription "#AR-SP02_Task_Description_SAD_Convoy"
         }
        }
-       coords 2033.243 -124.285 -1833.602
+       coords -1142.352 -177.222 431.806
       }
       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
        HILLS_SEARCH_ATTACK_SUPPLYTRUCK_WP_MOVE_END {
