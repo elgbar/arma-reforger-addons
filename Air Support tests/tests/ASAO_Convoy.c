@@ -9,6 +9,8 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 	protected static const string PREFIX = "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_";
 	protected ref array<IEntity> m_aTrucks = {};
 	protected vector m_vStartA;
+	protected float m_fFuelA;
+	protected float m_fFuelB;
 	protected vector m_vEnd;
 	protected vector m_vTrigger;
 	protected string m_sPlaced;
@@ -28,6 +30,21 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 				count++;
 		}
 		return count;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	//! \return all fuel in the tanks of the truck, in liters
+	protected float GetFuel(string truck)
+	{
+		FuelManagerComponent manager = FuelManagerComponent.Cast(GetSpawned(PREFIX + "TRUCK_" + truck).FindComponent(FuelManagerComponent));
+		array<BaseFuelNode> tanks = {};
+		manager.GetFuelNodesList(tanks);
+		float fuel;
+		foreach (BaseFuelNode tank : tanks)
+		{
+			fuel += tank.GetFuel();
+		}
+		return fuel;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -124,6 +141,8 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 			return false;
 
 		m_vStartA = GetSpawned(PREFIX + "TRUCK_A").GetOrigin();
+		m_fFuelA = GetFuel("A");
+		m_fFuelB = GetFuel("B");
 		m_vEnd = GetGame().GetWorld().FindEntityByName(PREFIX + "WP_MOVE_END").GetOrigin();
 		m_vTrigger = GetGame().GetWorld().FindEntityByName("Trigger_Villeneuf").GetOrigin();
 		return true;
@@ -214,6 +233,10 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 				next = GetStopName(driver.GetCurrentWaypoint());
 			Check(next.StartsWith("WP_BACK"), "Truck " + truck + " drives back, its next stop is " + next);
 		}
+		// they would run dry on their third trip otherwise
+		Check(m_fFuelA > 0 && m_fFuelB > 0, string.Format("The trucks start with fuel, it is %1 l and %2 l", m_fFuelA, m_fFuelB));
+		Check(GetFuel("A") > m_fFuelA - 1, string.Format("The first truck uses no fuel, it went from %1 l to %2 l", m_fFuelA, GetFuel("A")));
+		Check(GetFuel("B") > m_fFuelB - 1, string.Format("The second truck uses no fuel, it went from %1 l to %2 l", m_fFuelB, GetFuel("B")));
 		Check(CountPasses() == 1, "Crucible reports Villeneuve once for both trucks and not when they leave, it was " + CountPasses());
 	}
 }

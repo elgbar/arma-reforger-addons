@@ -27488,6 +27488,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5712}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{6304911BD23A3F62}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "HILLS_SEARCH_ATTACK_CREW"
@@ -27506,6 +27510,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
          m_sObjectToSpawn "{254289B9C09904AB}Prefabs/Vehicles/Wheeled/BRDM2/BRDM2.et"
+         m_bCanBeGarbageCollected 0
         }
        }
        coords 177.668 15.787 128.957
@@ -28474,6 +28479,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5710}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
              SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5700}" {
               m_iDelayInSeconds 3
               m_aActions {
@@ -28495,6 +28504,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
             m_sObjectToSpawn "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
+            m_bCanBeGarbageCollected 0
            }
           }
           coords 2045.062 -125.615 -1849.356
@@ -28622,6 +28632,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5711}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
              SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5701}" {
               m_iDelayInSeconds 3
               m_aActions {
@@ -28643,6 +28657,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
             m_sObjectToSpawn "{3336BE330C4F355B}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ammo.et"
+            m_bCanBeGarbageCollected 0
            }
           }
           coords 2103.946 -131.468 -1939.672
