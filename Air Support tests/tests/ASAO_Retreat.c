@@ -31,9 +31,12 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 	protected ref map<string, float> m_mConvoyStart = new map<string, float>();
 	protected ref map<string, float> m_mConvoyClosest = new map<string, float>();
 	protected bool m_bHovering;
+	protected bool m_bCrewReady;
 	protected vector m_vGoal;
 	protected bool m_bUntilThere;
 	protected ref map<string, int> m_mSeated = new map<string, int>();
+	//! The most men that were there on foot at the same time, some of them may be shot later
+	protected ref map<string, int> m_mArrived = new map<string, int>();
 	//! The fight in Villeneuve goes on when the player leaves
 	protected static const ref array<string> STAYING = {"WEST_COAST_CAS_B_US_DEFENDERS_1", "WEST_COAST_CAS_B_US_DEFENDERS_2", "WEST_COAST_CAS_B_US_VEHICLE_2", "WEST_COAST_CAS_B_US_VEHICLE_3", "WEST_COAST_CAS_B_US_VEHICLE_4", "VilleneufAI", "VilleneufVehicleSlot1"};
 	protected ref map<string, IEntity> m_mStaying = new map<string, IEntity>();
@@ -82,6 +85,10 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 			HoverNear(PREFIX + "AI_5");
 		}
 
+		// the Americans may shoot one of them while the squads are still appearing
+		if (!m_bCrewReady)
+			m_bCrewReady = IsCrewReady();
+
 		foreach (string squad : m_aSquads)
 		{
 			if (GetState(TASK) == "COMPLETED")
@@ -91,7 +98,7 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 				return false;
 		}
 
-		CheckCrew("at the start");
+		Check(m_bCrewReady, "The car has a crew of two with weapons at the start");
 		Check(GetState(TASK) != "COMPLETED", "The ambush is not won yet, it is " + GetState(TASK));
 		return true;
 	}
@@ -121,6 +128,20 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 			Check(soldier.IsInVehicle(), "The crew sits in the car " + when);
 			Check(!weapons.IsEmpty(), "The crew has weapons " + when);
 		}
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool IsCrewReady()
+	{
+		array<ChimeraCharacter> crew = GetSoldiers(CREW);
+		foreach (ChimeraCharacter soldier : crew)
+		{
+			array<IEntity> weapons = {};
+			soldier.GetWeaponManager().GetWeaponsList(weapons);
+			if (!soldier.IsInVehicle() || weapons.IsEmpty())
+				return false;
+		}
+		return crew.Count() == 2;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -212,6 +233,7 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 					seated++;
 			}
 			m_mSeated.Set(squad, Math.Max(m_mSeated.Get(squad), seated));
+			m_mArrived.Set(squad, Math.Max(m_mArrived.Get(squad), CountAmericansThere(squad, true)));
 		}
 		if (m_bUntilThere)
 			KnockOutPassenger();
@@ -246,7 +268,7 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 		foreach (string squad : US_SQUADS)
 		{
 			Check(m_mSeated.Get(squad) >= US_MEN, string.Format("The American squad %1 drives, %2 of them were in the truck", squad, m_mSeated.Get(squad)));
-			Check(CountAmericansThere(squad) >= US_MEN, string.Format("The American squad %1 reaches Villeneuve, %2 of them are there", squad, CountAmericansThere(squad)));
+			Check(m_mArrived.Get(squad) >= US_MEN, string.Format("The American squad %1 reaches Villeneuve, %2 of them were there on foot, %3 are alive now", squad, m_mArrived.Get(squad), GetSoldiers(squad, US_PREFIX).Count()));
 			Check(HasLeftTruck(squad), string.Format("The American squad %1 leaves its truck for good", squad));
 		}
 		return true;
@@ -277,16 +299,19 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 				return false;
 		}
 		SCR_AIGroup group = SCR_ScenarioFrameworkSlotAI.Cast(GetLayer(US_PREFIX + squad)).m_AIGroup;
-		return group && group.GetGroupUtilityComponent().m_VehicleMgr.GetVehiclesCount() == 0;
+		if (!group)
+			return GetSoldiers(squad, US_PREFIX).IsEmpty();
+
+		return group.GetGroupUtilityComponent().m_VehicleMgr.GetVehiclesCount() == 0;
 	}
 
 	//------------------------------------------------------------------------------------------------
-	protected int CountAmericansThere(string squad)
+	protected int CountAmericansThere(string squad, bool onFoot = false)
 	{
 		int count;
 		foreach (ChimeraCharacter soldier : GetSoldiers(squad, US_PREFIX))
 		{
-			if (vector.DistanceXZ(soldier.GetOrigin(), m_vGoal) < US_RADIUS)
+			if (vector.DistanceXZ(soldier.GetOrigin(), m_vGoal) < US_RADIUS && !(onFoot && soldier.IsInVehicle()))
 				count++;
 		}
 		return count;
@@ -302,7 +327,7 @@ class ASAO_Retreat_Ambush : ASAO_CaseBase
 		}
 		foreach (string squad : US_SQUADS)
 		{
-			if (CountAmericansThere(squad) < US_MEN || !HasLeftTruck(squad))
+			if (m_mArrived.Get(squad) < US_MEN || !HasLeftTruck(squad))
 				return false;
 		}
 		return true;
