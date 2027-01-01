@@ -348,7 +348,7 @@ modded class SCR_ScenarioFrameworkLayerTask
 	}
 }
 
-//! Start the game with -asaoSite A, B or C to choose the crash site. A and B also choose the place of the extraction.
+//! Start the game with -asaoSite A, B or C to choose the crash site. A and B also choose the place of the extraction, A and C the first delivery.
 modded class SCR_ScenarioFrameworkLayerBase
 {
 	//------------------------------------------------------------------------------------------------
@@ -362,6 +362,10 @@ modded class SCR_ScenarioFrameworkLayerBase
 			wanted = "CENTRAL_EXTRACTION_PINEWOODLAKE";
 		else if (GetName() == "CENTRAL_EXTRACTION_TASK_SUBTASKS" && site == "B")
 			wanted = "CENTRAL_EXTRACTION_MORTONVALLEY";
+		else if (GetName() == "EASTCOAST_SUPPLY_VARIANTS" && site == "A")
+			wanted = "EASTCOAST_SUPPLY_ANDRESBEACON";
+		else if (GetName() == "EASTCOAST_SUPPLY_VARIANTS" && site == "C")
+			wanted = "EASTCOAST_SUPPLY_CROSSROAD";
 
 		foreach (SCR_ScenarioFrameworkLayerBase child : m_aChildren)
 		{

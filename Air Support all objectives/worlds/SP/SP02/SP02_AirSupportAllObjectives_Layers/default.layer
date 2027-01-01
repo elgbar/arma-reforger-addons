@@ -24288,6 +24288,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      }
                      m_fMaxDistance 500
                     }
+                    SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B3}" {
+                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B4}" {
+                      m_sLayerName "HELICOPTER_SLOT"
+                     }
+                     m_aRequiredResourceConditions {
+                      SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B5}" {
+                       m_fTargetValue 200
+                       m_eComparisonOperator GREATER_OR_EQUAL
+                      }
+                     }
+                    }
                    }
                    m_aActions {
                     SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A890364D36528D}" {
@@ -24501,6 +24512,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                       m_sLayerBaseName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
                      }
                      m_fMaxDistance 500
+                    }
+                    SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B6}" {
+                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B7}" {
+                      m_sLayerName "HELICOPTER_SLOT"
+                     }
+                     m_aRequiredResourceConditions {
+                      SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B8}" {
+                       m_fTargetValue 200
+                       m_eComparisonOperator GREATER_OR_EQUAL
+                      }
+                     }
                     }
                    }
                    m_aActions {
@@ -26077,6 +26099,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                     }
                     m_fMaxDistance 500
                    }
+                   SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B9}" {
+                    m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BA}" {
+                     m_sLayerName "HELICOPTER_SLOT"
+                    }
+                    m_aRequiredResourceConditions {
+                     SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BB}" {
+                      m_fTargetValue 200
+                      m_eComparisonOperator GREATER_OR_EQUAL
+                     }
+                    }
+                   }
                   }
                   m_aActions {
                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89036B7861F21}" {
@@ -26430,6 +26463,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      m_sLayerBaseName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
                     }
                     m_fMaxDistance 500
+                   }
+                   SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57BC}" {
+                    m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BD}" {
+                     m_sLayerName "HELICOPTER_SLOT"
+                    }
+                    m_aRequiredResourceConditions {
+                     SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BE}" {
+                      m_fTargetValue 200
+                      m_eComparisonOperator GREATER_OR_EQUAL
+                     }
+                    }
                    }
                   }
                   m_aActions {
