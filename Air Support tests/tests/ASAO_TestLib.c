@@ -377,19 +377,19 @@ modded class SCR_ScenarioFrameworkLayerBase
 	}
 }
 
-//! Counts how often the convoy passes a point
+//! Remembers which single voice lines the mission asked for
 [BaseContainerProps(), SCR_ContainerActionTitle()]
-modded class ASAO_ScenarioFrameworkActionOncePerPass
+modded class SCR_ScenarioFrameworkActionVoiceOverPlayLine
 {
-	static ref array<vector> s_aPasses = {};
+	static ref array<string> s_aASAO_TestLines = {};
 
 	//------------------------------------------------------------------------------------------------
 	override void OnActivate(IEntity object)
 	{
 		int before = m_iNumberOfActivations;
 		super.OnActivate(object);
-		if (m_iNumberOfActivations != before)
-			s_aPasses.Insert(object.GetOrigin());
+		if (m_iNumberOfActivations > before)
+			s_aASAO_TestLines.Insert(m_sLineName);
 	}
 }
 

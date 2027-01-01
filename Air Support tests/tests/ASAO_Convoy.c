@@ -2,67 +2,65 @@ class ASAO_ConvoySuite : ASAO_SuiteBase
 {
 }
 
-//! The trucks leave at the start, report once per pass, wait 3 to 6 minutes in Villeneuve and drive back, the rear one first
+//! The trucks leave at the start, Crucible reports them once at each checkpoint, and they stay in Villeneuve, where more soldiers defend them
 [Test(ASAO_ConvoySuite, 60)]
 class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 {
 	protected static const string PREFIX = "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_";
-	protected ref array<IEntity> m_aTrucks = {};
 	protected vector m_vStartA;
-	protected float m_fFuelA;
-	protected float m_fFuelB;
 	protected vector m_vEnd;
-	protected vector m_vTrigger;
 	protected string m_sPlaced;
-	protected float m_fLeftA = -1;
-	protected float m_fLeftB = -1;
+	protected bool m_bPlacedAtPass;
+	protected bool m_bPlacedAtMorton;
 	protected bool m_bSkippingB;
-	protected bool m_bArrivedA;
-	protected bool m_bArrivedB;
+	protected bool m_bHovering;
 
 	//------------------------------------------------------------------------------------------------
-	protected int CountPasses()
+	protected int CountLine(string name)
 	{
 		int count;
-		foreach (vector pass : ASAO_ScenarioFrameworkActionOncePerPass.s_aPasses)
+		foreach (string line : SCR_ScenarioFrameworkActionVoiceOverPlayLine.s_aASAO_TestLines)
 		{
-			if (vector.DistanceXZ(pass, m_vTrigger) < 5)
+			if (line == name)
 				count++;
 		}
 		return count;
 	}
 
 	//------------------------------------------------------------------------------------------------
-	//! \return all fuel in the tanks of the truck, in liters
-	protected float GetFuel(string truck)
+	protected float GetDistanceToEnd(string truck)
 	{
-		FuelManagerComponent manager = FuelManagerComponent.Cast(GetSpawned(PREFIX + "TRUCK_" + truck).FindComponent(FuelManagerComponent));
-		array<BaseFuelNode> tanks = {};
-		manager.GetFuelNodesList(tanks);
-		float fuel;
-		foreach (BaseFuelNode tank : tanks)
-		{
-			fuel += tank.GetFuel();
-		}
-		return fuel;
+		return vector.DistanceXZ(GetSpawned(PREFIX + "TRUCK_" + truck).GetOrigin(), m_vEnd);
 	}
 
 	//------------------------------------------------------------------------------------------------
-	protected float GetWait(string slot)
+	//! \return true if a living soldier sits in the mounted weapon
+	protected bool IsManned(IEntity weapon)
 	{
-		SCR_TimedWaypoint waypoint = SCR_TimedWaypoint.Cast(GetSpawned(PREFIX + slot));
-		if (!waypoint)
-			return -1;
+		if (!weapon)
+			return false;
 
-		return waypoint.GetHoldingTime();
+		BaseCompartmentManagerComponent seats = BaseCompartmentManagerComponent.Cast(weapon.FindComponent(BaseCompartmentManagerComponent));
+		if (!seats)
+			return false;
+
+		array<BaseCompartmentSlot> slots = {};
+		seats.GetCompartments(slots);
+		return !slots.IsEmpty() && slots[0].GetOccupant() && SCR_DamageManagerComponent.GetDamageManager(slots[0].GetOccupant()).GetState() != EDamageState.DESTROYED;
 	}
 
 	//------------------------------------------------------------------------------------------------
-	protected void SetWait(string slot, float time)
+	protected IEntity GetTurret()
 	{
-		SCR_TimedWaypoint waypoint = SCR_TimedWaypoint.Cast(GetSpawned(PREFIX + slot));
-		if (waypoint)
-			waypoint.SetHoldingTime(time);
+		IEntity vehicle = GetSpawned(PREFIX + "DEFENCE_BTR");
+		if (!vehicle)
+			return null;
+
+		EntitySlotInfo slot = SlotManagerComponent.Cast(vehicle.FindComponent(SlotManagerComponent)).GetSlotByName("Turret");
+		if (!slot)
+			return null;
+
+		return slot.GetAttachedEntity();
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -125,7 +123,7 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 	//------------------------------------------------------------------------------------------------
 	protected string GetStopName(AIWaypoint waypoint)
 	{
-		array<string> names = {"WP_WAIT_START_FIRST", "WP_MOVE_MIDDLE", "WP_MOVE_LEMOULE", "WP_MOVE_END", "WP_WAIT_END_SHORT", "WP_WAIT_END_LONG", "WP_BACK_LEMOULE", "WP_BACK_MIDDLE", "WP_BACK_START", "WP_WAIT_START_SHORT", "WP_WAIT_START_LONG", "WP_CYCLE_A", "WP_CYCLE_B"};
+		array<string> names = {"WP_WAIT_START_FIRST", "WP_MOVE_MIDDLE", "WP_MOVE_LEMOULE", "WP_MOVE_END"};
 		foreach (string name : names)
 		{
 			if (waypoint && waypoint == GetSpawned(PREFIX + name))
@@ -141,10 +139,8 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 			return false;
 
 		m_vStartA = GetSpawned(PREFIX + "TRUCK_A").GetOrigin();
-		m_fFuelA = GetFuel("A");
-		m_fFuelB = GetFuel("B");
 		m_vEnd = GetGame().GetWorld().FindEntityByName(PREFIX + "WP_MOVE_END").GetOrigin();
-		m_vTrigger = GetGame().GetWorld().FindEntityByName("Trigger_Villeneuf").GetOrigin();
+		Check(GetSpawned(PREFIX + "DEFENCE_BTR") == null, "The defenders are not there yet");
 		return true;
 	}
 
@@ -159,14 +155,38 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 		return true;
 	}
 
+	[TestStep(TestStage.Main)]
+	bool Step3_SaintPierresPass()
+	{
+		if (!m_bPlacedAtPass)
+		{
+			vector pass = GetGame().GetWorld().FindEntityByName("Trigger_PetersPass").GetOrigin();
+			PutVehicle(GetSpawned(PREFIX + "TRUCK_A"), pass[0], pass[2]);
+			m_bPlacedAtPass = true;
+		}
+		return Waited(5);
+	}
+
+	[TestStep(TestStage.Main)]
+	bool Step3b_Morton()
+	{
+		if (!m_bPlacedAtMorton)
+		{
+			vector morton = GetGame().GetWorld().FindEntityByName("Trigger_Morton").GetOrigin();
+			PutVehicle(GetSpawned(PREFIX + "TRUCK_A"), morton[0], morton[2]);
+			m_bPlacedAtMorton = true;
+		}
+		return Waited(5);
+	}
+
 	[TestStep(TestStage.Main, 90)]
-	bool Step3_SkipDriveA()
+	bool Step4_SkipDriveA()
 	{
 		return SkipDrive("A");
 	}
 
 	[TestStep(TestStage.Main, 90)]
-	bool Step4_SkipDriveB()
+	bool Step5_SkipDriveB()
 	{
 		// the first truck needs time to drive away
 		if (!m_bSkippingB)
@@ -179,64 +199,78 @@ class ASAO_Convoy_VisitsVilleneuve : ASAO_CaseBase
 	}
 
 	[TestStep(TestStage.Main, 300)]
-	bool Step5_FirstPass()
+	bool Step6_Arrives()
 	{
 		if (IsNewSecond() && Math.Mod(Math.Floor(Now()), 5) == 0)
-			Print(string.Format("ASAO TEST: trucks at %1 and %2, passes %3", GetSpawned(PREFIX + "TRUCK_A").GetOrigin(), GetSpawned(PREFIX + "TRUCK_B").GetOrigin(), CountPasses()));
+			Print(string.Format("ASAO TEST: 0 trucks %1 m and %2 m from the end, line in Villeneuve %3", GetDistanceToEnd("A"), GetDistanceToEnd("B"), CountLine("SAD_CONVOY_CP4")));
 
-		if (CountPasses() == 0)
+		return GetDistanceToEnd("A") < 55 && GetDistanceToEnd("B") < 55;
+	}
+
+	[TestStep(TestStage.Main, 90)]
+	bool Step7_StaysAndIsDefended()
+	{
+		if (!Waited(60))
 			return false;
 
-		float first = GetWait("WP_WAIT_END_SHORT");
-		float last = GetWait("WP_WAIT_END_LONG");
-		Check(first >= 180 && first <= 270, "The first one to leave waits 3 to 4.5 minutes, it is " + first + " s");
-		Check(last == first + 90 && last <= 360, "The other one waits 90 s longer, it is " + last + " s");
-		// no need to wait that long in a test, but the 90 s between them stay
-		SetWait("WP_WAIT_END_SHORT", 15);
-		SetWait("WP_WAIT_END_LONG", 105);
+		Check(GetDistanceToEnd("A") < 55 && GetDistanceToEnd("B") < 55, string.Format("Both trucks stay in Villeneuve, they are %1 m and %2 m from the end", GetDistanceToEnd("A"), GetDistanceToEnd("B")));
+		for (int i = 1; i <= 4; i++)
+		{
+			Check(CountLine("SAD_CONVOY_CP" + i) == 1, string.Format("Crucible reports checkpoint %1 once, it was %2", i, CountLine("SAD_CONVOY_CP" + i)));
+		}
+
+		// nobody is near, so nothing distracts them
+		array<string> crew = {"DRIVER", "GUNNER"};
+		foreach (string name : crew)
+		{
+			ChimeraCharacter man = ChimeraCharacter.Cast(GetSpawned(PREFIX + "DEFENCE_BTR_" + name));
+			if (man)
+				Print(string.Format("ASAO TEST: 0 %1 of the BTR at %2, in a vehicle %3, state %4", name, man.GetOrigin(), man.IsInVehicle(), SCR_DamageManagerComponent.GetDamageManager(man).GetState()));
+			else
+				Print("ASAO TEST: 0 the BTR has no " + name);
+		}
+		Check(IsManned(GetTurret()), "There is a gunner in the BTR");
+		Check(IsManned(GetSpawned(PREFIX + "DEFENCE_BTR")), "There is a driver in the BTR");
+		IEntity vehicle = GetSpawned(PREFIX + "DEFENCE_BTR");
+		if (vehicle)
+		{
+			Check(vehicle.GetWorldTransformAxis(1)[1] > 0.9, "The BTR stands upright");
+			Check(SCR_DamageManagerComponent.GetDamageManager(vehicle).GetState() == EDamageState.UNDAMAGED, "The BTR is not damaged");
+		}
 		return true;
 	}
 
-	[TestStep(TestStage.Main, 240)]
-	bool Step6_WaitAndLeave()
+	//! The soldiers on foot only appear when somebody is near
+	[TestStep(TestStage.Main, 120)]
+	bool Step8_Soldiers()
 	{
-		if (!IsNewSecond())
+		if (!m_bHovering)
+		{
+			HoverNear(PREFIX + "DEFENCE_SQUAD");
+			m_bHovering = true;
+		}
+
+		array<string> teams = {PREFIX + "DEFENCE_SQUAD", PREFIX + "DEFENCE_FIRETEAM"};
+		foreach (string team : teams)
+		{
+			if (!IsTeamComplete(team))
+				return false;
+		}
+		if (!Waited(20))
 			return false;
 
-		float a = vector.DistanceXZ(GetSpawned(PREFIX + "TRUCK_A").GetOrigin(), m_vEnd);
-		float b = vector.DistanceXZ(GetSpawned(PREFIX + "TRUCK_B").GetOrigin(), m_vEnd);
-		if (a < 55)
-			m_bArrivedA = true;
-		if (b < 55)
-			m_bArrivedB = true;
-		if (m_bArrivedA && a > 150 && m_fLeftA < 0)
-			m_fLeftA = Now();
-		if (m_bArrivedB && b > 150 && m_fLeftB < 0)
-			m_fLeftB = Now();
-
-		if (Math.Mod(Math.Floor(Now()), 5) == 0)
-			Print(string.Format("ASAO TEST: first truck %1 m, second truck %2 m from the end, passes %3", a, b, CountPasses()));
-
-		return m_fLeftA > 0 && m_fLeftB > 0;
-	}
-
-	[TestStep(TestStage.Main)]
-	void Step7_Check()
-	{
-		Check(m_fLeftB < m_fLeftA, "The rear truck leaves first");
-		array<string> trucks = {"A", "B"};
-		foreach (string truck : trucks)
+		int count;
+		foreach (string team : teams)
 		{
-			string next;
-			AIGroup driver = GetDriverGroup(truck);
-			if (driver)
-				next = GetStopName(driver.GetCurrentWaypoint());
-			Check(next.StartsWith("WP_BACK"), "Truck " + truck + " drives back, its next stop is " + next);
+			foreach (ChimeraCharacter soldier : GetLiving(team))
+			{
+				float distance = vector.DistanceXZ(soldier.GetOrigin(), m_vEnd);
+				Check(distance < 90, "A soldier on foot is near the trucks, it is " + distance + " m");
+				count++;
+			}
 		}
-		// they would run dry on their third trip otherwise
-		Check(m_fFuelA > 0 && m_fFuelB > 0, string.Format("The trucks start with fuel, it is %1 l and %2 l", m_fFuelA, m_fFuelB));
-		Check(GetFuel("A") > m_fFuelA - 1, string.Format("The first truck uses no fuel, it went from %1 l to %2 l", m_fFuelA, GetFuel("A")));
-		Check(GetFuel("B") > m_fFuelB - 1, string.Format("The second truck uses no fuel, it went from %1 l to %2 l", m_fFuelB, GetFuel("B")));
-		Check(CountPasses() == 1, "Crucible reports Villeneuve once for both trucks and not when they leave, it was " + CountPasses());
+		Check(count == 10, "Ten soldiers on foot defend the trucks, it is " + count);
+		Check(IsManned(GetTurret()), "The gunner stays in the BTR when the helicopter comes");
+		return true;
 	}
 }
