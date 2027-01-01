@@ -18589,7 +18589,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4032}" {
+          SCR_ScenarioFrameworkActionSetResourceTypeEnabled "{65E2A741F01A4032}" {
+           m_bEnableResourceType 0
           }
          }
          m_sObjectToSpawn "{7BDAD0F4A6195C01}PrefabsEditable/SupportStationSystems/E_SupportStationSystem_Repair_Helipad_BoundingBox.et"
@@ -18602,7 +18603,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4033}" {
+          SCR_ScenarioFrameworkActionSetResourceTypeEnabled "{65E2A741F01A4033}" {
+           m_bEnableResourceType 0
           }
          }
          m_sObjectToSpawn "{9BCB06640CF586C1}Prefabs/Props/Military/Compositions/US/HeliWeapons_ArsenalBox_US.et"
@@ -18705,7 +18707,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4040}" {
+          SCR_ScenarioFrameworkActionSetResourceTypeEnabled "{65E2A741F01A4040}" {
+           m_bEnableResourceType 0
           }
          }
          m_sObjectToSpawn "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_VehicleGadget_US.et"
@@ -18727,7 +18730,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4041}" {
+          SCR_ScenarioFrameworkActionSetResourceTypeEnabled "{65E2A741F01A4041}" {
+           m_bEnableResourceType 0
           }
          }
          m_sObjectToSpawn "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et"
@@ -18749,7 +18753,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionNoSupplyCost "{65E2A741F01A4042}" {
+          SCR_ScenarioFrameworkActionSetResourceTypeEnabled "{65E2A741F01A4042}" {
+           m_bEnableResourceType 0
           }
          }
          m_sObjectToSpawn "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et"
@@ -21906,7 +21911,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
               m_aActivationActions {
-               ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5721}" {
+               SCR_ScenarioFrameworkActionOnDamage "{65E2A741F01A5721}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5722}" {
                   m_aGetters {
@@ -21946,7 +21951,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                SCR_ScenarioFrameworkActionAI "{645ADCFE5F7EFF18}" {
                 m_aAIActions {
-                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{645ADCFE3A172914}" {
+                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{645ADCFE3A172914}" {
                   m_aActionsOnAICountChanged {
                    SCR_ScenarioFrameworkActionBasedOnConditions "{645ADCFECE895D89}" {
                     m_aActivationConditions {
@@ -22201,7 +22206,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
               m_aActivationActions {
-               ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A572C}" {
+               SCR_ScenarioFrameworkActionOnDamage "{65E2A741F01A572C}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A572D}" {
                   m_aGetters {
@@ -22241,7 +22246,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                SCR_ScenarioFrameworkActionAI "{645ADCFF9ED1A168}" {
                 m_aAIActions {
-                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{645ADCFE3A172914}" {
+                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{645ADCFE3A172914}" {
                   m_aActionsOnAICountChanged {
                    SCR_ScenarioFrameworkActionBasedOnConditions "{645ADCFECE895D89}" {
                     m_aActivationConditions {
@@ -25475,10 +25480,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_aAIActions {
           SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A401A}" {
           }
-          ASAO_ScenarioFrameworkAIActionNewOrders "{65E2A741F01A401B}" {
-           m_aWaypointSlots {
-            "HILLS_SUPPLY_B_WALK"
-            "HILLS_SUPPLY_B_GUARD_FARP"
+          SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A401B}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59B1}" {
+            m_sLayerBaseName "HILLS_SUPPLY_B_WALK"
+           }
+           m_bAddOnTopOfQueue 1
+           m_bClearPreviousWaypoints 1
+          }
+          SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A59B2}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59B3}" {
+            m_sLayerBaseName "HILLS_SUPPLY_B_GUARD_FARP"
            }
           }
          }
@@ -25489,37 +25500,52 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           "HILLS_SUPPLY_CASTLE"
          }
         }
-        ASAO_ScenarioFrameworkActionWaitUntilAway "{65E2A741F01A4029}" {
-         m_iMaxNumberOfActivations 1
-         m_Place SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A402A}" {
-          m_sLayerBaseName "HILLS_SUPPLY_B"
-         }
-         m_Watched SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A402B}" {
-          m_aGetters {
-           SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A402C}" {
-           }
-           SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A402D}" {
-            m_sLayerName "HELICOPTER_SLOT"
-           }
-          }
-         }
-         m_fDistance 750
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A4029}" {
+         m_iDelayInSeconds 5
+         m_iDelayInSecondsMax 5
+         m_bLooped 1
          m_aActions {
-          ASAO_ScenarioFrameworkActionWaitUntilAway "{65E2A741F01A4024}" {
-           m_iMaxNumberOfActivations 1
-           m_Place SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A4025}" {
-            m_sLayerBaseName "FARP_LANCRE"
-           }
-           m_Watched SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A4026}" {
-            m_aGetters {
-             SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A4027}" {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A59B4}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A59B5}" {
+             m_GetterA SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A59B6}" {
              }
-             SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A4028}" {
+             m_GetterB SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59B7}" {
+              m_sLayerBaseName "HILLS_SUPPLY_B"
+             }
+             m_fMinDistance 750
+             m_fMaxDistance -1
+            }
+            SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A59B8}" {
+             m_GetterA SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A59B9}" {
+             }
+             m_GetterB SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59BA}" {
+              m_sLayerBaseName "FARP_LANCRE"
+             }
+             m_fMinDistance 750
+             m_fMaxDistance -1
+            }
+            SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A59BB}" {
+             m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A59BC}" {
               m_sLayerName "HELICOPTER_SLOT"
              }
+             m_GetterB SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59BD}" {
+              m_sLayerBaseName "HILLS_SUPPLY_B"
+             }
+             m_fMinDistance 750
+             m_fMaxDistance -1
+            }
+            SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A59BE}" {
+             m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A59BF}" {
+              m_sLayerName "HELICOPTER_SLOT"
+             }
+             m_GetterB SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59C0}" {
+              m_sLayerBaseName "FARP_LANCRE"
+             }
+             m_fMinDistance 750
+             m_fMaxDistance -1
             }
            }
-           m_fDistance 750
            m_aActions {
             SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A401D}" {
              m_iMaxNumberOfActivations 1
@@ -26613,7 +26639,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_A_PILOT"
                }
-               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A890480D8A194F}" {
+               SCR_ScenarioFrameworkActionOnDamage "{64A890480D8A194F}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
@@ -26653,7 +26679,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                SCR_ScenarioFrameworkActionAI "{65E2A741F01A5608}" {
                 m_aAIActions {
-                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5609}" {
+                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{65E2A741F01A5609}" {
                   m_aActionsOnAICountChanged {
                    SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A560A}" {
                     m_aActivationConditions {
@@ -26899,7 +26925,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_B_PILOT"
                }
-               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A89048046D97EA}" {
+               SCR_ScenarioFrameworkActionOnDamage "{64A89048046D97EA}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
@@ -26939,7 +26965,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                SCR_ScenarioFrameworkActionAI "{65E2A741F01A560F}" {
                 m_aAIActions {
-                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5610}" {
+                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{65E2A741F01A5610}" {
                   m_aActionsOnAICountChanged {
                    SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5611}" {
                     m_aActivationConditions {
@@ -27186,7 +27212,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_C_PILOT"
                }
-               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A890483AA75882}" {
+               SCR_ScenarioFrameworkActionOnDamage "{64A890483AA75882}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
@@ -27226,7 +27252,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
                SCR_ScenarioFrameworkActionAI "{65E2A741F01A5616}" {
                 m_aAIActions {
-                 ASAO_ScenarioFrameworkAIActionOnSquadLost "{65E2A741F01A5617}" {
+                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{65E2A741F01A5617}" {
                   m_aActionsOnAICountChanged {
                    SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5618}" {
                     m_aActivationConditions {
@@ -29312,7 +29338,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5737}" {
+          SCR_ScenarioFrameworkActionOnDamage "{65E2A741F01A5737}" {
            m_aDamageContextConditions {
             SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5738}" {
              m_aGetters {
@@ -29352,7 +29378,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           SCR_ScenarioFrameworkActionAI "{65E2A741C1EC9600}" {
            m_aAIActions {
-            ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {
+            SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{645C8DACE7952E6A}" {
              m_aActionsOnAICountChanged {
               SCR_ScenarioFrameworkActionBasedOnConditions "{645C8DAD1DF741A8}" {
                m_aActivationConditions {
@@ -29525,7 +29551,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5742}" {
+          SCR_ScenarioFrameworkActionOnDamage "{65E2A741F01A5742}" {
            m_aDamageContextConditions {
             SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5743}" {
              m_aGetters {
@@ -29565,7 +29591,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           SCR_ScenarioFrameworkActionAI "{65E2A741C2696D1C}" {
            m_aAIActions {
-            ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {
+            SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{645C8DACE7952E6A}" {
              m_aActionsOnAICountChanged {
               SCR_ScenarioFrameworkActionBasedOnConditions "{645C8DAD1DF741A8}" {
                m_aActivationConditions {
@@ -29738,7 +29764,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
-          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A574D}" {
+          SCR_ScenarioFrameworkActionOnDamage "{65E2A741F01A574D}" {
            m_aDamageContextConditions {
             SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A574E}" {
              m_aGetters {
@@ -29778,7 +29804,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           SCR_ScenarioFrameworkActionAI "{65E2A741C2E64438}" {
            m_aAIActions {
-            ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {
+            SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{645C8DACE7952E6A}" {
              m_aActionsOnAICountChanged {
               SCR_ScenarioFrameworkActionBasedOnConditions "{645C8DAD1DF741A8}" {
                m_aActivationConditions {
