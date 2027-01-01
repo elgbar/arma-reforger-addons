@@ -17824,7 +17824,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
  VilleneufArea1 {
   components {
    SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
-    m_bDynamicDespawn 1
    }
   }
   coords 2855.255 86.738 6340.643
@@ -32260,6 +32259,798 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
         }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5807}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5808}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5809}" {
+            m_sLayerName "WEST_COAST_CAS_B_USSR_AI_1"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A580A}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A580B}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_USSR_AI_1"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddSetting "{65E2A741F01A5879}" {
+             m_Setting SCR_AIGroupCharactersMovementSpeedSetting "{65E2A741F01A587A}" {
+              m_eSpeed SPRINT
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A580C}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A580D}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58C4}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58C5}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58C6}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58C7}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58C8}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58C9}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A586E}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A586F}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A580E}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A580F}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5810}" {
+            m_sLayerName "WEST_COAST_CAS_B_USSR_AI_2"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A5811}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5812}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_USSR_AI_2"
+           }
+           m_aAIActions {
+            ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A59B0}" {
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A59A3}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59A4}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_1"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A59A5}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59A6}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_2"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A59A7}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59A8}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_3"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5813}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5814}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5815}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5816}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5817}" {
+            m_sLayerName "WEST_COAST_CAS_B_USSR_AI_3"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A5818}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5819}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_USSR_AI_3"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddSetting "{65E2A741F01A587B}" {
+             m_Setting SCR_AIGroupCharactersMovementSpeedSetting "{65E2A741F01A587C}" {
+              m_eSpeed SPRINT
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A581A}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A581B}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58CA}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58CB}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58CC}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58CD}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58CE}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58CF}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5870}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5871}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A581C}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A581D}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A581E}" {
+            m_sLayerName "WEST_COAST_CAS_B_USSR_AI_4"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A581F}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5820}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_USSR_AI_4"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddSetting "{65E2A741F01A587D}" {
+             m_Setting SCR_AIGroupCharactersMovementSpeedSetting "{65E2A741F01A587E}" {
+              m_eSpeed SPRINT
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A587F}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5880}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_FOREST"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58D0}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58D1}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_FOREST_SOUTH"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5821}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5822}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58D2}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58D3}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58D4}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58D5}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58D6}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58D7}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5872}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5873}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5823}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5824}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5825}" {
+            m_sLayerName "WEST_COAST_CAS_B_USSR_AI_5"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A5826}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5827}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_USSR_AI_5"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddSetting "{65E2A741F01A5881}" {
+             m_Setting SCR_AIGroupCharactersMovementSpeedSetting "{65E2A741F01A5882}" {
+              m_eSpeed SPRINT
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5828}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5829}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58D8}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58D9}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58DA}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58DB}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58DC}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58DD}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE"
+             }
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5874}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5875}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A58F0}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A58F1}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A58F2}" {
+            m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_3_GUNNER"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A58F3}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58F4}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_3_GUNNER"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58F5}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58F6}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_3"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A58F7}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A58F8}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A58F9}" {
+            m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A58FA}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58FB}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58FC}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58FD}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_1"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A58FE}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58FF}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_HOLD_1"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5900}" {
+         m_iMaxNumberOfActivations 1
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5901}" {
+           m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5902}" {
+            m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+           }
+          }
+         }
+         m_aActions {
+          SCR_ScenarioFrameworkActionAI "{65E2A741F01A5903}" {
+           m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5904}" {
+            m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+           }
+           m_aAIActions {
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5905}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5906}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_2"
+             }
+             m_bAddOnTopOfQueue 1
+             m_bClearPreviousWaypoints 1
+            }
+            SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5907}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5908}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_HOLD_2"
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5909}" {
+         m_iDelayInSeconds 3
+         m_iDelayInSecondsMax 3
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A590A}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A590B}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A590C}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A590D}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A590E}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+             m_aAIActions {
+              ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A590F}" {
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5910}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5911}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5912}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A5913}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5914}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+             m_aAIActions {
+              ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5915}" {
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5916}" {
+         m_iDelayInSeconds 40
+         m_iDelayInSecondsMax 40
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5917}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5918}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5919}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A591A}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A591B}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+             m_aAIActions {
+              ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A591C}" {
+              }
+              SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A591D}" {
+               m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A591E}" {
+                m_sLayerName "WEST_COAST_CAS_B_US_VEHICLE_2"
+               }
+               m_bCheckSlots 1
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A591F}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5920}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5921}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A5922}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5923}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+             m_aAIActions {
+              ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5924}" {
+              }
+              SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A5925}" {
+               m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5926}" {
+                m_sLayerName "WEST_COAST_CAS_B_US_VEHICLE_4"
+               }
+               m_bCheckSlots 1
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5927}" {
+         m_iDelayInSeconds 46
+         m_iDelayInSecondsMax 46
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5928}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5929}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A592A}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A592B}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A592C}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+             }
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A592D}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A592E}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_1"
+               }
+               m_bAddOnTopOfQueue 1
+               m_bClearPreviousWaypoints 1
+              }
+              SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A592F}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5930}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_1"
+               }
+              }
+              SCR_ScenarioFrameworkAIActionOnWaypointCompleted "{65E2A741F01A5931}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5932}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_1"
+               }
+               m_aActionsOnWaypointCompleted {
+                SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5933}" {
+                 m_iDelayInSeconds 20
+                 m_iDelayInSecondsMax 20
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5934}" {
+                   m_iMaxNumberOfActivations 1
+                   m_aActivationConditions {
+                    SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5935}" {
+                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5936}" {
+                      m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+                     }
+                    }
+                   }
+                   m_aActions {
+                    SCR_ScenarioFrameworkActionAI "{65E2A741F01A5937}" {
+                     m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5938}" {
+                      m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_1"
+                     }
+                     m_aAIActions {
+                      ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5939}" {
+                       m_bStay 0
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A593A}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A593B}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_CORNER"
+                       }
+                       m_bAddOnTopOfQueue 1
+                       m_bClearPreviousWaypoints 1
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A593C}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A593D}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_VILLAGE"
+                       }
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A593E}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A593F}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_ATTACK"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5940}" {
+           m_iMaxNumberOfActivations 1
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5941}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5942}" {
+              m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A5943}" {
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5944}" {
+              m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+             }
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5945}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5946}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_2"
+               }
+               m_bAddOnTopOfQueue 1
+               m_bClearPreviousWaypoints 1
+              }
+              SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5947}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5948}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_2"
+               }
+              }
+              SCR_ScenarioFrameworkAIActionOnWaypointCompleted "{65E2A741F01A5949}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A594A}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_2"
+               }
+               m_aActionsOnWaypointCompleted {
+                SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A594B}" {
+                 m_iDelayInSeconds 20
+                 m_iDelayInSecondsMax 20
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A594C}" {
+                   m_iMaxNumberOfActivations 1
+                   m_aActivationConditions {
+                    SCR_ScenarioFrameworkExistCondition "{65E2A741F01A594D}" {
+                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A594E}" {
+                      m_sLayerName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+                     }
+                    }
+                   }
+                   m_aActions {
+                    SCR_ScenarioFrameworkActionAI "{65E2A741F01A594F}" {
+                     m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5950}" {
+                      m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_2"
+                     }
+                     m_aAIActions {
+                      ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5951}" {
+                       m_bStay 0
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5952}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5953}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_CORNER"
+                       }
+                       m_bAddOnTopOfQueue 1
+                       m_bClearPreviousWaypoints 1
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5954}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5955}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_VILLAGE"
+                       }
+                      }
+                      SCR_ScenarioFrameworkAIAddWaypoint "{65E2A741F01A5956}" {
+                       m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5957}" {
+                        m_sLayerBaseName "WEST_COAST_CAS_B_US_WAYPOINT_ATTACK"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A5830}" {
+         m_iDelayInSeconds 5
+         m_iDelayInSecondsMax 5
+         m_bLooped 1
+         m_aActions {
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5831}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5832}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5833}" {
+              m_sLayerName "WEST_COAST_CAS_B_USSR_AI_1"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5834}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A5835}" {
+               m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5836}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5837}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_1"
+               }
+               m_fMinDistance 800
+               m_fMaxDistance -1
+              }
+             }
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A5838}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5839}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_1"
+               }
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A583A}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A583B}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A583C}" {
+              m_sLayerName "WEST_COAST_CAS_B_USSR_AI_2"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A583D}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A583E}" {
+               m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A583F}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5840}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_2"
+               }
+               m_fMinDistance 800
+               m_fMaxDistance -1
+              }
+             }
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A5841}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5842}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_2"
+               }
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5843}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5844}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5845}" {
+              m_sLayerName "WEST_COAST_CAS_B_USSR_AI_3"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5846}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A5847}" {
+               m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5848}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5849}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_3"
+               }
+               m_fMinDistance 800
+               m_fMaxDistance -1
+              }
+             }
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A584A}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A584B}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_3"
+               }
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A584C}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A584D}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A584E}" {
+              m_sLayerName "WEST_COAST_CAS_B_USSR_AI_4"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A584F}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A5850}" {
+               m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5851}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5852}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_4"
+               }
+               m_fMinDistance 800
+               m_fMaxDistance -1
+              }
+             }
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A5853}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5854}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_4"
+               }
+              }
+             }
+            }
+           }
+          }
+          SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5855}" {
+           m_aActivationConditions {
+            SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5856}" {
+             m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5857}" {
+              m_sLayerName "WEST_COAST_CAS_B_USSR_AI_5"
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5858}" {
+             m_aActivationConditions {
+              SCR_ScenarioFrameworkEntityDistanceCondition "{65E2A741F01A5859}" {
+               m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A585A}" {
+                m_sLayerName "HELICOPTER_SLOT"
+               }
+               m_GetterB SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A585B}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_5"
+               }
+               m_fMinDistance 800
+               m_fMaxDistance -1
+              }
+             }
+             m_aActions {
+              SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A585C}" {
+               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A585D}" {
+                m_sLayerName "WEST_COAST_CAS_B_USSR_AI_5"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
        }
        m_aActionsOnFailed {
         SCR_ScenarioFrameworkActionIncrementCounter "{645D04D82C5D51DF}" {
@@ -32387,14 +33178,30 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_iDelayInSecondsMax 0
                m_bLooped 1
                m_aActions {
-                SCR_ScenarioFrameworkActionAI "{62F69060E5AC1A7C}" {
-                 m_aAIActions {
-                  SCR_ScenarioFrameworkAIAddWaypoint "{62F690631B004B63}" {
-                   m_Getter SCR_ScenarioFrameworkGetLayerBase "{62F690631F832F79}" {
-                    m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_SUPPRESS"
+                SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5801}" {
+                 m_aActivationConditions {
+                  SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5802}" {
+                   m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5803}" {
+                    m_sLayerTaskName "WEST_COAST_CAS_AMBUSH"
                    }
-                   m_bAddOnTopOfQueue 1
-                   m_bClearPreviousWaypoints 1
+                   m_aAcceptableTaskStates {
+                    CREATED
+                    ASSIGNED
+                    PROGRESSED
+                   }
+                  }
+                 }
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionAI "{62F69060E5AC1A7C}" {
+                   m_aAIActions {
+                    SCR_ScenarioFrameworkAIAddWaypoint "{62F690631B004B63}" {
+                     m_Getter SCR_ScenarioFrameworkGetLayerBase "{62F690631F832F79}" {
+                      m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_SUPPRESS"
+                     }
+                     m_bAddOnTopOfQueue 1
+                     m_bClearPreviousWaypoints 1
+                    }
+                   }
                   }
                  }
                 }
@@ -32413,14 +33220,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_eActivationType ON_TRIGGER_ACTIVATION
              m_aActivationActions {
-              SCR_ScenarioFrameworkActionMoveIntoCompartment "{646E8EDEA51781B3}" {
-               m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{646E8EDEF68EFAD2}" {
-                m_sLayerName "WEST_COAST_CAS_B_USSR_CAR"
-               }
-               m_iCompartmentIndex 2
-              }
               SCR_ScenarioFrameworkActionAI "{62F4DB11781860C8}" {
                m_aAIActions {
+                SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A5876}" {
+                 m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5877}" {
+                  m_sLayerName "WEST_COAST_CAS_B_USSR_CAR"
+                 }
+                 m_bCheckSlots 1
+                 m_bAllowCargo 0
+                }
                 SCR_ScenarioFrameworkAIActionOnAgentCountChanged "{62F4DB1124F82BCD}" {
                  m_aActionsOnAICountChanged {
                   SCR_ScenarioFrameworkActionIncrementCounter "{62F4DB1154E7F52D}" {
@@ -32437,23 +33245,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_iDelayInSeconds 30
                m_bLooped 1
                m_aActions {
-                SCR_ScenarioFrameworkActionAI "{62F69060E5AC1A7C}" {
-                 m_aAIActions {
-                  SCR_ScenarioFrameworkAIAddWaypoint "{62F690631B004B63}" {
-                   m_Getter SCR_ScenarioFrameworkGetLayerBase "{62F690631F832F79}" {
-                    m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_SUPPRESS"
+                SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5804}" {
+                 m_aActivationConditions {
+                  SCR_ScenarioFrameworkTaskStatusCondition "{65E2A741F01A5805}" {
+                   m_Getter SCR_ScenarioFrameworkGetLayerTask "{65E2A741F01A5806}" {
+                    m_sLayerTaskName "WEST_COAST_CAS_AMBUSH"
                    }
-                   m_bAddOnTopOfQueue 1
-                   m_bClearPreviousWaypoints 1
+                   m_aAcceptableTaskStates {
+                    CREATED
+                    ASSIGNED
+                    PROGRESSED
+                   }
+                  }
+                 }
+                 m_aActions {
+                  SCR_ScenarioFrameworkActionAI "{62F69060E5AC1A7C}" {
+                   m_aAIActions {
+                    SCR_ScenarioFrameworkAIAddWaypoint "{62F690631B004B63}" {
+                     m_Getter SCR_ScenarioFrameworkGetLayerBase "{62F690631F832F79}" {
+                      m_sLayerBaseName "WEST_COAST_CAS_B_USSR_WAYPOINT_SUPPRESS"
+                     }
+                     m_bAddOnTopOfQueue 1
+                     m_bClearPreviousWaypoints 1
+                    }
+                   }
                   }
                  }
                 }
                }
               }
-              SCR_ScenarioFrameworkActionMoveIntoCompartment "{646E8EDE7D221675}" {
-              }
              }
-             m_sObjectToSpawn "{7DE1CBA32A0225EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Randomized.et"
+             m_sObjectToSpawn "{CB58D90EA14430AD}Prefabs/Groups/OPFOR/Group_USSR_SentryTeam.et"
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
              m_eAISkill ROOKIE
             }
            }
@@ -32573,6 +33396,116 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
            coords 22.254 -6.549 121.27
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_FOREST {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A5878}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -88.430 1.350 54.880
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_FOREST_SOUTH {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58C3}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -83.430 17.850 -144.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A5800}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords 15.570 38.750 -260.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58C0}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords 61.570 43.150 -359.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58C1}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords 69.570 42.450 -428.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58C2}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords 11.570 45.050 -463.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{65E2A741F01A586D}" {
+              m_fCompletionRadius 20
+             }
+            }
+           }
+           coords -26.430 46.350 -478.120
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A59A0}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -70.230 8.350 -60.920
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A59A1}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -89.130 17.650 -141.920
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_3 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A59A2}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -9.530 38.650 -265.920
+          }
+          WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A5866}" {
+              m_fCompletionRadius 15
+             }
+            }
+           }
+           coords -32.630 46.350 -465.420
           }
          }
         }
@@ -32697,6 +33630,132 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        WEST_COAST_CAS_B_US_DEFENDERS {
         coords 93.336 -6.342 23.809
         {
+         $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E4}" {
+              m_fCompletionRadius 10
+             }
+            }
+           }
+           coords -0.739 0.614 8.296
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E5}" {
+              m_fCompletionRadius 25
+              m_fHoldingTime 120
+             }
+            }
+           }
+           coords -0.739 0.614 8.296
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E6}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -44.293 51.925 -452.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58E7}" {
+              m_fCompletionRadius 20
+              m_fPriorityLevel 2000
+             }
+            }
+           }
+           coords -44.293 51.925 -452.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E8}" {
+              m_fCompletionRadius 10
+             }
+            }
+           }
+           coords 20.447 -0.765 5.667
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E9}" {
+              m_fCompletionRadius 25
+              m_fHoldingTime 120
+             }
+            }
+           }
+           coords 20.447 -0.765 5.667
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EA}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -63.293 52.425 -418.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58EB}" {
+              m_fCompletionRadius 20
+              m_fPriorityLevel 2000
+             }
+            }
+           }
+           coords -63.293 52.425 -418.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_3 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EC}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -60.293 51.625 -467.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_CORNER {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58ED}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -58.293 51.725 -485.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_VILLAGE {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58EE}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -116.293 54.325 -520.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_ATTACK {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{65E2A741F01A58EF}" {
+              m_fCompletionRadius 40
+             }
+            }
+           }
+           coords -154.293 55.625 -535.664
+          }
+         }
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           WEST_COAST_CAS_B_US_DEFENDERS_1 {
            components {
@@ -32763,6 +33822,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
              m_eActivationType ON_TRIGGER_ACTIVATION
              m_aActivationActions {
+              SCR_ScenarioFrameworkActionAI "{65E2A741F01A58E0}" {
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A58E1}" {
+                m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_3_GUNNER"
+               }
+               m_aAIActions {
+                SCR_ScenarioFrameworkAIActionMoveAIIntoVehicle "{65E2A741F01A58E2}" {
+                 m_VehicleGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A58E3}" {
+                  m_sLayerName "WEST_COAST_CAS_B_US_VEHICLE_3"
+                 }
+                 m_bCheckSlots 1
+                 m_bAllowCargo 0
+                }
+               }
+              }
               SCR_ScenarioFrameworkActionOnDamage "{64A8903FD3B72FAB}" {
                m_aDamageContextConditions {
                 SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{64A8903F83449762}" {
@@ -32782,7 +33855,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                }
               }
              }
-             m_sObjectToSpawn "{E398E44759DA1A43}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_TL.et"
+             m_sObjectToSpawn "{3BF36BDEEB33AEC9}Prefabs/Groups/BLUFOR/Group_US_SentryTeam.et"
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
              m_eAISkill VETERAN
             }
            }
@@ -32793,7 +33867,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           WEST_COAST_CAS_B_US_VEHICLE_4 {
            components {
             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-             m_sObjectToSpawn "{751AFEEA19DDFB04}Prefabs/Vehicles/Wheeled/M998/M998_covered_long_MERDC.et"
+             m_sObjectToSpawn "{04BDACC0BB83284E}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport_covered_MERDC.et"
             }
            }
            coords 20.447 -0.765 5.667
@@ -32825,7 +33899,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           WEST_COAST_CAS_B_US_VEHICLE_2 {
            components {
             SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
-             m_sObjectToSpawn "{751AFEEA19DDFB04}Prefabs/Vehicles/Wheeled/M998/M998_covered_long_MERDC.et"
+             m_sObjectToSpawn "{04BDACC0BB83284E}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transport_covered_MERDC.et"
             }
            }
            coords -0.739 0.614 8.296
@@ -32839,15 +33913,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_aNameOfObjectsToSpawnOnActivation {
                 "WEST_COAST_CAS_B_US_DEFENDERS_3_GUNNER"
                }
-              }
-              SCR_ScenarioFrameworkActionMoveIntoCompartment "{62F4925903AE9F1F}" {
-               m_Getter SCR_ScenarioFrameworkGetLayerBase "{62F492590673B1C9}" {
-                m_sLayerBaseName "WEST_COAST_CAS_B_US_DEFENDERS_3_GUNNER"
-               }
-               m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{62F492593D21E061}" {
-                m_sLayerName "WEST_COAST_CAS_B_US_VEHICLE_3"
-               }
-               m_iCompartmentIndex 4
               }
              }
              m_sObjectToSpawn "{DD774A8FD0989A78}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_MERDC.et"

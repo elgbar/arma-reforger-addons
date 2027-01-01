@@ -221,6 +221,17 @@ class ASAO_CaseBase : SCR_AutotestCaseBase
 	}
 
 	//------------------------------------------------------------------------------------------------
+	protected void MoveHelicopter(vector offset)
+	{
+		IEntity helicopter = GetSpawned("HELICOPTER_SLOT");
+		vector transform[4];
+		helicopter.GetWorldTransform(transform);
+		transform[3] = transform[3] + offset;
+		BaseGameEntity.Cast(helicopter).Teleport(transform);
+		helicopter.GetPhysics().SetActive(ActiveState.INACTIVE);
+	}
+
+	//------------------------------------------------------------------------------------------------
 	protected array<ChimeraCharacter> GetLiving(string squadSlot)
 	{
 		array<ChimeraCharacter> living = {};
