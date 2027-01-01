@@ -22182,6 +22182,44 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
               m_aActivationActions {
+               ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5721}" {
+                m_aDamageContextConditions {
+                 SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5722}" {
+                  m_aGetters {
+                   SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A5723}" {
+                   }
+                  }
+                 }
+                 SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A5724}" {
+                  m_aAcceptedDamageTypes {
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5725}" {
+                    m_eDamageType KINETIC
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5726}" {
+                    m_eDamageType MELEE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5727}" {
+                    m_eDamageType FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5728}" {
+                    m_eDamageType PROCESSED_FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5729}" {
+                    m_eDamageType EXPLOSIVE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A572A}" {
+                    m_eDamageType INCENDIARY
+                   }
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionEndMission "{65E2A741F01A572B}" {
+                  m_bOverrideGameOverType 1
+                  m_eOverriddenGameOverType END4
+                 }
+                }
+               }
                SCR_ScenarioFrameworkActionAI "{645ADCFE5F7EFF18}" {
                 m_aAIActions {
                  ASAO_ScenarioFrameworkAIActionOnSquadLost "{645ADCFE3A172914}" {
@@ -22429,6 +22467,44 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             components {
              SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
               m_aActivationActions {
+               ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A572C}" {
+                m_aDamageContextConditions {
+                 SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A572D}" {
+                  m_aGetters {
+                   SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A572E}" {
+                   }
+                  }
+                 }
+                 SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A572F}" {
+                  m_aAcceptedDamageTypes {
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5730}" {
+                    m_eDamageType KINETIC
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5731}" {
+                    m_eDamageType MELEE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5732}" {
+                    m_eDamageType FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5733}" {
+                    m_eDamageType PROCESSED_FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5734}" {
+                    m_eDamageType EXPLOSIVE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5735}" {
+                    m_eDamageType INCENDIARY
+                   }
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionEndMission "{65E2A741F01A5736}" {
+                  m_bOverrideGameOverType 1
+                  m_eOverriddenGameOverType END4
+                 }
+                }
+               }
                SCR_ScenarioFrameworkActionAI "{645ADCFF9ED1A168}" {
                 m_aAIActions {
                  ASAO_ScenarioFrameworkAIActionOnSquadLost "{645ADCFE3A172914}" {
@@ -26613,11 +26689,33 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_A_PILOT"
                }
-               SCR_ScenarioFrameworkActionOnDamage "{64A890480D8A194F}" {
+               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A890480D8A194F}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
                    SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                   }
+                  }
+                 }
+                 SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A5758}" {
+                  m_aAcceptedDamageTypes {
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5759}" {
+                    m_eDamageType KINETIC
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A575A}" {
+                    m_eDamageType MELEE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A575B}" {
+                    m_eDamageType FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A575C}" {
+                    m_eDamageType PROCESSED_FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A575D}" {
+                    m_eDamageType EXPLOSIVE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A575E}" {
+                    m_eDamageType INCENDIARY
                    }
                   }
                  }
@@ -26867,11 +26965,33 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_B_PILOT"
                }
-               SCR_ScenarioFrameworkActionOnDamage "{64A89048046D97EA}" {
+               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A89048046D97EA}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
                    SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                   }
+                  }
+                 }
+                 SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A575F}" {
+                  m_aAcceptedDamageTypes {
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5760}" {
+                    m_eDamageType KINETIC
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5761}" {
+                    m_eDamageType MELEE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5762}" {
+                    m_eDamageType FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5763}" {
+                    m_eDamageType PROCESSED_FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5764}" {
+                    m_eDamageType EXPLOSIVE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5765}" {
+                    m_eDamageType INCENDIARY
                    }
                   }
                  }
@@ -27130,11 +27250,33 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 m_sVariableName "TRANSPORTED_UNIT_NAME_SAR"
                 m_sVariableValue "HILLS_SAR_C_PILOT"
                }
-               SCR_ScenarioFrameworkActionOnDamage "{64A890483AA75882}" {
+               ASAO_ScenarioFrameworkActionOnSquadDamage "{64A890483AA75882}" {
                 m_aDamageContextConditions {
                  SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{648EC65C2F28CF00}" {
                   m_aGetters {
                    SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                   }
+                  }
+                 }
+                 SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A5766}" {
+                  m_aAcceptedDamageTypes {
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5767}" {
+                    m_eDamageType KINETIC
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5768}" {
+                    m_eDamageType MELEE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5769}" {
+                    m_eDamageType FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A576A}" {
+                    m_eDamageType PROCESSED_FRAGMENTATION
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A576B}" {
+                    m_eDamageType EXPLOSIVE
+                   }
+                   SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A576C}" {
+                    m_eDamageType INCENDIARY
                    }
                   }
                  }
@@ -29176,6 +29318,44 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
+          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5737}" {
+           m_aDamageContextConditions {
+            SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5738}" {
+             m_aGetters {
+              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A5739}" {
+              }
+             }
+            }
+            SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A573A}" {
+             m_aAcceptedDamageTypes {
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A573B}" {
+               m_eDamageType KINETIC
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A573C}" {
+               m_eDamageType MELEE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A573D}" {
+               m_eDamageType FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A573E}" {
+               m_eDamageType PROCESSED_FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A573F}" {
+               m_eDamageType EXPLOSIVE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5740}" {
+               m_eDamageType INCENDIARY
+              }
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionEndMission "{65E2A741F01A5741}" {
+             m_bOverrideGameOverType 1
+             m_eOverriddenGameOverType END4
+            }
+           }
+          }
           SCR_ScenarioFrameworkActionAI "{65E2A741C1EC9600}" {
            m_aAIActions {
             ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {
@@ -29341,6 +29521,44 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
+          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A5742}" {
+           m_aDamageContextConditions {
+            SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A5743}" {
+             m_aGetters {
+              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A5744}" {
+              }
+             }
+            }
+            SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A5745}" {
+             m_aAcceptedDamageTypes {
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5746}" {
+               m_eDamageType KINETIC
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5747}" {
+               m_eDamageType MELEE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5748}" {
+               m_eDamageType FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5749}" {
+               m_eDamageType PROCESSED_FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A574A}" {
+               m_eDamageType EXPLOSIVE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A574B}" {
+               m_eDamageType INCENDIARY
+              }
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionEndMission "{65E2A741F01A574C}" {
+             m_bOverrideGameOverType 1
+             m_eOverriddenGameOverType END4
+            }
+           }
+          }
           SCR_ScenarioFrameworkActionAI "{65E2A741C2696D1C}" {
            m_aAIActions {
             ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {
@@ -29506,6 +29724,44 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_aActivationActions {
+          ASAO_ScenarioFrameworkActionOnSquadDamage "{65E2A741F01A574D}" {
+           m_aDamageContextConditions {
+            SCR_ScenarioFrameworkDamageContextConditionInsigatorEntity "{65E2A741F01A574E}" {
+             m_aGetters {
+              SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A574F}" {
+              }
+             }
+            }
+            SCR_ScenarioFrameworkDamageContextConditionDamageType "{65E2A741F01A5750}" {
+             m_aAcceptedDamageTypes {
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5751}" {
+               m_eDamageType KINETIC
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5752}" {
+               m_eDamageType MELEE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5753}" {
+               m_eDamageType FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5754}" {
+               m_eDamageType PROCESSED_FRAGMENTATION
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5755}" {
+               m_eDamageType EXPLOSIVE
+              }
+              SCR_ScenarioFrameworkDamageContextEnumType "{65E2A741F01A5756}" {
+               m_eDamageType INCENDIARY
+              }
+             }
+            }
+           }
+           m_aActions {
+            SCR_ScenarioFrameworkActionEndMission "{65E2A741F01A5757}" {
+             m_bOverrideGameOverType 1
+             m_eOverriddenGameOverType END4
+            }
+           }
+          }
           SCR_ScenarioFrameworkActionAI "{65E2A741C2E64438}" {
            m_aAIActions {
             ASAO_ScenarioFrameworkAIActionOnSquadLost "{645C8DACE7952E6A}" {

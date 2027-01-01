@@ -348,24 +348,29 @@ modded class SCR_ScenarioFrameworkLayerTask
 	}
 }
 
-//! Start the game with -asaoSite A, B or C to choose the crash site
+//! Start the game with -asaoSite A, B or C to choose the crash site. A and B also choose the place of the extraction.
 modded class SCR_ScenarioFrameworkLayerBase
 {
 	//------------------------------------------------------------------------------------------------
 	override void SpawnRandomOneChild(bool previouslyRandomized = false)
 	{
-		string site;
-		if (GetName() == "HILLS_SAR_VARIANTS" && System.GetCLIParam("asaoSite", site))
-		{
-			foreach (SCR_ScenarioFrameworkLayerBase child : m_aChildren)
-			{
-				if (child.GetName() != "HILLS_SAR_" + site)
-					continue;
+		string site, wanted;
+		System.GetCLIParam("asaoSite", site);
+		if (GetName() == "HILLS_SAR_VARIANTS" && site != "")
+			wanted = "HILLS_SAR_" + site;
+		else if (GetName() == "CENTRAL_EXTRACTION_TASK_SUBTASKS" && site == "A")
+			wanted = "CENTRAL_EXTRACTION_PINEWOODLAKE";
+		else if (GetName() == "CENTRAL_EXTRACTION_TASK_SUBTASKS" && site == "B")
+			wanted = "CENTRAL_EXTRACTION_MORTONVALLEY";
 
-				m_aRandomlySpawnedChildren.Insert(child);
-				InitChild(child);
-				return;
-			}
+		foreach (SCR_ScenarioFrameworkLayerBase child : m_aChildren)
+		{
+			if (wanted == "" || child.GetName() != wanted)
+				continue;
+
+			m_aRandomlySpawnedChildren.Insert(child);
+			InitChild(child);
+			return;
 		}
 
 		super.SpawnRandomOneChild(previouslyRandomized);
