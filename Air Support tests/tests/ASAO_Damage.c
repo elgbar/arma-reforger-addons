@@ -138,13 +138,9 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 	{
 		switch (m_iSeconds)
 		{
-			case 1: SetHealth("RotorTail", 0.75); SetHealth("Driveshaft_01", 0.3); break;
-			case 4: Expect("damage to the tail without an icon", ""); SetHealth("RotorTail", 0.68); break;
-			case 7: Expect("the icon of the tail rotor lights up", TAIL); GetDamage().FullHeal(); break;
-			case 16: Expect("a repair", ""); SetHealth("RotorTail", 0.68); break;
-			case 19: Expect("the icon lights up again", TAIL); Check(!IsEmergency(), "No emergency landing while the tail rotor works"); break;
-			case 26: SetHealth("Driveshaft_02", 0); break;
-			case 38: Expect("losing a shaft after that", MAYDAY); Check(IsEmergency(), "Losing a shaft starts the emergency landing"); return true;
+			case 1: SetHealth("RotorTail", 0.3); SetHealth("Driveshaft_01", 0.3); break;
+			case 12: Expect("damage to the tail, which still works,", ""); Check(!IsEmergency(), "No emergency landing while the tail rotor works"); SetHealth("Driveshaft_02", 0); break;
+			case 30: Expect("losing a shaft", TAIL + MAYDAY); Check(IsEmergency(), "Losing a shaft starts the emergency landing"); return true;
 		}
 		return false;
 	}
@@ -160,6 +156,12 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 
 		Expect("losing " + part + " at once", TAIL + MAYDAY);
 		Check(IsEmergency(), "Losing it starts the emergency landing");
+
+		// The helicopter stands on the ground, so it has landed already
+		Check(GetEndScreen() == "END3", "The mission ends after the emergency landing, " + GetEndScreen());
+		SCR_GameOverScreenManagerComponent screens = SCR_GameOverScreenManagerComponent.Cast(GetGame().GetGameMode().FindComponent(SCR_GameOverScreenManagerComponent));
+		string layout = screens.GetGameOverConfig().GetGameOverInfo(EGameOverTypes.END3).GetGameOverContentLayout();
+		Check(layout.Contains("DeathDefault"), "The end screen has a restart button, " + layout);
 		return true;
 	}
 

@@ -8,9 +8,6 @@ class ASAO_VehicleDamageWarning
 	[Attribute(defvalue: "0.7", desc: "Warn when a part has this much health or less. 1 is intact, 0 is destroyed. Fuel tanks count as damaged while they leak, like the icon on the screen: a full tank leaks after any hit.", params: "0 1 0.01")]
 	float m_fHealth;
 
-	[Attribute(defvalue: "0", desc: "Drive shafts of a rotor only count once they are destroyed. They have no icon on the screen, and the rotor keeps turning until then.")]
-	bool m_bShaftsOnlyIfDestroyed;
-
 	[Attribute(defvalue: "0", desc: "Skip this warning if another one already applies")]
 	bool m_bOnlyIfRestIntact;
 
@@ -138,7 +135,7 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 		foreach (HitZone hitZone : hitZones)
 		{
 			SCR_HitZone part = SCR_HitZone.Cast(hitZone);
-			if (!part || !IsDamaged(part, warning))
+			if (!part || !IsDamaged(part, warning.m_fHealth))
 				continue;
 
 			// The body parts of the crew use the same group numbers as the parts of a vehicle
@@ -150,18 +147,13 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 	}
 
 	//------------------------------------------------------------------------------------------------
-	protected bool IsDamaged(notnull SCR_HitZone part, notnull ASAO_VehicleDamageWarning warning)
+	protected bool IsDamaged(notnull SCR_HitZone part, float health)
 	{
 		SCR_FuelHitZone fuelTank = SCR_FuelHitZone.Cast(part);
 		if (fuelTank && fuelTank.GetFuelTank())
 			return fuelTank.GetFuelTank().GetLeakableFuel() > 0;
 
-		// Only the rotor itself has a point on the vehicle, its shafts don't
-		SCR_RotorHitZone rotor = SCR_RotorHitZone.Cast(part);
-		if (warning.m_bShaftsOnlyIfDestroyed && rotor && !rotor.GetPointInfo())
-			return rotor.GetDamageState() == EDamageState.DESTROYED;
-
-		return part.GetHealthScaled() <= warning.m_fHealth;
+		return part.GetHealthScaled() <= health;
 	}
 
 	//------------------------------------------------------------------------------------------------
