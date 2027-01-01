@@ -6071,11 +6071,9 @@ GenericEntity : "{6FFD54071AD89DAC}Prefabs/Props/Military/Furniture/TableMilitar
  angles 0 -84.731 0
  scale 1.09
 }
-$grp GenericEntity : "{70F4AEC6D6641173}Prefabs/Structures/Military/CamoNets/US/CamoNet_Small_US.et" {
- {
-  coords 5559.952 1.514 8519.022
-  angles 0.893 -0.042 -2.684
- }
+GenericEntity : "{70F4AEC6D6641173}Prefabs/Structures/Military/CamoNets/US/CamoNet_Small_US.et" {
+ coords 5559.952 1.514 8519.022
+ angles 0.893 -0.042 -2.684
 }
 $grp Turret : "{723870DBB19D30B0}Prefabs/Weapons/Tripods/Tripod_6T5_PKM.et" {
  {
@@ -7590,18 +7588,16 @@ $grp GenericEntity : "{8751F77B1038FC72}Prefabs/Props/Industrial/Repair/VehicleG
   angles -1.498 -111.878 -1.327
  }
 }
-$grp GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
- {
-  components {
-   SCR_ResourceComponent "{5E5ABDF371AE8B21}" {
-    m_aDisabledResourceTypes {
-     SUPPLIES
-    }
+GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Medical_US.et" {
+ components {
+  SCR_ResourceComponent "{5E5ABDF371AE8B21}" {
+   m_aDisabledResourceTypes {
+    SUPPLIES
    }
   }
-  coords 3988.368 36.522 7342.283
-  angles 0 -32.129 0
  }
+ coords 3988.368 36.522 7342.283
+ angles 0 -32.129 0
 }
 $grp GenericEntity : "{8B4B8BF44162B24E}Prefabs/Compositions/Slotted/SlotFlatSmall/Antenna_S_US_01.et" {
  {
@@ -30471,7 +30467,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        {
         $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
          WEST_COAST_SEARCH_ATTACK_MOB_A {
-          coords 96.485 29.961 -415.495
+          coords 96.485 29.811 -415.495
           {
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_A_TARGET : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
             components {
@@ -30490,7 +30486,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{1BABF6B33DA0AEB6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_command.et"
              }
             }
-            coords 1.254 0.632 -0.208
+            coords 1.254 0.137 -0.208
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_A_DEFENDERS : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
             components {
@@ -30498,7 +30494,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{56DC5F9D2D6119F2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_MachineGunTeam_KLMK.et"
              }
             }
-            coords -2.154 0.218 -4.644
+            coords -2.154 0.184 -4.644
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_A_UAZ : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
             components {
@@ -30506,7 +30502,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
              }
             }
-            coords 7.836 2.057 -10.236
+            coords 7.836 1.532 -10.236
             angles 0 140.736 0
            }
           }
@@ -30532,7 +30528,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{1BABF6B33DA0AEB6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_command.et"
              }
             }
-            coords 1.254 0.632 -0.208
+            coords 1.254 0.008 -0.208
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_B_DEFENDERS : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
             components {
@@ -30540,7 +30536,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{56DC5F9D2D6119F2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_MachineGunTeam_KLMK.et"
              }
             }
-            coords -2.154 0.218 -4.644
+            coords -2.154 -0.076 -4.644
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_B_UAZ : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
             components {
@@ -30548,13 +30544,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
              }
             }
-            coords 7.836 2.057 -10.236
+            coords 7.836 0.027 -10.236
             angles 0 140.736 0
            }
           }
          }
          WEST_COAST_SEARCH_ATTACK_MOB_C {
-          coords -75.77 -10.344 138.222
+          coords -75.77 -10.345 138.222
           angles 0 22.809 0
           {
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_C_TARGET : "{7586595959BA2D99}Prefabs/Systems/ScenarioFramework/Components/SlotDestroy.et" {
@@ -30574,7 +30570,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{1BABF6B33DA0AEB6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_command.et"
              }
             }
-            coords 1.254 0.632 -0.208
+            coords 1.254 0.067 -0.207
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_C_DEFENDERS : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
             components {
@@ -30582,7 +30578,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{56DC5F9D2D6119F2}Prefabs/Groups/OPFOR/KLMK/Group_USSR_MachineGunTeam_KLMK.et"
              }
             }
-            coords -2.154 0.218 -4.644
+            coords -2.154 -0.268 -4.644
            }
            GenericEntity WEST_COAST_SEARCH_ATTACK_MOB_C_UAZ : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
             components {
@@ -30590,7 +30586,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_sObjectToSpawn "{0B4DEA8078B78A9B}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_PKM.et"
              }
             }
-            coords 7.836 2.057 -10.236
+            coords 7.836 0.52 -10.235
             angles 0 140.736 0
            }
           }
@@ -33405,7 +33401,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -88.430 1.350 54.880
+           coords -88.43 1.35 54.88
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_FOREST_SOUTH {
            components {
@@ -33415,7 +33411,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -83.430 17.850 -144.120
+           coords -83.43 17.85 -144.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT {
            components {
@@ -33425,7 +33421,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 15.570 38.750 -260.120
+           coords 15.57 38.75 -260.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_HOUSES {
            components {
@@ -33435,7 +33431,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 61.570 43.150 -359.120
+           coords 61.57 43.15 -359.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CORNER {
            components {
@@ -33445,7 +33441,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 69.570 42.450 -428.120
+           coords 69.57 42.45 -428.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_VILLAGE {
            components {
@@ -33455,7 +33451,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 11.570 45.050 -463.120
+           coords 11.57 45.05 -463.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_STAY {
            components {
@@ -33465,7 +33461,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -26.430 46.350 -478.120
+           coords -26.43 46.35 -478.12
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_1 {
            components {
@@ -33475,7 +33471,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -70.230 8.350 -60.920
+           coords -70.23 8.35 -60.92
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_2 {
            components {
@@ -33485,7 +33481,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -89.130 17.650 -141.920
+           coords -89.13 17.65 -141.92
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR_3 {
            components {
@@ -33495,7 +33491,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -9.530 38.650 -265.920
+           coords -9.53 38.65 -265.92
           }
           WEST_COAST_CAS_B_USSR_WAYPOINT_RETREAT_CAR {
            components {
@@ -33505,7 +33501,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -32.630 46.350 -465.420
+           coords -32.63 46.35 -465.42
           }
          }
         }
@@ -33630,132 +33626,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        WEST_COAST_CAS_B_US_DEFENDERS {
         coords 93.336 -6.342 23.809
         {
-         $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_1 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E4}" {
-              m_fCompletionRadius 10
-             }
-            }
-           }
-           coords -0.739 0.614 8.296
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_1 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E5}" {
-              m_fCompletionRadius 25
-              m_fHoldingTime 120
-             }
-            }
-           }
-           coords -0.739 0.614 8.296
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_1 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E6}" {
-              m_fCompletionRadius 12
-             }
-            }
-           }
-           coords -44.293 51.925 -452.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_1 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58E7}" {
-              m_fCompletionRadius 20
-              m_fPriorityLevel 2000
-             }
-            }
-           }
-           coords -44.293 51.925 -452.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_2 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E8}" {
-              m_fCompletionRadius 10
-             }
-            }
-           }
-           coords 20.447 -0.765 5.667
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_2 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E9}" {
-              m_fCompletionRadius 25
-              m_fHoldingTime 120
-             }
-            }
-           }
-           coords 20.447 -0.765 5.667
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_2 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EA}" {
-              m_fCompletionRadius 12
-             }
-            }
-           }
-           coords -63.293 52.425 -418.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_2 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58EB}" {
-              m_fCompletionRadius 20
-              m_fPriorityLevel 2000
-             }
-            }
-           }
-           coords -63.293 52.425 -418.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_3 {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EC}" {
-              m_fCompletionRadius 12
-             }
-            }
-           }
-           coords -60.293 51.625 -467.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_CORNER {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58ED}" {
-              m_fCompletionRadius 12
-             }
-            }
-           }
-           coords -58.293 51.725 -485.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_VILLAGE {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58EE}" {
-              m_fCompletionRadius 12
-             }
-            }
-           }
-           coords -116.293 54.325 -520.664
-          }
-          WEST_COAST_CAS_B_US_WAYPOINT_ATTACK {
-           components {
-            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-             m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{65E2A741F01A58EF}" {
-              m_fCompletionRadius 40
-             }
-            }
-           }
-           coords -154.293 55.625 -535.664
-          }
-         }
          $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
           WEST_COAST_CAS_B_US_DEFENDERS_1 {
            components {
@@ -33920,6 +33790,132 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            coords -4.04 1.724 -9.689
            angles 0 -123.95 0
+          }
+         }
+         $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E4}" {
+              m_fCompletionRadius 10
+             }
+            }
+           }
+           coords -0.739 0.614 8.296
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E5}" {
+              m_fCompletionRadius 25
+              m_fHoldingTime 120
+             }
+            }
+           }
+           coords -0.739 0.614 8.296
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E6}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -44.293 51.925 -452.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_1 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58E7}" {
+              m_fCompletionRadius 20
+              m_fPriorityLevel 2000
+             }
+            }
+           }
+           coords -44.293 51.925 -452.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_TRUCK_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58E8}" {
+              m_fCompletionRadius 10
+             }
+            }
+           }
+           coords 20.447 -0.765 5.667
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_HOLD_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointWait "{65E2A741F01A58E9}" {
+              m_fCompletionRadius 25
+              m_fHoldingTime 120
+             }
+            }
+           }
+           coords 20.447 -0.765 5.667
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EA}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -63.293 52.425 -418.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_GETOUT_2 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointGetOut "{65E2A741F01A58EB}" {
+              m_fCompletionRadius 20
+              m_fPriorityLevel 2000
+             }
+            }
+           }
+           coords -63.293 52.425 -418.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_DRIVE_3 {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointForcedMove "{65E2A741F01A58EC}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -60.293 51.625 -467.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_CORNER {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58ED}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -58.293 51.725 -485.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_VILLAGE {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{65E2A741F01A58EE}" {
+              m_fCompletionRadius 12
+             }
+            }
+           }
+           coords -116.293 54.325 -520.664
+          }
+          WEST_COAST_CAS_B_US_WAYPOINT_ATTACK {
+           components {
+            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+             m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{65E2A741F01A58EF}" {
+              m_fCompletionRadius 40
+             }
+            }
+           }
+           coords -154.293 55.625 -535.664
           }
          }
         }
