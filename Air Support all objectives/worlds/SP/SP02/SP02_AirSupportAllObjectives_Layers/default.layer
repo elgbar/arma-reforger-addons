@@ -17818,10 +17818,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
  }
  VilleneufArea1 {
-  components {
-   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
-   }
-  }
   coords 2855.255 86.738 6340.643
   {
    $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
@@ -28460,6 +28456,30 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                m_iMaxNumberOfActivations 1
                m_aNameOfObjectsToSpawnOnActivation {
                 "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE"
+               }
+              }
+              SCR_ScenarioFrameworkActionChangeLayerTerminationStatus "{65E2A741F01A5960}" {
+               m_iMaxNumberOfActivations 1
+               m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A5961}" {
+                m_sLayerBaseName "VilleneufVehicleSlot2"
+               }
+               m_bTerminated 1
+              }
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A5962}" {
+               m_iMaxNumberOfActivations 1
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkExistCondition "{65E2A741F01A5963}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5964}" {
+                  m_sLayerName "VilleneufVehicleSlot2"
+                 }
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A5965}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5966}" {
+                  m_sLayerName "VilleneufVehicleSlot2"
+                 }
+                }
                }
               }
               SCR_ScenarioFrameworkActionDeleteEntity "{6476915677AD86B2}" {
