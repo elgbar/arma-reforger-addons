@@ -27409,10 +27409,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
+             m_fCompletionRadius 10
             }
            }
           }
-          coords 204.012 16.006 145.173
+          coords 195.996 15.816 141.285
          }
          SAD_SlotWaypoint2 {
           components {
@@ -27421,34 +27422,37 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             }
            }
           }
-          coords 127.938 17.321 20.075
+          coords 127.796 17.66 17.621
          }
          SAD_SlotWaypoint3 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
+             m_fCompletionRadius 15
             }
            }
           }
-          coords -158.05 -16.774 -91.823
+          coords -73.894 -1.376 -82.982
          }
          SAD_SlotWaypoint4 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
+             m_fCompletionRadius 10
             }
            }
           }
-          coords -430.926 -67.324 -92.232
+          coords -260.996 -46.356 119.076
          }
          SAD_SlotWaypoint5 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
+             m_fCompletionRadius 10
             }
            }
           }
-          coords -13.685 -8.791 38.029
+          coords -18.837 -9.397 42.016
          }
         }
        }
