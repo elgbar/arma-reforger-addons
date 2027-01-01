@@ -2,7 +2,7 @@
 # Tests the mission "Air Support all objectives" in single player, without a window and without network.
 # Needs "Arma Reforger Server" from Steam. The mod itself is not changed, the tests run on a copy in the temp folder.
 #
-# Usage (Git Bash):  ./run_tests.sh            all tests, about 8 minutes
+# Usage (Git Bash):  ./run_tests.sh            all tests, about 20 minutes
 #                    ./run_tests.sh Ending:C   only this one
 # Names are group:crash site of the pilots. MAX=2 ./run_tests.sh runs 2 at a time instead of 4 (each needs 2.5 GB of memory).
 HERE="$(cd "$(dirname "$0")" && pwd -W)"
@@ -10,7 +10,7 @@ MOD="${MOD:-$HERE/../Air Support all objectives}"
 OUT="${OUT:-$(cygpath -m "${TEMP:-/tmp}")/asao_tests}"
 SERVER="${SERVER:-/e/SteamLibrary/steamapps/common/Arma Reforger Server}"
 WORLD="worlds/SP/SP02/SP02_AirSupportAllObjectives.ent"
-[ $# = 0 ] && set -- Convoy:C Damage:A Damage:B Damage:C Damage:D Damage:E EmptyBtr:C Ending:C LostTeams:C Boarding:A Boarding:B Boarding:C Brdm:C FriendlyFire:A FriendlyFire:B FriendlyFire:C FullPilots:A FullPilots:B FullPilots:C FullTeam:A FullTeam:B FullTeam:C HardLanding:C Map:C Montignac:A Montignac:C Regina:C Retreat:A Retreat:B Retreat:C SmallTalk:C Supplies:A Supplies:C Vehicles:C
+[ $# = 0 ] && set -- Convoy:C Damage:A Damage:B Damage:C Damage:D Damage:E EmptyBtr:C Ending:C LostTeams:C Boarding:A Boarding:B Boarding:C Brdm:C FriendlyFire:A FriendlyFire:B FriendlyFire:C FullPilots:A FullPilots:B FullPilots:C FullTeam:A FullTeam:B FullTeam:C Gunners:C HardLanding:C Lancre:C Map:C Montignac:A Montignac:C Regina:C Retreat:A Retreat:B Retreat:C SmallTalk:C Supplies:A Supplies:C Vehicles:C
 
 # removes what an earlier run left in the temp folder
 for old in addons/asao results; do

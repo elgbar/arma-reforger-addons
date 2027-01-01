@@ -283,26 +283,18 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{F059F2762322F0AE}Prefabs/Systems/S
 ScriptedChatEntity ScriptedChatEntity : "{F69BC912AC8236F9}Prefabs/MP/ScriptedChatEntity.et" {
  coords 10167.286 2.531 1516.795
 }
-$grp ASAO_TreeClearingEntity {
- {
+$grp GenericEntity {
+ FARP_LANCRE_PLANTS_1 {
   coords 11944.8 19.359 1907
-  m_fRadius 3
-  m_sLayerName "FARP_LANCRE"
  }
- {
+ FARP_LANCRE_PLANTS_2 {
   coords 11945.75 19.055 1917
-  m_fRadius 3
-  m_sLayerName "FARP_LANCRE"
  }
- {
+ FARP_LANCRE_PLANTS_3 {
   coords 11949.85 18.539 1929.85
-  m_fRadius 5
-  m_sLayerName "FARP_LANCRE"
  }
- {
+ FARP_LANCRE_PLANTS_4 {
   coords 11965.75 16.019 1949.35
-  m_fRadius 5
-  m_sLayerName "FARP_LANCRE"
  }
 }
 $grp GenericEntity {
@@ -19487,6 +19479,28 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SCR_ScenarioFrameworkPluginSpawnPoint "{6306920C1DD6E59D}" {
            m_bPassSpawnedEntity 0
            m_aActionsOnSpawnPointUsed {
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A59C1}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59C2}" {
+              m_sLayerBaseName "GUNNER_01"
+             }
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionJoinGroup "{65E2A741F01A59C3}" {
+               m_iPlayerId 1
+              }
+             }
+            }
+            SCR_ScenarioFrameworkActionAI "{65E2A741F01A59C4}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetLayerBase "{65E2A741F01A59C5}" {
+              m_sLayerBaseName "GUNNER_02"
+             }
+             m_aAIActions {
+              SCR_ScenarioFrameworkAIActionJoinGroup "{65E2A741F01A59C6}" {
+               m_iPlayerId 1
+              }
+             }
+            }
             ASAO_ScenarioFrameworkActionBackgroundMusic "{65E2A741F01A5305}" {
              m_iMaxNumberOfActivations 1
              m_iInterval 330
@@ -19709,13 +19723,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           SCR_ScenarioFrameworkActionAI "{64F495D9497A1363}" {
-            m_aAIActions {
-             ASAO_ScenarioFrameworkAIActionJoinPlayerSquad "{6552BC34001A7671}" {
-              m_iPlayerId 1
-             }
-            }
-           }
           }
           m_sObjectToSpawn "{F46762C6DE4172D3}Prefabs/Scenarios/SP02/SP02_DoorGunner.et"
           m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
@@ -19748,13 +19755,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              SCR_ScenarioFrameworkActionEndMission "{64948A94DB9425C0}" {
               m_bOverrideGameOverType 1
               m_eOverriddenGameOverType END4
-             }
-            }
-           }
-           SCR_ScenarioFrameworkActionAI "{64F495D94DC58F7F}" {
-            m_aAIActions {
-             ASAO_ScenarioFrameworkAIActionJoinPlayerSquad "{6552BC34293537EB}" {
-              m_iPlayerId 1
              }
             }
            }
@@ -25569,6 +25569,86 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              m_iMaxNumberOfActivations 1
              m_aNameOfObjectsToSpawnOnActivation {
               "FARP_LANCRE"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59C7}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59C8}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59C9}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_1"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{932E56F57F6F0C9A}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1w.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59CA}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59CB}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59CC}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_1"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{932E56F57F6F0C9A}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1w.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59CD}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59CE}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59CF}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_2"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{932E56F57F6F0C9A}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1w.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59D0}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59D1}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59D2}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_2"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{9CC816FDA9E08938}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59D3}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59D4}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59D5}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_3"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{932E56F57F6F0C9A}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1w.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59D6}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59D7}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59D8}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_3"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{9CC816FDA9E08938}PrefabLibrary/DefaultLibrary/Vegetation/Bushes/b_salix_cinerea_1.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59D9}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59DA}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59DB}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_4"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{5D765B912A33A615}PrefabLibrary/DefaultLibrary/Vegetation/Trees/t_salix_fragilis_2s.et"
+             }
+            }
+            SCR_ScenarioFrameworkActionDeleteEntity "{65E2A741F01A59DC}" {
+             m_iMaxNumberOfActivations 1
+             m_Getter SCR_ScenarioFrameworkGetNearestEntity "{65E2A741F01A59DD}" {
+              m_CenterEntityGetter SCR_ScenarioFrameworkGetEntityByName "{65E2A741F01A59DE}" {
+               m_sEntityName "FARP_LANCRE_PLANTS_4"
+              }
+              m_fRadius 5
+              m_sSearchedEntityResourceName "{5D765B912A33A615}PrefabLibrary/DefaultLibrary/Vegetation/Trees/t_salix_fragilis_2s.et"
              }
             }
            }

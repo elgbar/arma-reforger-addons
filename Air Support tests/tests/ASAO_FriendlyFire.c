@@ -26,7 +26,6 @@ class ASAO_FriendlyFireBase : ASAO_CaseBase
 	protected bool m_bHovering;
 	protected bool m_bGone;
 	protected bool m_bReturning;
-	protected int m_iMembers;
 	protected ref array<ChimeraCharacter> m_aFirstMembers;
 
 	//------------------------------------------------------------------------------------------------
@@ -50,38 +49,34 @@ class ASAO_FriendlyFireBase : ASAO_CaseBase
 	}
 
 	//------------------------------------------------------------------------------------------------
-	//! The game removes soldiers that are far away from the player and creates new ones later
+	//! They stay protected when the player has been far away in the meantime
 	protected bool GoneAndBack()
 	{
-		SCR_AIGroup group = SCR_AIGroup.Cast(GetSpawned(m_sSquad));
 		if (!m_bGone)
 		{
-			HurtEveryone("when they appear");
-			m_iMembers = group.GetAgentsCount();
 			m_aFirstMembers = GetLiving(m_sSquad);
-			group.DespawnMembers();
+			MoveHelicopter("0 200 3000");
 			m_bGone = true;
 			return false;
 		}
 
 		if (!m_bReturning)
 		{
-			if (group.GetAgentsCount() > 0 || !Waited(1))
+			if (!Waited(12))
 				return false;
 
-			Check(group.IsDormant(), m_sSquad + " is gone");
-			group.RequestSpawn();
+			Check(!m_aFirstMembers.IsEmpty() && GetLiving(m_sSquad).Count() == m_aFirstMembers.Count(), m_sSquad + " stays while the player is 3 km away");
+			MoveHelicopter("0 -200 -3000");
 			m_bReturning = true;
 			return false;
 		}
 
-		if (GetLiving(m_sSquad).Count() != m_iMembers || !Waited(2))
+		if (!Waited(3))
 			return false;
 
+		array<ChimeraCharacter> living = GetLiving(m_sSquad);
 		foreach (ChimeraCharacter first : m_aFirstMembers)
-		{
-			Check(!first, "The first members do not exist anymore");
-		}
+			Check(living.Contains(first), "The first members are still there");
 		return true;
 	}
 
@@ -301,7 +296,8 @@ class ASAO_HardLanding_Pilots : ASAO_FriendlyFireBase
 				aboard = false;
 				SCR_CompartmentAccessComponent.Cast(pilot.GetCompartmentAccessComponent()).MoveInVehicle(helicopter, ECompartmentType.CARGO, true);
 			}
-			if (!aboard || !Waited(0.5))
+			// A pilot who is still sitting down gets crushed
+			if (!aboard || !Waited(4))
 				return false;
 
 			damage.FullHeal();
