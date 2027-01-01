@@ -5,7 +5,7 @@ class ASAO_VehicleDamageWarning
 	[Attribute(desc: "Parts to watch. One damaged part is enough.", uiwidget: UIWidgets.ComboBox, enumType: EVehicleHitZoneGroup)]
 	ref array<EVehicleHitZoneGroup> m_aParts;
 
-	[Attribute(defvalue: "0.7", desc: "Warn when a part has this much health or less. 1 is intact, 0 is destroyed.", params: "0 1 0.01")]
+	[Attribute(defvalue: "0.7", desc: "Warn when a part has this much health or less. 1 is intact, 0 is destroyed. Fuel tanks count as damaged while they leak, like the icon on the screen: a full tank leaks after any hit.", params: "0 1 0.01")]
 	float m_fHealth;
 
 	[Attribute(defvalue: "0", desc: "Skip this warning if another one already applies")]
@@ -13,6 +13,9 @@ class ASAO_VehicleDamageWarning
 
 	[Attribute(defvalue: "0", desc: "Warn when the vehicle is about to catch fire or burns, instead of watching parts. Does not wait for the pause between warnings.")]
 	bool m_bFire;
+
+	[Attribute(defvalue: "0", desc: "Warn when the vehicle smokes, from the moment a repair offers to extinguish it. The smoke can stop by itself or turn into fire.")]
+	bool m_bSmoke;
 
 	[Attribute(defvalue: "0", desc: "Skip this warning if the vehicle is about to catch fire or burns. Fire damages the parts too, so a line about a hit would be wrong.")]
 	bool m_bSkipOnFire;
@@ -38,6 +41,7 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 	int m_iPause;
 
 	protected int m_iSecondsToWait;
+	protected bool m_bSmokeReported;
 
 	protected static const int CHECK_INTERVAL_MS = 1000;
 
@@ -78,14 +82,15 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 
 		// From here on the smoke always turns into fire
 		bool onFire = fireState >= SCR_EBurningState.SMOKING_IGNITING;
+		bool smokes = hull && damageManager.IsOnFire(hull);
 
 		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
 		{
 			SCR_HitZone damagedPart;
-			if (!warning.m_bFire)
+			if (!warning.m_bFire && !warning.m_bSmoke)
 				damagedPart = FindDamagedPart(warning, hitZones);
 
-			if (!damagedPart && !(warning.m_bFire && onFire))
+			if (!damagedPart && !(warning.m_bFire && onFire) && !(warning.m_bSmoke && smokes))
 			{
 				warning.m_bGiven = false;
 				continue;
@@ -100,7 +105,8 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 				continue;
 			}
 
-			if (m_iSecondsToWait > 0 && !warning.m_bFire)
+			// A fire is reported at once, unless the crew just said so because of the smoke
+			if (m_iSecondsToWait > 0 && (!warning.m_bFire || m_bSmokeReported))
 				continue;
 
 			bool skip = warning.m_bOnlyIfRestIntact && IsAnyWarningGiven();
@@ -114,6 +120,7 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 				Print(string.Format("ASAO: Fire warning, the state is %1", typename.EnumToString(SCR_EBurningState, fireState)), LogLevel.NORMAL);
 
 			m_iSecondsToWait = m_iPause;
+			m_bSmokeReported = warning.m_bSmoke;
 
 			foreach (SCR_ScenarioFrameworkActionBase action : warning.m_aActions)
 			{
@@ -128,7 +135,7 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 		foreach (HitZone hitZone : hitZones)
 		{
 			SCR_HitZone part = SCR_HitZone.Cast(hitZone);
-			if (!part || part.GetHealthScaled() > warning.m_fHealth)
+			if (!part || !IsDamaged(part, warning.m_fHealth))
 				continue;
 
 			// The body parts of the crew use the same group numbers as the parts of a vehicle
@@ -137,6 +144,16 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 		}
 
 		return null;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool IsDamaged(notnull SCR_HitZone part, float health)
+	{
+		SCR_FuelHitZone fuelTank = SCR_FuelHitZone.Cast(part);
+		if (fuelTank && fuelTank.GetFuelTank())
+			return fuelTank.GetFuelTank().GetLeakableFuel() > 0;
+
+		return part.GetHealthScaled() <= health;
 	}
 
 	//------------------------------------------------------------------------------------------------
@@ -173,6 +190,7 @@ class ASAO_ScenarioFrameworkActionWatchVehicleDamage : SCR_ScenarioFrameworkActi
 
 		SCR_ScenarioFrameworkSystem.GetCallQueuePausable().Remove(CheckDamage);
 		m_iSecondsToWait = 0;
+		m_bSmokeReported = false;
 
 		foreach (ASAO_VehicleDamageWarning warning : m_aWarnings)
 		{

@@ -10,7 +10,7 @@ MOD="${MOD:-$HERE/../Air Support all objectives}"
 OUT="${OUT:-$(cygpath -m "${TEMP:-/tmp}")/asao_tests}"
 SERVER="${SERVER:-/e/SteamLibrary/steamapps/common/Arma Reforger Server}"
 WORLD="worlds/SP/SP02/SP02_AirSupportAllObjectives.ent"
-[ $# = 0 ] && set -- Convoy:C Ending:C LostTeams:C Boarding:A Boarding:B Boarding:C Brdm:C FriendlyFire:A FriendlyFire:B FriendlyFire:C HardLanding:C Map:C Montignac:A Montignac:C Regina:C SmallTalk:C Vehicles:C
+[ $# = 0 ] && set -- Convoy:C Damage:A Damage:C Ending:C LostTeams:C Boarding:A Boarding:B Boarding:C Brdm:C FriendlyFire:A FriendlyFire:B FriendlyFire:C HardLanding:C Map:C Montignac:A Montignac:C Regina:C SmallTalk:C Vehicles:C
 
 # removes what an earlier run left in the temp folder
 for old in addons/asao results; do

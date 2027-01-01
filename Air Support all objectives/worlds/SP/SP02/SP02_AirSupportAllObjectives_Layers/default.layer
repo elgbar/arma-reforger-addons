@@ -20221,6 +20221,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               }
              }
             }
+            ASAO_VehicleDamageWarning "{65E2A741F01A57BF}" {
+             m_bSmoke 1
+             m_bSkipOnFire 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A57C0}" {
+               m_sLineName "DAMAGE_ENGINE"
+               m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57C1}" {
+                m_sLayerName "COPILOT"
+               }
+               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A57C2}" {
+               }
+              }
+             }
+            }
             ASAO_VehicleDamageWarning "{65E2A741F01A4104}" {
              m_aParts {
               ENGINE
