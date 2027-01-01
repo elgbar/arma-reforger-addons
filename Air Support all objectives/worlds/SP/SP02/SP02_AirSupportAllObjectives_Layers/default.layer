@@ -28641,6 +28641,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               m_aActions {
                SCR_ScenarioFrameworkActionBasedOnConditions "{64A890466BD0275F}" {
                 m_aActivationConditions {
+                 SCR_ScenarioFrameworkVariableValueCondition "{64A89046B2CCB2C8}" {
+                  m_sVariableName "CONVOY_SPOTTED"
+                  m_sVariableValueToCheck "0"
+                 }
                  SCR_ScenarioFrameworkEntityDistanceCondition "{64A8904665C1E252}" {
                   m_GetterA SCR_ScenarioFrameworkGetSpawnedEntity "{64A89046665E6C87}" {
                    m_sLayerName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DRIVER_A"
@@ -28649,10 +28653,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                    m_sLayerName "HELICOPTER_SLOT"
                   }
                   m_fMaxDistance 500
-                 }
-                 SCR_ScenarioFrameworkVariableValueCondition "{64A89046B2CCB2C8}" {
-                  m_sVariableName "CONVOY_SPOTTED"
-                  m_sVariableValueToCheck "0"
                  }
                 }
                 m_aActions {
@@ -28685,6 +28685,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aPlugins {
              SCR_ScenarioFrameworkPluginOnDestroyEvent "{64B0838F5E1B1417}" {
               m_aActionsOnDestroy {
+               SCR_ScenarioFrameworkSetVariable "{65E2A741F01A57B2}" {
+                m_sVariableName "CONVOY_SPOTTED"
+                m_sVariableValue "1"
+               }
                SCR_ScenarioFrameworkActionIncrementCounter "{64B0838F520709EC}" {
                 m_iMaxNumberOfActivations 1
                 m_sCounterName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_A_LOGIC"
