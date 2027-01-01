@@ -3721,34 +3721,6 @@ $grp GenericEntity : "{0FE25F81E87E8131}Prefabs/Props/Airport/RunwayLightPortabl
   coords 3945.392 32.971 7361.71
   angles 3.819 99.379 -1.18
  }
- {
-  coords 3069.42 23.357 1874.85
-  angles 1.79 -90 -1.772
- }
- {
-  coords 3078.6 22.931 1874.32
-  angles 2.301 -90 -1.671
- }
- {
-  coords 3078.09 22.84 1865.92
-  angles 1.699 -90 -0.872
- }
- {
-  coords 3068.91 23.173 1866.45
-  angles 1.823 -90 -1.708
- }
- {
-  coords 3082.33 22.745 1870
-  angles 1.399 -90 -0.448
- }
- {
-  coords 3086.07 22.623 1870
-  angles 2.167 -90 0.435
- }
- {
-  coords 3089.8 22.45 1870
-  angles 3.878 -90 0.473
- }
 }
 $grp GenericEntity : "{1112756E8A13445B}Prefabs/Props/Industrial/Pallets/Pallet_01_Pile.et" {
  {
@@ -3875,10 +3847,6 @@ $grp GenericEntity : "{1693A2CCA4BFD922}Prefabs/Props/Military/Compositions/US/F
  {
   coords 3964.921 34.012 7368.229
   angles 0.444 -140.028 5.032
- }
- {
-  coords 3075.07 23.296 1879.39
-  angles -2.605 -179.1 -2.734
  }
 }
 $grp GenericEntity : "{172DD50ACF177B9E}Prefabs/Props/Military/Furniture/ChairMilitary_USSR_01.et" {
@@ -4685,34 +4653,6 @@ $grp StaticModelEntity : "{38830F6F1297670A}Prefabs/Structures/Military/Camps/Ai
   coords 3963.889 0 7362.357
   angles -1.373 5.251 -4.61
  }
- {
-  coords 3078.159 0.023 1870.718
-  angles -1.231 179.138 -2.284
- }
- {
-  coords 3078.082 0.014 1872.06
-  angles -1.231 179.147 -2.284
- }
- {
-  coords 3078.377 0.01 1869.246
-  angles -1.23 179.165 -2.285
- }
- {
-  coords 3076.964 0.015 1874.038
-  angles -1.231 179.136 -2.284
- }
- {
-  coords 3071.357 -0.011 1873.95
-  angles -1.234 179.081 -2.283
- }
- {
-  coords 3077.081 -0.005 1867.2
-  angles -1.23 179.17 -2.285
- }
- {
-  coords 3071.468 -0.004 1867.11
-  angles -1.231 179.151 -2.285
- }
 }
 $grp GenericEntity : "{39C308BBB5945B85}Prefabs/Props/Military/Furniture/ChairMilitary_US_02.et" {
  {
@@ -5056,17 +4996,6 @@ $grp GenericEntity : "{44C65662117C2FB6}Prefabs/Props/Military/Arsenal/AmmoBoxes
   coords 3990.135 37.174 7343.154
   angles -4.771 -87.793 0.967
  }
- {
-  components {
-   SCR_ResourceComponent "{5E5ABDF371AE8B21}" {
-    m_aDisabledResourceTypes {
-     SUPPLIES
-    }
-   }
-  }
-  coords 3051.674 24.163 1864.688
-  angles 0 -37.615 0
- }
 }
 GenericEntity : "{44F9B9567125F735}Prefabs/Compositions/Misc/FreeRoamBuilding/CamoNetMedium_S_USSR_01.et" {
  coords 7083.329 156.92 2090.745
@@ -5164,30 +5093,6 @@ $grp GenericEntity : "{4757ED104D5989CE}Prefabs/Props/Military/SupplyBox/SupplyS
   }
   coords 5557.56 1.419 8519.54
   angles 0 103.1 0
- }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3048.941 23.489 1864.823
-  angles 0 8 0
- }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3048.72 23.537 1866.09
-  angles 0 101 0
  }
 }
 $grp GenericEntity : "{47A2F2F3C8FAACD5}Prefabs/Props/Military/Camps/PalletAmmo_01_Soviet.et" {
@@ -5905,17 +5810,6 @@ GenericEntity : "{5EF52FAE299A831A}Prefabs/Props/Military/Sandbags/Sandbag_01_sh
  coords 4431.883 9.495 11014.327
  angles 0 29.515 0
 }
-GenericEntity : "{5FFD91CF507BFFFB}Prefabs/Props/Military/Arsenal/AmmoBoxes/US/AmmoBoxArsenal_Ammunition_US.et" {
- components {
-  SCR_ResourceComponent "{5E5ABDF371AE8B21}" {
-   m_aDisabledResourceTypes {
-    SUPPLIES
-   }
-  }
- }
- coords 3050.107 24.094 1864.267
- angles 0 -156.393 0
-}
 $grp GenericEntity : "{607E00F1C367D129}Prefabs/Compositions/Misc/SubCompositions/Tents/Tent_Barracks_USSR_01.et" {
  {
   coords 10029.746 2.296 1519.184
@@ -6181,10 +6075,6 @@ $grp GenericEntity : "{70F4AEC6D6641173}Prefabs/Structures/Military/CamoNets/US/
  {
   coords 5559.952 1.514 8519.022
   angles 0.893 -0.042 -2.684
- }
- {
-  coords 3050 23.594 1867
-  angles 1.385 90 0.502
  }
 }
 $grp Turret : "{723870DBB19D30B0}Prefabs/Weapons/Tripods/Tripod_6T5_PKM.et" {
@@ -6771,18 +6661,6 @@ $grp GenericEntity : "{7A63C828383500F9}Prefabs/Props/Military/SupplyBox/SupplyS
   coords 3992.542 36.131 7339.547
   angles -6.376 1.293 -5.123
  }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3051.682 23.595 1869.185
-  angles 0 -138.099 0
- }
 }
 GenericEntity : "{7AF4B627D5C90235}Prefabs/Props/Military/Sandbags/Sandbag_01_round_high_burlap.et" {
  coords 3659.643 160.275 5820.214
@@ -6852,17 +6730,6 @@ $grp GenericEntity : "{7BDAD0F4A6195C01}PrefabsEditable/SupportStationSystems/E_
   }
   coords 3961.064 34.091 7359.752
   angles -3.797 -30.264 -2.955
- }
- {
-  components {
-   SCR_ResourceComponent "{5DACF52CF6D4A1C9}" {
-    m_aDisabledResourceTypes {
-     SUPPLIES
-    }
-   }
-  }
-  coords 3074 23.062 1870
-  angles -1.31 -180 -2.651
  }
 }
 $grp GenericEntity : "{7C20041DA3207191}Prefabs/Compositions/Slotted/SlotFlatSmall/AmmoStorage_S_USSR_01.et" {
@@ -7735,18 +7602,6 @@ $grp GenericEntity : "{891EF8A5FB7162F1}Prefabs/Props/Military/Arsenal/AmmoBoxes
   coords 3988.368 36.522 7342.283
   angles 0 -32.129 0
  }
- {
-  components {
-   SCR_ResourceComponent "{5E5ABDF371AE8B21}" {
-    m_aDisabledResourceTypes {
-     SUPPLIES
-    }
-   }
-  }
-  coords 3051.551 23.881 1869.088
-  angles 0 -136.647 0
-  scale 1.1
- }
 }
 $grp GenericEntity : "{8B4B8BF44162B24E}Prefabs/Compositions/Slotted/SlotFlatSmall/Antenna_S_US_01.et" {
  {
@@ -7842,10 +7697,6 @@ $grp StaticModelEntity : "{8F35193420ED2085}Prefabs/Structures/Infrastructure/Pi
  {
   coords 5581.239 1.651 8546.291
   angles -0.035 87.761 -0.895
- }
- {
-  coords 3072.67 23.391 1879.31
-  angles 2.066 1.3 2.132
  }
 }
 $grp GenericEntity : "{92BE346D5E0BD792}Prefabs/Props/Military/Fuel/MobileWaterTank_USSR_01_fuel.et" {
@@ -8249,17 +8100,6 @@ $grp GameEntity : "{9BCB06640CF586C1}Prefabs/Props/Military/Compositions/US/Heli
    }
   }
  }
- {
-  components {
-   SCR_ResourceComponent "{5D7D07D2F7A252D2}" {
-    m_aDisabledResourceTypes {
-     SUPPLIES
-    }
-   }
-  }
-  coords 3065.4 23.416 1872.84
-  angles 0.029 -0.7 0.938
- }
 }
 $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_01_wall_solid_burlap.et" {
  {
@@ -8472,86 +8312,6 @@ $grp StaticModelEntity : "{9E6FBD09BCBE2CA0}Prefabs/Structures/Military/Camps/Ai
   coords 3961.143 0 7362.582
   angles -2.191 6.137 -4.723
  }
- {
-  coords 3071.566 -0.022 1869.208
-  angles -1.199 179.954 -2.302
- }
- {
-  coords 3075.408 -0.002 1869.22
-  angles -1.199 179.945 -2.301
- }
- {
-  coords 3076.481 -0.001 1869.945
-  angles -1.198 179.958 -2.302
- }
- {
-  coords 3072.642 -0.024 1869.93
-  angles -1.198 179.96 -2.302
- }
- {
-  coords 3075.185 -0.005 1870.726
-  angles -1.198 179.962 -2.302
- }
- {
-  coords 3071.34 -0.015 1870.719
-  angles -1.198 179.979 -2.302
- }
- {
-  coords 3076.047 -0.004 1871.43
-  angles -1.198 179.965 -2.302
- }
- {
-  coords 3072.204 -0.009 1871.418
-  angles -1.198 179.979 -2.302
- }
- {
-  coords 3075.07 -0.008 1872.06
-  angles -1.198 179.961 -2.302
- }
- {
-  coords 3071.232 -0.002 1872.044
-  angles -1.197 179.991 -2.302
- }
- {
-  coords 3075.732 -0.009 1872.711
-  angles -1.198 179.961 -2.302
- }
- {
-  coords 3071.891 -0.004 1872.7
-  angles -1.197 179.991 -2.302
- }
- {
-  coords 3071.339 -0.008 1873.32
-  angles -1.197 179.984 -2.302
- }
- {
-  coords 3075.178 -0.012 1873.331
-  angles -1.199 179.957 -2.302
- }
- {
-  coords 3072.123 -0.022 1868.513
-  angles -1.196 -179.985 -2.303
- }
- {
-  coords 3075.963 0.003 1868.525
-  angles -1.199 179.951 -2.302
- }
- {
-  coords 3071.497 -0.012 1867.881
-  angles -1.195 -179.965 -2.303
- }
- {
-  coords 3075.335 0.004 1867.896
-  angles -1.198 179.958 -2.302
- }
- {
-  coords 3074.11 -0.005 1874.016
-  angles -1.202 179.883 -2.3
- }
- {
-  coords 3074.222 -0.007 1867.178
-  angles -1.195 -179.963 -2.303
- }
 }
 $grp DecalEntity : "{9EE74738BD9E8CDB}Prefabs/Decals/Dirt/Decal_Dirt_Tracks_02.et" {
  {
@@ -8652,10 +8412,6 @@ $grp GenericEntity : "{9F35A268E0DD98A4}Prefabs/Props/Military/Fuel/MobileWaterT
  {
   coords 3966.609 34.105 7368.764
   angles 4.088 159.292 3.226
- }
- {
-  coords 3073.61 23.46 1881.55
-  angles 2.287 3 2.242
  }
 }
 StaticModelEntity : "{9F7211592BE80DC2}Prefabs/Compositions/Misc/CustomEntities/DestructionEntities/TentUSSR_01_CompositionDestruction.et" {
@@ -9450,41 +9206,6 @@ $grp DecalEntity : "{AF4AA779A4546D51}Prefabs/Decals/Dirt/Decal_Dirt_Patch_02.et
  {
   coords 3963.35 0 7356.202
   angles -87.269 -164.202 99.321
-  scale 5
- }
- {
-  coords 3072 0 1870.5
-  angles -90 0 0
-  scale 5
- }
- {
-  coords 3075.3 0 1872.1
-  angles -90 -180 0
-  scale 5
- }
- {
-  coords 3077 0 1869.8
-  angles -90 0 0
-  scale 5
- }
- {
-  coords 3074.3 0 1867.9
-  angles -90 -180 0
-  scale 5
- }
- {
-  coords 3071.3 0 1873.3
-  angles -90 0 0
-  scale 5
- }
- {
-  coords 3051.5 0 1867.5
-  angles -90 0 0
-  scale 5
- }
- {
-  coords 3049 0 1865.2
-  angles -90 -180 0
   scale 5
  }
 }
@@ -18506,85 +18227,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    }
   }
  }
- FARPArea3 {
-  coords 3074 23.062 1870
-  {
-   GenericEntity FARP3SlotTrigger : "{032C15BBEBE9E1E9}Prefabs/Systems/ScenarioFramework/Components/SlotTrigger.et" {
-    components {
-     SCR_ScenarioFrameworkSlotTrigger "{6118D659EDB7084E}" {
-      m_aPlugins {
-       SCR_ScenarioFrameworkPluginTrigger "{6118D659EDB7085B}" {
-        m_fAreaRadius 30
-        m_aPrefabFilter {
-         SCR_ScenarioFrameworkPrefabFilter "{65E2A741F01A3D01}" {
-          m_sSpecificPrefabName "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et"
-          m_bIncludeChildren 1
-         }
-        }
-        m_bOnce 1
-        m_aEntityEnteredActions {
-         SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A3D02}" {
-          m_iMaxNumberOfActivations 1
-          m_sLineName "AMMO_RELOADING"
-          m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3D03}" {
-           m_sLayerName "COPILOT"
-          }
-          m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A3D04}" {
-          }
-          m_bPlayImmediately 0
-         }
-        }
-        m_aEntityLeftActions {
-         SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{65E2A741F01A3D05}" {
-          m_iMaxNumberOfActivations 1
-          m_sSequenceName "LEAVING_FARP"
-          m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65E2A741F01A3D06}" {
-           m_aGetters {
-            SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A3D07}" {
-             m_sLayerName "COPILOT"
-            }
-            SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A3D08}" {
-            }
-           }
-          }
-          m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A3D09}" {
-          }
-          m_bPlayImmediately 0
-         }
-        }
-       }
-      }
-     }
-    }
-    coords 0 0 0
-   }
-   GenericEntity FARP3AIDefense : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-    components {
-     SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-      m_sObjectToSpawn "{84E5BBAB25EA23E5}Prefabs/Groups/BLUFOR/Group_US_FireTeam.et"
-      m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A3D41}" {
-       m_aLayerName {
-        "FARP3SlotDefendWaypoint"
-       }
-      }
-     }
-    }
-    coords -32 -0.062 -8
-    angles 0 90 0
-   }
-   GenericEntity FARP3SlotDefendWaypoint : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-    components {
-     SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-      m_iDynamicDespawnRange 601
-      m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{65E2A741F01A3D42}" {
-       m_fCompletionRadius 22
-      }
-     }
-    }
-    coords -34 0.219 -4
-   }
-  }
- }
  FARPArea4 {
   coords 11924.26 19.871 1895.66
   {
@@ -21196,19 +20838,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
      }
      coords -1002.402 -30.146 -2220.639
-    }
-    FARP_SOUTH {
-     components {
-      SCR_ScenarioFrameworkSlotMarker "{5EA2BD9901E5E82E}" {
-       m_MapMarkerType SCR_ScenarioFrameworkMarkerMilitary "{630C8DFFB59F2A5E}" {
-        m_sMapMarkerText "#AR-SP02_Marker_FARP"
-        m_eMapMarkerDimension INSTALLATION
-        m_eMapMarkerType1Modifier MAINTENANCE
-        m_eMapMarkerType2Modifier AIRBORNE
-       }
-      }
-     }
-     coords -1889.302 -41.179 -7709.839
     }
    }
   }
@@ -34382,14 +34011,6 @@ $grp GenericEntity : "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_
   coords 6428.606 162.125 6492.804
   angles 0 -19.465 0
  }
- {
-  coords 3071 23.527 1881.25
-  angles 3.015 -14.4 1.074
- }
- {
-  coords 3075.75 23.333 1881.22
-  angles 1.866 1.7 3.226
- }
 }
 GenericEntity : "{DDF59362051B28BC}Prefabs/Props/Military/Fortification/BarbedTape_KnifeRest.et" {
  coords 9991.196 2.307 1587.123
@@ -34512,10 +34133,6 @@ $grp StaticModelEntity : "{E3612DD49C29AFAB}Prefabs/Structures/Infrastructure/Pi
  {
   coords 5582.761 1.649 8545.84
   angles 0.971 -92.466 1.75
- }
- {
-  coords 3073.21 23.437 1880.8
-  angles -2.642 -179 -1.871
  }
 }
 GenericEntity SlotMarker15 : "{E537867C6E760514}Prefabs/Systems/ScenarioFramework/Components/SlotMarker.et" {
@@ -35271,42 +34888,6 @@ $grp GenericEntity : "{F3ABB031881418BC}Prefabs/Props/Military/SupplyBox/SupplyS
   }
   coords 3988.232 35.935 7342.471
   angles 0 141.788 0
- }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3051.436 23.582 1864.529
-  angles 0 92 0
- }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3050.19 23.524 1864.471
-  angles 0 -157.893 0
- }
- {
-  components {
-   SCR_ResourceComponent "{5D247A59598D71AE}" {
-    Enabled 0
-   }
-   SCR_SoundDataComponent "{5D247A59598D719B}" {
-    Enabled 0
-   }
-  }
-  coords 3047.982 23.492 1870.469
-  angles 0 60.472 0
  }
 }
 $grp GenericEntity : "{F3DE8994BAE6915A}Prefabs/Compositions/Misc/FreeRoamBuilding/CzechHedgehogPainted_S_01.et" {
