@@ -228,7 +228,7 @@ SCR_BaseGameMode GameModeSF_SinglePlayer1 : "{F059F2762322F0AE}Prefabs/Systems/S
      }
      SCR_BaseGameOverScreenInfo "{64B293C43ED7C487}" {
       m_GameOverScreenId END3
-      m_GameOverContentLayout "{E04021BC742BE432}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_Default.layout"
+      m_GameOverContentLayout "{351C155BD47BCD2A}UI/layouts/HUD/GameOver/EndScreen/EndScreenContent_DeathDefault.layout"
       m_OptionalParams SCR_BaseGameOverScreenInfoOptional "{615EA1A6CDD73B4E}" {
        m_sTitle "#AR-SP01_Debriefing_Header_Ended-UC"
        m_sSubtitle "#AR-SP02_Debriefing_Subheader_Crash"
