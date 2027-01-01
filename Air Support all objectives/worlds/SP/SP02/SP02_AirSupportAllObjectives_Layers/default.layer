@@ -15161,10 +15161,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
+              m_fCompletionRadius 25
              }
             }
            }
-           coords 18.718 -1.406 28.128
+           coords 177.273 -12.452 301.104
           }
           NoMansLandSovietWPPatrol2 {
            components {
@@ -15179,10 +15180,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
+              m_fCompletionRadius 25
              }
             }
            }
-           coords -641.981 -24.746 1202.644
+           coords -715.23 -47.484 956.437
           }
           NoMansLandSovietWPPatrol4 {
            components {
