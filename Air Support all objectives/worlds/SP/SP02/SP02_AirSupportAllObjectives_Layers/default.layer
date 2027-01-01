@@ -15173,7 +15173,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
-              m_fCompletionRadius 25
+              m_fCompletionRadius 10
              }
             }
            }
@@ -15186,7 +15186,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 112.994 -58.565 800.403
+           coords 58.635 -55.981 825.32
           }
           NoMansLandSovietWPPatrol3 {
            components {
@@ -15202,19 +15202,21 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
+              m_fCompletionRadius 25
              }
             }
            }
-           coords -438.623 -20.464 1292.734
+           coords -382.059 -20.054 1295.009
           }
           NoMansLandSovietWPPatrol5 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
+              m_fCompletionRadius 30
              }
             }
            }
-           coords -380.803 -21.251 1278.609
+           coords -728.178 -27.534 1153.514
           }
           NoMansLandSovietWPPatrol6 {
            components {
@@ -15223,7 +15225,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -416.093 -19.809 1311.417
+           coords 87.278 -58.456 851.603
           }
           NoMansLandSovietWPPatrol7 {
            components {
@@ -15232,16 +15234,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords 100.068 -57.065 765.142
+           coords 176.207 -11.817 384.397
           }
           NoMansLandSovietWPPatrol8 {
            components {
             SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
              m_Waypoint SCR_ScenarioFrameworkWaypointPatrol "{646A893739256262}" {
+              m_fCompletionRadius 20
              }
             }
            }
-           coords -38.212 -1.803 24.242
+           coords -45.235 -1.77 19.189
           }
           NoMansLandSovietWPPatrol9 {
            components {
@@ -15250,7 +15253,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              }
             }
            }
-           coords -6.851 -0.176 -3.022
+           coords 1.982 0.106 -0.571
           }
          }
         }
@@ -28886,104 +28889,102 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          }
         }
        }
-      }
-      GenericEntity HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-       components {
-        SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-         m_eActivationType ON_TRIGGER_ACTIVATION
-        }
-       }
-       coords -4388.93 -100.4 2515.762
-       {
-        $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-         HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR_DRIVER {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_eActivationType ON_TRIGGER_ACTIVATION
-            m_aActivationActions {
-             SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5780}" {
-              m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A577F}" {
-               m_sLayerName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR"
-              }
-             }
-             SCR_ScenarioFrameworkActionAI "{65E2A741F01A5781}" {
-              m_aAIActions {
-               SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5782}" {
-               }
-               ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5783}" {
-               }
-              }
-             }
-            }
-            m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
-            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A5784}" {
-            }
-            m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-            m_eAISkill NOOB
-           }
-          }
-          coords -10.915 0.769 38.408
-         }
-         HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR_GUNNER {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_eActivationType ON_TRIGGER_ACTIVATION
-            m_aActivationActions {
-             SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5787}" {
-              m_GetterTargetEntity SCR_ScenarioFrameworkGetEntityFromSlotManager "{65E2A741F01A5786}" {
-               m_sLayerName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR"
-               m_sSlotName "Turret"
-              }
-             }
-             SCR_ScenarioFrameworkActionAI "{65E2A741F01A5788}" {
-              m_aAIActions {
-               SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5789}" {
-               }
-               ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A578A}" {
-               }
-              }
-             }
-            }
-            m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
-            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578B}" {
-            }
-            m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
-            m_eAISkill NOOB
-           }
-          }
-          coords -18.915 0.769 30.408
-         }
-         HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_SQUAD {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
-            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578C}" {
-             m_aLayerName {
-              "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP"
-             }
-            }
-            m_eAISkill ROOKIE
-           }
-          }
-          coords -2.955 0.122 22.108
-         }
-         HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_FIRETEAM {
-          components {
-           SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-            m_sObjectToSpawn "{657590C1EC9E27D3}Prefabs/Groups/OPFOR/Group_USSR_LightFireTeam.et"
-            m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578D}" {
-             m_aLayerName {
-              "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP"
-             }
-            }
-            m_eAISkill ROOKIE
-           }
-          }
-          coords 2.925 3.384 -28.892
+       HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE {
+        components {
+         SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
          }
         }
-        $grp GenericEntity : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
-         HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR {
+        coords -4388.93 -100.4 2515.762
+        {
+         $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+          HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR_DRIVER {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_eActivationType ON_TRIGGER_ACTIVATION
+             m_aActivationActions {
+              SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5780}" {
+               m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A577F}" {
+                m_sLayerName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR"
+               }
+              }
+              SCR_ScenarioFrameworkActionAI "{65E2A741F01A5781}" {
+               m_aAIActions {
+                SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5782}" {
+                }
+                ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5783}" {
+                }
+               }
+              }
+             }
+             m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A5784}" {
+             }
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+             m_eAISkill NOOB
+            }
+           }
+           coords -10.915 0.769 38.408
+          }
+          HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR_GUNNER {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_eActivationType ON_TRIGGER_ACTIVATION
+             m_aActivationActions {
+              SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5787}" {
+               m_GetterTargetEntity SCR_ScenarioFrameworkGetEntityFromSlotManager "{65E2A741F01A5786}" {
+                m_sLayerName "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR"
+                m_sSlotName "Turret"
+               }
+              }
+              SCR_ScenarioFrameworkActionAI "{65E2A741F01A5788}" {
+               m_aAIActions {
+                SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5789}" {
+                }
+                ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A578A}" {
+                }
+               }
+              }
+             }
+             m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578B}" {
+             }
+             m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+             m_eAISkill NOOB
+            }
+           }
+           coords -18.915 0.769 30.408
+          }
+          HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_SQUAD {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578C}" {
+              m_aLayerName {
+               "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP"
+              }
+             }
+             m_eAISkill ROOKIE
+            }
+           }
+           coords -2.955 0.122 22.108
+          }
+          HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_FIRETEAM {
+           components {
+            SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+             m_sObjectToSpawn "{657590C1EC9E27D3}Prefabs/Groups/OPFOR/Group_USSR_LightFireTeam.et"
+             m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A578D}" {
+              m_aLayerName {
+               "HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP"
+              }
+             }
+             m_eAISkill ROOKIE
+            }
+           }
+           coords 2.925 3.384 -28.892
+          }
+         }
+         GenericEntity HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_BTR : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
@@ -29005,16 +29006,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           coords -14.915 0.769 34.408
           angles 0 60 0
          }
-        }
-        GenericEntity HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-         components {
-          SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-           m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{65E2A741F01A578E}" {
-            m_fCompletionRadius 50
+         GenericEntity HILLS_SEARCH_ATTACK_SUPPLYTRUCK_DEFENCE_WP : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+          components {
+           SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+            m_Waypoint SCR_ScenarioFrameworkWaypointDefendLarge "{65E2A741F01A578E}" {
+             m_fCompletionRadius 50
+            }
            }
           }
+          coords -2.955 0.122 22.108
          }
-         coords -2.955 0.122 22.108
         }
        }
       }
