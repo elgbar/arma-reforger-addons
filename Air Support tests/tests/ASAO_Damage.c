@@ -53,6 +53,29 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 		m_System.m_aASAO_TestLines.Clear();
 	}
 
+	//------------------------------------------------------------------------------------------------
+	protected void HitCockpit()
+	{
+		array<HitZone> hitZones = {};
+		GetDamage().GetAllHitZonesInHierarchy(hitZones);
+		int working;
+		foreach (HitZone hitZone : hitZones)
+		{
+			if (hitZone.GetName() != "CockpitPanel")
+				continue;
+
+			vector place[3];
+			place[0] = SCR_HitZone.Cast(hitZone).GetOwner().GetOrigin();
+			place[1] = "0 0 1";
+			place[2] = "0 0 1";
+			SCR_DamageManagerComponent panel = SCR_DamageManagerComponent.GetDamageManager(SCR_HitZone.Cast(hitZone).GetOwner());
+			panel.HandleDamage(new SCR_DamageContext(EDamageType.KINETIC, 300, place, SCR_HitZone.Cast(hitZone).GetOwner(), hitZone, Instigator.CreateInstigator(null), null, -1, -1));
+			if (hitZone.GetHealthScaled() == 1)
+				working++;
+		}
+		Check(working == 1, string.Format("The panel with the gauges survives a hit, panels intact %1", working));
+	}
+
 	[TestStep(TestStage.Main, 90)]
 	bool Step1_Wait()
 	{
@@ -86,7 +109,7 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 			case 16: SetHealth("RotorMain", 0.66); break;
 			case 19: Expect("a hit on the rotor", " SOUND_VO_MAINROTORDAMAGED_GOOSE"); GetDamage().FullHeal(); break;
 			case 28: SetHealth("Engine_01", 0.5); break;
-			case 31: Expect("a repair and a hit on the engine", " SOUND_VO_ENGINEDAMAGE_GOOSE"); GetDamage().FullHeal(); FillTanks(); break;
+			case 31: Expect("a repair and a hit on the engine", " SOUND_VO_ENGINEDAMAGE_GOOSE"); HitCockpit(); GetDamage().FullHeal(); FillTanks(); break;
 			case 40: Expect("filling the tanks", ""); SetHealth("FuelTank_03", 0.95); break;
 			case 43: Expect("a scratch on a full tank, which leaks at once,", " SOUND_VO_FUELTANKDAMAGE_GOOSE"); return true;
 		}

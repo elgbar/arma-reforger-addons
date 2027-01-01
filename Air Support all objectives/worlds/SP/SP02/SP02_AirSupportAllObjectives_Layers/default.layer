@@ -20205,6 +20205,14 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            }
            m_eActivationDamageState DESTROYED
           }
+          SCR_ScenarioFrameworkActionEnableDamageHandling "{65E2A741F01A57B0}" {
+           m_iMaxNumberOfActivations 1
+           m_EntityGetter SCR_ScenarioFrameworkGetEntityFromSlotManager "{65E2A741F01A57B1}" {
+            m_sLayerName "HELICOPTER_SLOT"
+            m_sSlotName "CockpitPanel_Main"
+           }
+           m_bEnableDamage 0
+          }
           ASAO_ScenarioFrameworkActionWatchVehicleDamage "{65E2A741F01A411D}" {
            m_iMaxNumberOfActivations 1
            m_aWarnings {
