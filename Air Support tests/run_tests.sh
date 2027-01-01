@@ -12,19 +12,24 @@ SERVER="${SERVER:-/e/SteamLibrary/steamapps/common/Arma Reforger Server}"
 WORLD="worlds/SP/SP02/SP02_AirSupportAllObjectives.ent"
 [ $# = 0 ] && set -- Convoy:C Ending:C LostTeams:C Boarding:A Boarding:B Boarding:C Brdm:C FriendlyFire:A FriendlyFire:B FriendlyFire:C HardLanding:C Map:C Montignac:A Montignac:C Regina:C SmallTalk:C Vehicles:C
 
-rm -rf "$OUT/addons/asao" "$OUT/results"
+# removes what an earlier run left in the temp folder
+for old in addons/asao results; do
+  [ -d "$OUT/$old" ] && rm -r "${OUT:?}/$old"
+done
 mkdir -p "$OUT/addons/asao" "$OUT/results"
 for x in Missions Missions.meta Scripts addon.gproj resourceDatabase.rdb worlds worlds.meta; do
   cp -r "$MOD/$x" "$OUT/addons/asao/" || exit 1
 done
-rm -f "$OUT/addons/asao/Scripts/Game/ASAO/"ASAO_TEST_*.c
+for old in "$OUT/addons/asao/Scripts/Game/ASAO/"ASAO_TEST_*.c; do
+  [ -f "$old" ] && rm "$old"
+done
 cp "$HERE"/tests/*.c "$OUT/addons/asao/Scripts/Game/ASAO/"
 
 cd "$SERVER" || exit 1
 export MSYS2_ARG_CONV_EXCL='*'
 run() {
   local name="$1-$2" dir code
-  rm -rf "$OUT/profiles/$name"
+  [ -d "$OUT/profiles/$name" ] && rm -r "${OUT:?}/profiles/${name:?}"
   mkdir -p "$OUT/profiles/$name"
   timeout "${LIMIT:-600}" nice -n 10 ./ArmaReforgerServerDiag.exe -world "$WORLD" -addonsDir "$OUT/addons" -addons 68ACA5A1FADB564E \
     -profile "$OUT/profiles/$name" -noBackend -noThrow -disableCrashReport -nosound -maxFPS 60 -autotest "ASAO_$1Suite" -asaoSite "$2" > /dev/null 2>&1

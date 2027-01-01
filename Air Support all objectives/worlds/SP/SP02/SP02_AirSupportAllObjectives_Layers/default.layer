@@ -11119,6 +11119,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5791}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "AirportLayerBackgroundAIDriver"
@@ -11387,6 +11391,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
           m_aActivationActions {
+           SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5792}" {
+            m_fFuelConsumption 0
+            m_fFuelConsumptionIdle 0
+           }
            SCR_ScenarioFrameworkActionSpawnObjects "{64708C1AC456FD4E}" {
             m_aNameOfObjectsToSpawnOnActivation {
              "AirportParkedDriver"
@@ -13527,6 +13535,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5793}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{645C970FEAFFE443}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "HospitalSetupDriver1"
@@ -15281,6 +15293,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           components {
            SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
             m_aActivationActions {
+             SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5794}" {
+              m_fFuelConsumption 0
+              m_fFuelConsumptionIdle 0
+             }
              SCR_ScenarioFrameworkActionSpawnObjects "{646A8936C44D6396}" {
               m_aNameOfObjectsToSpawnOnActivation {
                "NoMansLandSovietDriver1"
@@ -17394,6 +17410,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5797}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "USTerritoryLife3DriverAI"
@@ -17558,6 +17578,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5795}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "USTerritoryLife1DriverAI"
@@ -17750,6 +17774,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5796}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "USTerritoryLife2DriverAI2"
@@ -17897,6 +17925,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5798}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "USTerritoryLife4DriverAI"
@@ -18035,6 +18067,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
          m_aActivationActions {
+          SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A5799}" {
+           m_fFuelConsumption 0
+           m_fFuelConsumptionIdle 0
+          }
           SCR_ScenarioFrameworkActionSpawnObjects "{644E680A308050A2}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "USTerritoryLife5DriverAI"
@@ -21716,6 +21752,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             components {
              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
               m_aActivationActions {
+               SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A579A}" {
+                m_fFuelConsumption 0
+                m_fFuelConsumptionIdle 0
+               }
                SCR_ScenarioFrameworkActionSpawnObjects "{62DA9426A4EFCC51}" {
                 m_aNameOfObjectsToSpawnOnActivation {
                  "CAS_MONTIGNAC_SOUTH_USSR_CREW"
@@ -23605,6 +23645,10 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
              components {
               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
                m_aActivationActions {
+                SCR_ScenarioFrameworkActionSetFuelConsumption "{65E2A741F01A579B}" {
+                 m_fFuelConsumption 0
+                 m_fFuelConsumptionIdle 0
+                }
                 SCR_ScenarioFrameworkActionSpawnObjects "{62DA9426A4EFCC51}" {
                  m_aNameOfObjectsToSpawnOnActivation {
                   "CAS_MONTIGNAC_EAST_CREW_A"
