@@ -27405,7 +27405,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        coords 0 0 0
        {
         $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-         SlotWaypoint3 {
+         SAD_SlotWaypoint1 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
@@ -27414,7 +27414,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           coords 204.012 16.006 145.173
          }
-         SlotWaypoint5 {
+         SAD_SlotWaypoint2 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
@@ -27423,7 +27423,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           coords 127.938 17.321 20.075
          }
-         SlotWaypoint6 {
+         SAD_SlotWaypoint3 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
@@ -27432,7 +27432,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           coords -158.05 -16.774 -91.823
          }
-         SlotWaypoint7 {
+         SAD_SlotWaypoint4 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
@@ -27441,7 +27441,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
           coords -430.926 -67.324 -92.232
          }
-         SlotWaypoint23 {
+         SAD_SlotWaypoint5 {
           components {
            SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
             m_Waypoint SCR_ScenarioFrameworkWaypointMove "{6304911B60094DB4}" {
@@ -27453,36 +27453,68 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
       }
-      GenericEntity HILLS_SEARCH_ATTACK_CREW : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-       components {
-        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-         m_eActivationType ON_TRIGGER_ACTIVATION
-         m_aActivationActions {
-          SCR_ScenarioFrameworkActionAI "{6304911B528CB7D9}" {
-           m_aAIActions {
-            SCR_ScenarioFrameworkAIActionDisableLOD "{630491211EB13DA5}" {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       HILLS_SEARCH_ATTACK_CREW {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5713}" {
+            m_GetterTargetEntity SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A5714}" {
+             m_sLayerName "HILLS_SEARCH_ATTACK_VEHICLE"
             }
-            SCR_ScenarioFrameworkAIAddWaypoint "{6304911B4ABD70C2}" {
-             m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304911B42030F8D}" {
-              m_sLayerBaseName "HILLS_SEARCH_ATTACK_WP_GETIN"
+           }
+           SCR_ScenarioFrameworkActionAI "{6304911B528CB7D9}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{630491211EB13DA5}" {
              }
-             m_bAddOnTopOfQueue 1
-             m_bClearPreviousWaypoints 1
-            }
-            SCR_ScenarioFrameworkAIAddWaypoint "{6304911B7B5A788C}" {
-             m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304911B7E2959B2}" {
-              m_sLayerBaseName "HILLS_SEARCH_ATTACK_WP_CYCLE"
+             ASAO_ScenarioFrameworkAIActionStayInVehicle "{65E2A741F01A5720}" {
+             }
+             SCR_ScenarioFrameworkAIAddWaypoint "{6304911B7B5A788C}" {
+              m_Getter SCR_ScenarioFrameworkGetLayerBase "{6304911B7E2959B2}" {
+               m_sLayerBaseName "HILLS_SEARCH_ATTACK_WP_CYCLE"
+              }
+              m_bAddOnTopOfQueue 1
+              m_bClearPreviousWaypoints 1
              }
             }
            }
           }
+          m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
+          m_eAISkill NOOB
          }
-         m_sObjectToSpawn "{701EB3E07E9AC55A}Prefabs/Scenarios/SP02/Group_USSR_Crew.et"
-         m_eAISkill NOOB
         }
+        coords 173.236 15.787 127.435
+        angles 0 27.172 0
        }
-       coords 173.236 15.787 127.435
-       angles 0 27.172 0
+       HILLS_SEARCH_ATTACK_GUNNER {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_eActivationType ON_TRIGGER_ACTIVATION
+          m_aActivationActions {
+           SCR_ScenarioFrameworkActionMoveIntoCompartment "{65E2A741F01A5715}" {
+            m_GetterTargetEntity SCR_ScenarioFrameworkGetEntityFromSlotManager "{65E2A741F01A5716}" {
+             m_sLayerName "HILLS_SEARCH_ATTACK_VEHICLE"
+             m_sSlotName "Turret"
+            }
+           }
+           SCR_ScenarioFrameworkActionAI "{65E2A741F01A5717}" {
+            m_aAIActions {
+             SCR_ScenarioFrameworkAIActionDisableLOD "{65E2A741F01A5718}" {
+             }
+            }
+           }
+          }
+          m_sObjectToSpawn "{9FFEF10757E742EB}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_Crew.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{65E2A741F01A5719}" {
+          }
+          m_sWPToSpawn "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+          m_eAISkill NOOB
+         }
+        }
+        coords 175.236 15.787 125.435
+        angles 0 27.172 0
+       }
       }
       GenericEntity HILLS_SEARCH_ATTACK_VEHICLE : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
        components {
@@ -27495,6 +27527,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           SCR_ScenarioFrameworkActionSpawnObjects "{6304911BD23A3F62}" {
            m_aNameOfObjectsToSpawnOnActivation {
             "HILLS_SEARCH_ATTACK_CREW"
+            "HILLS_SEARCH_ATTACK_GUNNER"
            }
           }
           SCR_ScenarioFrameworkActionOnDamageStateChanged "{6304911ABF6A165F}" {
@@ -27535,28 +27568,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        coords -89.206 -10.151 -9.897
       }
-      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       HILLS_SEARCH_ATTACK_WP_GETIN {
-        components {
-         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-          m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{6304911CF7E2951F}" {
+      GenericEntity HILLS_SEARCH_ATTACK_WP_CYCLE : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6304911B31DA4A49}" {
+          m_aLayersWithWaypointsToCycle {
+           "HILLS_SEARCH_ATTACK_PATROL"
           }
          }
         }
-        coords 178.116 15.787 128.654
        }
-       HILLS_SEARCH_ATTACK_WP_CYCLE {
-        components {
-         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-          m_Waypoint SCR_ScenarioFrameworkWaypointCycle "{6304911B31DA4A49}" {
-           m_aLayersWithWaypointsToCycle {
-            "HILLS_SEARCH_ATTACK_PATROL"
-           }
-          }
-         }
-        }
-        coords 208.057 17.502 129.053
-       }
+       coords 208.057 17.502 129.053
       }
      }
     }
