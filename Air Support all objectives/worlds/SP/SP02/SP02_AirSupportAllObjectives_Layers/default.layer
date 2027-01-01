@@ -24155,6 +24155,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          EASTCOAST_SUPPLY_ANDRESBEACON {
           components {
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A57D1}" {
+              m_iDelayInSeconds 1
+              m_iDelayInSecondsMax 1
+              m_bLooped 1
+              m_aActions {
+               SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57D2}" {
+                m_aActivationConditions {
+                 SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B3}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B4}" {
+                   m_sLayerName "HELICOPTER_SLOT"
+                  }
+                  m_aRequiredResourceConditions {
+                   SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B5}" {
+                    m_fTargetValue 200
+                    m_eComparisonOperator GREATER_OR_EQUAL
+                   }
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A57D3}" {
+                  m_iMaxNumberOfActivations 1
+                  m_aNameOfObjectsToSpawnOnActivation {
+                   "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
             m_eTaskUIVisibility NONE
@@ -24177,9 +24209,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnCancelled {
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA2223577267C}" {
               m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
-                 m_sLayerName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
+               SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57DD}" {
+                m_aActivationConditions {
+                 SCR_ScenarioFrameworkExistCondition "{65E2A741F01A57DE}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57DF}" {
+                   m_sLayerName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
+                   m_sLayerName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
+                  }
+                 }
                 }
                }
               }
@@ -24291,6 +24334,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE {
              components {
               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
                m_aActivationActions {
                 SCR_ScenarioFrameworkActionWaitAndExecute "{630C8DC07CE36A4F}" {
                  m_iDelayInSeconds 1
@@ -24307,17 +24351,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                       m_sLayerBaseName "EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE"
                      }
                      m_fMaxDistance 500
-                    }
-                    SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B3}" {
-                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B4}" {
-                      m_sLayerName "HELICOPTER_SLOT"
-                     }
-                     m_aRequiredResourceConditions {
-                      SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B5}" {
-                       m_fTargetValue 200
-                       m_eComparisonOperator GREATER_OR_EQUAL
-                      }
-                     }
                     }
                    }
                    m_aActions {
@@ -24380,6 +24413,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          EASTCOAST_SUPPLY_CROSSROAD {
           components {
            SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+            m_aActivationActions {
+             SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A57D4}" {
+              m_iDelayInSeconds 1
+              m_iDelayInSecondsMax 1
+              m_bLooped 1
+              m_aActions {
+               SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57D5}" {
+                m_aActivationConditions {
+                 SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B6}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B7}" {
+                   m_sLayerName "HELICOPTER_SLOT"
+                  }
+                  m_aRequiredResourceConditions {
+                   SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B8}" {
+                    m_fTargetValue 200
+                    m_eComparisonOperator GREATER_OR_EQUAL
+                   }
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A57D6}" {
+                  m_iMaxNumberOfActivations 1
+                  m_aNameOfObjectsToSpawnOnActivation {
+                   "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
             m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
             m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
             m_eTaskUIVisibility NONE
@@ -24402,9 +24467,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             m_aActionsOnCancelled {
              SCR_ScenarioFrameworkActionWaitAndExecute "{655CA22252443925}" {
               m_aActions {
-               SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
-                m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
-                 m_sLayerName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
+               SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57E0}" {
+                m_aActivationConditions {
+                 SCR_ScenarioFrameworkExistCondition "{65E2A741F01A57E1}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57E2}" {
+                   m_sLayerName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
+                  }
+                 }
+                }
+                m_aActions {
+                 SCR_ScenarioFrameworkActionDeleteEntity "{655CA2223C7E53B8}" {
+                  m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA2223E0E505B}" {
+                   m_sLayerName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
+                  }
+                 }
                 }
                }
               }
@@ -24516,6 +24592,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             EASTCOAST_SUPPLY_CROSSROAD_SMOKE {
              components {
               SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+               m_eActivationType ON_TRIGGER_ACTIVATION
                m_aActivationActions {
                 SCR_ScenarioFrameworkActionWaitAndExecute "{630C8DC07CE36A4F}" {
                  m_iDelayInSeconds 1
@@ -24532,17 +24609,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                       m_sLayerBaseName "EASTCOAST_SUPPLY_CROSSROAD_SMOKE"
                      }
                      m_fMaxDistance 500
-                    }
-                    SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B6}" {
-                     m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57B7}" {
-                      m_sLayerName "HELICOPTER_SLOT"
-                     }
-                     m_aRequiredResourceConditions {
-                      SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57B8}" {
-                       m_fTargetValue 200
-                       m_eComparisonOperator GREATER_OR_EQUAL
-                      }
-                     }
                     }
                    }
                    m_aActions {
@@ -25920,6 +25986,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         GenericEntity HILLS_SUPPLY_B : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
          components {
           SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A57D7}" {
+             m_iDelayInSeconds 1
+             m_iDelayInSecondsMax 1
+             m_bLooped 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57D8}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B9}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BA}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_aRequiredResourceConditions {
+                  SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BB}" {
+                   m_fTargetValue 200
+                   m_eComparisonOperator GREATER_OR_EQUAL
+                  }
+                 }
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A57D9}" {
+                 m_iMaxNumberOfActivations 1
+                 m_aNameOfObjectsToSpawnOnActivation {
+                  "HILLS_SUPPLY_B_SMOKE_FIA"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
            m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
            m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
            m_eTaskUIVisibility NONE
@@ -25950,9 +26048,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223684A66AC}" {
              m_iDelayInSeconds 60
              m_aActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57E3}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkExistCondition "{65E2A741F01A57E4}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57E5}" {
+                  m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
+                 }
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                  m_sLayerName "HILLS_SUPPLY_B_SMOKE_FIA"
+                 }
+                }
                }
               }
              }
@@ -26102,6 +26211,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            HILLS_SUPPLY_B_SMOKE_FIA {
             components {
              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_eActivationType ON_TRIGGER_ACTIVATION
               m_aActivationActions {
                SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0AD5A8058B8}" {
                 m_iDelayInSeconds 1
@@ -26118,17 +26228,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      m_sLayerBaseName "HILLS_SUPPLY_B_SMOKE_FIA"
                     }
                     m_fMaxDistance 500
-                   }
-                   SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57B9}" {
-                    m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BA}" {
-                     m_sLayerName "HELICOPTER_SLOT"
-                    }
-                    m_aRequiredResourceConditions {
-                     SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BB}" {
-                      m_fTargetValue 200
-                      m_eComparisonOperator GREATER_OR_EQUAL
-                     }
-                    }
                    }
                   }
                   m_aActions {
@@ -26279,6 +26378,38 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         GenericEntity HILLS_SUPPLY_A : "{5AF3BFDA2EAE56EA}Prefabs/Systems/ScenarioFramework/Components/LayerTask.et" {
          components {
           SCR_ScenarioFrameworkLayerTask "{5A2283E9F84958A1}" {
+           m_aActivationActions {
+            SCR_ScenarioFrameworkActionWaitAndExecute "{65E2A741F01A57DA}" {
+             m_iDelayInSeconds 1
+             m_iDelayInSecondsMax 1
+             m_bLooped 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57DB}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57BC}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BD}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_aRequiredResourceConditions {
+                  SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BE}" {
+                   m_fTargetValue 200
+                   m_eComparisonOperator GREATER_OR_EQUAL
+                  }
+                 }
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A57DC}" {
+                 m_iMaxNumberOfActivations 1
+                 m_aNameOfObjectsToSpawnOnActivation {
+                  "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
            m_sTaskTitle "#AR-SP02_Subtask_Title_Deliver"
            m_sTaskDescription "#AR-SP02_Subtask_Description_SupplyTransport_Deliver"
            m_eTaskUIVisibility NONE
@@ -26303,9 +26434,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
             SCR_ScenarioFrameworkActionWaitAndExecute "{655CA223423B5341}" {
              m_iDelayInSeconds 60
              m_aActions {
-              SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
-               m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
-                m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57E6}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkExistCondition "{65E2A741F01A57E7}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57E8}" {
+                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+                 }
+                }
+               }
+               m_aActions {
+                SCR_ScenarioFrameworkActionDeleteEntity "{655CA223545BE1A2}" {
+                 m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{655CA22348928C81}" {
+                  m_sLayerName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
+                 }
+                }
                }
               }
              }
@@ -26467,6 +26609,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            HILLS_SUPPLY_A_SUPPLYAREA_SMOKE {
             components {
              SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+              m_eActivationType ON_TRIGGER_ACTIVATION
               m_aActivationActions {
                SCR_ScenarioFrameworkActionWaitAndExecute "{6324B0ACC3F89DC9}" {
                 m_iDelayInSeconds 1
@@ -26483,17 +26626,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                      m_sLayerBaseName "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"
                     }
                     m_fMaxDistance 500
-                   }
-                   SCR_ScenarioFrameworkResourceCondition "{65E2A741F01A57BC}" {
-                    m_Getter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57BD}" {
-                     m_sLayerName "HELICOPTER_SLOT"
-                    }
-                    m_aRequiredResourceConditions {
-                     SCR_ScenarioFrameworkResourceConditionValue "{65E2A741F01A57BE}" {
-                      m_fTargetValue 200
-                      m_eComparisonOperator GREATER_OR_EQUAL
-                     }
-                    }
                    }
                   }
                   m_aActions {

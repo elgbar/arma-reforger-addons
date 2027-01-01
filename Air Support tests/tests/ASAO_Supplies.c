@@ -2,13 +2,14 @@ class ASAO_SuppliesSuite : ASAO_SuiteBase
 {
 }
 
-//! The crew talks about the purple smoke of a delivery only when the supplies are on board
+//! The purple smoke of a delivery burns only once the supplies are on board, and the crew talks about it only then
 //! -asaoSite A tests Andres Beacon and Lancre, C the crossroad and the castle
 [Test(ASAO_SuppliesSuite, 60)]
 class ASAO_Supplies_Smoke : ASAO_VoiceBase
 {
 	protected static const string LINE = "SOUND_VO_SUPPLYTRANSPORT_RENDEZVOUSARRIVAL_GOOSE";
 	protected ref array<string> m_aPlaces = {"EASTCOAST_SUPPLY_CROSSROAD_SMOKE", "HILLS_SUPPLY_A_SUPPLYAREA_SMOKE"};
+	protected ref array<string> m_aDeliveries = {"EASTCOAST_SUPPLY_CROSSROAD", "HILLS_SUPPLY_A"};
 	//! The deliveries before the second place, it appears once they are done
 	protected ref array<string> m_aBefore = {"EASTCOAST_SUPPLY", "HILLS_SUPPLY"};
 
@@ -42,6 +43,8 @@ class ASAO_Supplies_Smoke : ASAO_VoiceBase
 			return false;
 
 		Check(CountLine(LINE) == 0, m_aPlaces[place] + " without supplies: nobody talks about the smoke, heard" + GetLines());
+		Check(GetTask(m_aDeliveries[place]) != null, m_aDeliveries[place] + " is there");
+		Check(!GetSpawned(m_aPlaces[place]), m_aPlaces[place] + " does not burn without supplies");
 		SetSupplies(200);
 		return true;
 	}
@@ -52,6 +55,7 @@ class ASAO_Supplies_Smoke : ASAO_VoiceBase
 		if (!IsSilent(5))
 			return false;
 
+		Check(GetSpawned(m_aPlaces[place]) != null, m_aPlaces[place] + " burns with supplies on board");
 		Check(CountLine(LINE) == 1, m_aPlaces[place] + " with supplies: the smoke is mentioned once, heard" + GetLines());
 		return true;
 	}
@@ -67,6 +71,7 @@ class ASAO_Supplies_Smoke : ASAO_VoiceBase
 		if (site == "A")
 		{
 			m_aPlaces = {"EASTCOAST_SUPPLY_ANDRESBEACON_SMOKE", "HILLS_SUPPLY_B_SMOKE_FIA"};
+			m_aDeliveries = {"EASTCOAST_SUPPLY_ANDRESBEACON", "HILLS_SUPPLY_B"};
 			m_aBefore = {"EASTCOAST_SUPPLY"};
 		}
 
@@ -94,7 +99,7 @@ class ASAO_Supplies_Smoke : ASAO_VoiceBase
 
 		if (m_aBefore.IsEmpty())
 		{
-			if (!GetSpawned(m_aPlaces[1]))
+			if (!GetTask(m_aDeliveries[1]))
 				return false;
 
 			Arrive(1);
