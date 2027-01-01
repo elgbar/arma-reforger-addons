@@ -22233,35 +22233,45 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                        }
                       }
                      }
-                     SCR_ScenarioFrameworkActionChangeTaskState "{630374DE356EB350}" {
-                      m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
-                       m_sLayerTaskName "CENTRAL_EXTRACTION_PINEWOODLAKE"
+                    }
+                   }
+                  }
+                 }
+                 ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57A0}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57A1}" {
+                   m_sLayerName "HELICOPTER_SLOT"
+                  }
+                  m_sSquadSlot "CENTRAL_EXTRACTION_PINEWOODLAKE_AI"
+                  m_sBoardingWaypointSlot "CENTRAL_EXTRACTION_PINEWOODLAKE_WP_GETIN"
+                  m_aActionsWhenAboard {
+                   SCR_ScenarioFrameworkActionChangeTaskState "{630374DE356EB350}" {
+                    m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
+                     m_sLayerTaskName "CENTRAL_EXTRACTION_PINEWOODLAKE"
+                    }
+                   }
+                   SCR_ScenarioFrameworkActionChangeTaskState "{645E9E13938174A4}" {
+                    m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
+                     m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
+                    }
+                    m_eTaskState PROGRESSED
+                   }
+                   SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89057F29DE6ED}" {
+                    m_iMaxNumberOfActivations 1
+                    m_sSequenceName "EXTRACTION_LOADING"
+                    m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC260EC014F}" {
+                     m_aGetters {
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC297141794}" {
+                       m_sLayerName "COPILOT"
                       }
-                     }
-                     SCR_ScenarioFrameworkActionChangeTaskState "{645E9E13938174A4}" {
-                      m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
-                       m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
+                      SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                       }
-                      m_eTaskState PROGRESSED
-                     }
-                     SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89057F29DE6ED}" {
-                      m_iMaxNumberOfActivations 1
-                      m_sSequenceName "EXTRACTION_LOADING"
-                      m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC260EC014F}" {
-                       m_aGetters {
-                        SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC297141794}" {
-                         m_sLayerName "COPILOT"
-                        }
-                        SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                        }
-                        SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC28DBC6B5F}" {
-                         m_sLayerName "GUNNER_02"
-                        }
-                       }
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC28DBC6B5F}" {
+                       m_sLayerName "GUNNER_02"
                       }
-                      m_bPlayImmediately 0
                      }
                     }
+                    m_bPlayImmediately 0
                    }
                   }
                  }
@@ -22516,37 +22526,47 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                        }
                       }
                      }
-                     SCR_ScenarioFrameworkActionChangeTaskState "{630374DE356EB350}" {
-                      m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
-                       m_sLayerTaskName "CENTRAL_EXTRACTION_MORTONVALLEY"
+                    }
+                   }
+                  }
+                 }
+                 ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57A2}" {
+                  m_iMaxNumberOfActivations 1
+                  m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57A3}" {
+                   m_sLayerName "HELICOPTER_SLOT"
+                  }
+                  m_sSquadSlot "CENTRAL_EXTRACTION_MORTONVALLEY_AI"
+                  m_sBoardingWaypointSlot "CENTRAL_EXTRACTION_MORTONVALLEY_WP"
+                  m_aActionsWhenAboard {
+                   SCR_ScenarioFrameworkActionChangeTaskState "{630374DE356EB350}" {
+                    m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
+                     m_sLayerTaskName "CENTRAL_EXTRACTION_MORTONVALLEY"
+                    }
+                   }
+                   SCR_ScenarioFrameworkActionChangeTaskState "{645E9E136381C88D}" {
+                    m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
+                     m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
+                    }
+                    m_eTaskState PROGRESSED
+                   }
+                   SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89057CF22F850}" {
+                    m_iMaxNumberOfActivations 1
+                    m_sSequenceName "EXTRACTION_LOADING"
+                    m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC375B2632F}" {
+                     m_aGetters {
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC3770A562D}" {
+                       m_sLayerName "COPILOT"
                       }
-                     }
-                     SCR_ScenarioFrameworkActionChangeTaskState "{645E9E136381C88D}" {
-                      m_Getter SCR_ScenarioFrameworkGetTask "{630374DE2DFD3295}" {
-                       m_sLayerTaskName "CENTRAL_EXTRACTION_TASK"
+                      SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                       }
-                      m_eTaskState PROGRESSED
-                     }
-                     SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A89057CF22F850}" {
-                      m_iMaxNumberOfActivations 1
-                      m_sSequenceName "EXTRACTION_LOADING"
-                      m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069EC375B2632F}" {
-                       m_aGetters {
-                        SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC3770A562D}" {
-                         m_sLayerName "COPILOT"
-                        }
-                        SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                        }
-                        SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC3942EB52E}" {
-                         m_sLayerName "GUNNER_02"
-                        }
-                       }
+                      SCR_ScenarioFrameworkGetSpawnedEntity "{65069EC3942EB52E}" {
+                       m_sLayerName "GUNNER_02"
                       }
-                      m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC34ED9BF4C}" {
-                      }
-                      m_bPlayImmediately 0
                      }
                     }
+                    m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EC34ED9BF4C}" {
+                    }
+                    m_bPlayImmediately 0
                    }
                   }
                  }
@@ -26753,31 +26773,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                       }
                      }
                     }
-                    SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
-                     m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
-                      m_sLayerTaskName "HILLS_SAR_PICKUP_A"
+                   }
+                  }
+                 }
+                }
+                ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57A4}" {
+                 m_iMaxNumberOfActivations 1
+                 m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57A5}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_sSquadSlot "HILLS_SAR_A_PILOT"
+                 m_sBoardingWaypointSlot "HILLS_SAR_A_WP_GETIN"
+                 m_aActionsWhenAboard {
+                  SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
+                   m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
+                    m_sLayerTaskName "HILLS_SAR_PICKUP_A"
+                   }
+                  }
+                  SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C618FB225}" {
+                   m_iMaxNumberOfActivations 1
+                   m_sSequenceName "SAR_PICKUP"
+                   m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
+                    m_aGetters {
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
+                      m_sLayerName "COPILOT"
                      }
-                    }
-                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C618FB225}" {
-                     m_iMaxNumberOfActivations 1
-                     m_sSequenceName "SAR_PICKUP"
-                     m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
-                      m_aGetters {
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
-                        m_sLayerName "COPILOT"
-                       }
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
-                        m_sLayerName "GUNNER_02"
-                       }
-                       SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                       }
-                      }
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
+                      m_sLayerName "GUNNER_02"
                      }
-                     m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
+                     SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                      }
-                     m_bPlayImmediately 0
                     }
                    }
+                   m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
+                   }
+                   m_bPlayImmediately 0
                   }
                  }
                 }
@@ -27029,31 +27059,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                       }
                      }
                     }
-                    SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
-                     m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
-                      m_sLayerTaskName "HILLS_SAR_PICKUP_B"
+                   }
+                  }
+                 }
+                }
+                ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57A6}" {
+                 m_iMaxNumberOfActivations 1
+                 m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57A7}" {
+                  m_sLayerName "HELICOPTER_SLOT"
+                 }
+                 m_sSquadSlot "HILLS_SAR_B_PILOT"
+                 m_sBoardingWaypointSlot "HILLS_SAR_B_WP_GETIN"
+                 m_aActionsWhenAboard {
+                  SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
+                   m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
+                    m_sLayerTaskName "HILLS_SAR_PICKUP_B"
+                   }
+                  }
+                  SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C8960E181}" {
+                   m_iMaxNumberOfActivations 1
+                   m_sSequenceName "SAR_PICKUP"
+                   m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
+                    m_aGetters {
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
+                      m_sLayerName "COPILOT"
                      }
-                    }
-                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C8960E181}" {
-                     m_iMaxNumberOfActivations 1
-                     m_sSequenceName "SAR_PICKUP"
-                     m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
-                      m_aGetters {
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
-                        m_sLayerName "COPILOT"
-                       }
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
-                        m_sLayerName "GUNNER_02"
-                       }
-                       SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                       }
-                      }
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
+                      m_sLayerName "GUNNER_02"
                      }
-                     m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
+                     SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                      }
-                     m_bPlayImmediately 0
                     }
                    }
+                   m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
+                   }
+                   m_bPlayImmediately 0
                   }
                  }
                 }
@@ -27259,6 +27299,32 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                  m_sSquadSlot "HILLS_SAR_C_PILOT"
                  m_sLandingTriggerSlot "HILLS_SAR_C_TRIGGER_LANDING"
                  m_sBoardingWaypointSlot "HILLS_SAR_C_WP_GETIN"
+                 m_aActionsWhenAboard {
+                  SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
+                   m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
+                    m_sLayerTaskName "HILLS_SAR_PICKUP_C"
+                   }
+                  }
+                  SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C87221052}" {
+                   m_iMaxNumberOfActivations 1
+                   m_sSequenceName "SAR_PICKUP"
+                   m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
+                    m_aGetters {
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
+                      m_sLayerName "COPILOT"
+                     }
+                     SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
+                      m_sLayerName "GUNNER_02"
+                     }
+                     SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
+                     }
+                    }
+                   }
+                   m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
+                   }
+                   m_bPlayImmediately 0
+                  }
+                 }
                 }
                }
               }
@@ -27313,30 +27379,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                        m_fPriority 129
                       }
                      }
-                    }
-                    SCR_ScenarioFrameworkActionChangeTaskState "{62BAF68F64966CE0}" {
-                     m_Getter SCR_ScenarioFrameworkGetTask "{62BAF68F988F80F4}" {
-                      m_sLayerTaskName "HILLS_SAR_PICKUP_C"
-                     }
-                    }
-                    SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A8904C87221052}" {
-                     m_iMaxNumberOfActivations 1
-                     m_sSequenceName "SAR_PICKUP"
-                     m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED625A7361E}" {
-                      m_aGetters {
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED64AD8039D}" {
-                        m_sLayerName "COPILOT"
-                       }
-                       SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED641738749}" {
-                        m_sLayerName "GUNNER_02"
-                       }
-                       SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                       }
-                      }
-                     }
-                     m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED67B566251}" {
-                     }
-                     m_bPlayImmediately 0
                     }
                    }
                   }
@@ -29447,31 +29489,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
               }
-              SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
-               m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
-                m_sLayerTaskName "PICK_UP_1"
+             }
+            }
+           }
+          }
+          ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57A8}" {
+           m_iMaxNumberOfActivations 1
+           m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57A9}" {
+            m_sLayerName "HELICOPTER_SLOT"
+           }
+           m_sSquadSlot "PICK_UP_AI_1"
+           m_sBoardingWaypointSlot "PICK_UP_WP_GETIN_1"
+           m_aActionsWhenAboard {
+            SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
+             m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
+              m_sLayerTaskName "PICK_UP_1"
+             }
+            }
+            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
+             m_iMaxNumberOfActivations 1
+             m_sSequenceName "TRANSPORT_ARRIVAL"
+             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
+              m_aGetters {
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
+                m_sLayerName "COPILOT"
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
-               m_iMaxNumberOfActivations 1
-               m_sSequenceName "TRANSPORT_ARRIVAL"
-               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
-                m_aGetters {
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
-                  m_sLayerName "COPILOT"
-                 }
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
-                  m_sLayerName "GUNNER_02"
-                 }
-                 SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                 }
-                }
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
+                m_sLayerName "GUNNER_02"
                }
-               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+               SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                }
-               m_bPlayImmediately 0
               }
              }
+             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+             }
+             m_bPlayImmediately 0
             }
            }
           }
@@ -29650,31 +29702,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
               }
-              SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
-               m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
-                m_sLayerTaskName "PICK_UP_2"
+             }
+            }
+           }
+          }
+          ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57AA}" {
+           m_iMaxNumberOfActivations 1
+           m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57AB}" {
+            m_sLayerName "HELICOPTER_SLOT"
+           }
+           m_sSquadSlot "PICK_UP_AI_2"
+           m_sBoardingWaypointSlot "PICK_UP_WP_GETIN_2"
+           m_aActionsWhenAboard {
+            SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
+             m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
+              m_sLayerTaskName "PICK_UP_2"
+             }
+            }
+            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
+             m_iMaxNumberOfActivations 1
+             m_sSequenceName "TRANSPORT_ARRIVAL"
+             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
+              m_aGetters {
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
+                m_sLayerName "COPILOT"
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
-               m_iMaxNumberOfActivations 1
-               m_sSequenceName "TRANSPORT_ARRIVAL"
-               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
-                m_aGetters {
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
-                  m_sLayerName "COPILOT"
-                 }
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
-                  m_sLayerName "GUNNER_02"
-                 }
-                 SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                 }
-                }
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
+                m_sLayerName "GUNNER_02"
                }
-               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+               SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                }
-               m_bPlayImmediately 0
               }
              }
+             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+             }
+             m_bPlayImmediately 0
             }
            }
           }
@@ -29853,31 +29915,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
                 }
                }
               }
-              SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
-               m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
-                m_sLayerTaskName "PICK_UP_3"
+             }
+            }
+           }
+          }
+          ASAO_ScenarioFrameworkActionHelpAboard "{65E2A741F01A57AC}" {
+           m_iMaxNumberOfActivations 1
+           m_Helicopter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57AD}" {
+            m_sLayerName "HELICOPTER_SLOT"
+           }
+           m_sSquadSlot "PICK_UP_AI_3"
+           m_sBoardingWaypointSlot "PICK_UP_WP_GETIN_3"
+           m_aActionsWhenAboard {
+            SCR_ScenarioFrameworkActionChangeTaskState "{62969B2867809BA7}" {
+             m_Getter SCR_ScenarioFrameworkGetTask "{62969B28AED2659C}" {
+              m_sLayerTaskName "PICK_UP_3"
+             }
+            }
+            SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
+             m_iMaxNumberOfActivations 1
+             m_sSequenceName "TRANSPORT_ARRIVAL"
+             m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
+              m_aGetters {
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
+                m_sLayerName "COPILOT"
                }
-              }
-              SCR_ScenarioFrameworkActionVoiceOverPlaySequence "{64A6B4FF4818B6A4}" {
-               m_iMaxNumberOfActivations 1
-               m_sSequenceName "TRANSPORT_ARRIVAL"
-               m_ActorGetter SCR_ScenarioFrameworkGetArrayOfEntities "{65069ED7FC44280A}" {
-                m_aGetters {
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7F2356477}" {
-                  m_sLayerName "COPILOT"
-                 }
-                 SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
-                  m_sLayerName "GUNNER_02"
-                 }
-                 SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
-                 }
-                }
+               SCR_ScenarioFrameworkGetSpawnedEntity "{65069ED7E88C50B4}" {
+                m_sLayerName "GUNNER_02"
                }
-               m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+               SCR_ScenarioFrameworkGetPlayerEntity "{64948AA78AB05F87}" {
                }
-               m_bPlayImmediately 0
               }
              }
+             m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069ED819B5157D}" {
+             }
+             m_bPlayImmediately 0
             }
            }
           }
