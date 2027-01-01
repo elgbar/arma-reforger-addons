@@ -3,11 +3,13 @@ class ASAO_DamageSuite : ASAO_SuiteBase
 }
 
 //! The crew reports damage at the moment the warning icon lights up
-//! -asaoSite A hits the parts, else the helicopter catches fire
+//! -asaoSite A hits the parts, B hits the tail, D destroys the tail rotor at once and E its shaft, else the helicopter catches fire
 [Test(ASAO_DamageSuite, 90)]
 class ASAO_Damage_Warnings : ASAO_VoiceBase
 {
 	protected static const string FIRE = " SOUND_VO_ENGINEDAMAGE_GOOSE";
+	protected static const string TAIL = " SOUND_VO_TAILROTORDAMAGE_GOOSE";
+	protected static const string MAYDAY = " SOUND_VO_MAYDAY_GOOSE";
 	protected string m_sSite;
 	protected int m_iSeconds;
 
@@ -98,6 +100,15 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 			m_System.ASAO_TestNext();
 
 		m_iSeconds++;
+		if (m_sSite == "B")
+			return HitTail();
+
+		if (m_sSite == "D")
+			return LoseTail("RotorTail");
+
+		if (m_sSite == "E")
+			return LoseTail("Driveshaft_01");
+
 		if (m_sSite != "A")
 			return Burn();
 
@@ -114,6 +125,42 @@ class ASAO_Damage_Warnings : ASAO_VoiceBase
 			case 43: Expect("a scratch on a full tank, which leaks at once,", " SOUND_VO_FUELTANKDAMAGE_GOOSE"); return true;
 		}
 		return false;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool IsEmergency()
+	{
+		return GetLayer("EMERGENCY_LANDING").GetIsInitiated();
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool HitTail()
+	{
+		switch (m_iSeconds)
+		{
+			case 1: SetHealth("RotorTail", 0.75); SetHealth("Driveshaft_01", 0.3); break;
+			case 4: Expect("damage to the tail without an icon", ""); SetHealth("RotorTail", 0.68); break;
+			case 7: Expect("the icon of the tail rotor lights up", TAIL); GetDamage().FullHeal(); break;
+			case 16: Expect("a repair", ""); SetHealth("RotorTail", 0.68); break;
+			case 19: Expect("the icon lights up again", TAIL); Check(!IsEmergency(), "No emergency landing while the tail rotor works"); break;
+			case 26: SetHealth("Driveshaft_02", 0); break;
+			case 38: Expect("losing a shaft after that", MAYDAY); Check(IsEmergency(), "Losing a shaft starts the emergency landing"); return true;
+		}
+		return false;
+	}
+
+	//------------------------------------------------------------------------------------------------
+	protected bool LoseTail(string part)
+	{
+		if (m_iSeconds == 1)
+			SetHealth(part, 0);
+
+		if (m_iSeconds < 20)
+			return false;
+
+		Expect("losing " + part + " at once", TAIL + MAYDAY);
+		Check(IsEmergency(), "Losing it starts the emergency landing");
+		return true;
 	}
 
 	//------------------------------------------------------------------------------------------------

@@ -20307,6 +20307,61 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
               }
              }
             }
+            ASAO_VehicleDamageWarning "{65E2A741F01A57CD}" {
+             m_aParts {
+              TAIL_ROTOR
+             }
+             m_fHealth 0
+             m_aActions {
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57CE}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkVariableValueCondition "{65E2A741F01A57CF}" {
+                 m_sVariableName "TAIL_ROTOR"
+                 m_sVariableValueToCheck "LOST"
+                }
+               }
+               m_aFailedActions {
+                SCR_ScenarioFrameworkActionSpawnObjects "{65E2A741F01A57D0}" {
+                 m_iMaxNumberOfActivations 1
+                 m_aNameOfObjectsToSpawnOnActivation {
+                  "EMERGENCY_LANDING"
+                 }
+                }
+               }
+              }
+             }
+            }
+            ASAO_VehicleDamageWarning "{65E2A741F01A57C3}" {
+             m_aParts {
+              TAIL_ROTOR
+             }
+             m_fHealth 0.7
+             m_bShaftsOnlyIfDestroyed 1
+             m_aActions {
+              SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57C4}" {
+               m_aActivationConditions {
+                SCR_ScenarioFrameworkVariableValueCondition "{65E2A741F01A57C5}" {
+                 m_sVariableName "TAIL_ROTOR"
+                 m_sVariableValueToCheck "LOST"
+                }
+               }
+               m_aFailedActions {
+                SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A57C6}" {
+                 m_sLineName "DAMAGE_TAILROTOR"
+                 m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65E2A741F01A57C7}" {
+                  m_sLayerName "COPILOT"
+                 }
+                 m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65E2A741F01A57C8}" {
+                 }
+                }
+                SCR_ScenarioFrameworkSetVariable "{65E2A741F01A57C9}" {
+                 m_sVariableName "TAIL_ROTOR"
+                 m_sVariableValue "REPORTED"
+                }
+               }
+              }
+             }
+            }
             ASAO_VehicleDamageWarning "{65E2A741F01A4113}" {
              m_aParts {
               ROTOR_ASSEMBLY
@@ -20681,14 +20736,28 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           }
          }
         }
-        SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B0D3D995302B61}" {
-         m_iMaxNumberOfActivations 1
-         m_sLineName "DAMAGE_TAILROTOR"
-         m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65069EEE6A0BC02E}" {
-          m_sLayerName "COPILOT"
+        SCR_ScenarioFrameworkActionBasedOnConditions "{65E2A741F01A57CA}" {
+         m_aActivationConditions {
+          SCR_ScenarioFrameworkVariableValueCondition "{65E2A741F01A57CB}" {
+           m_sVariableName "TAIL_ROTOR"
+           m_sVariableValueToCheck "REPORTED"
+          }
          }
-         m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EEE6E430EE3}" {
+         m_aFailedActions {
+          SCR_ScenarioFrameworkActionVoiceOverPlayLine "{64B0D3D995302B61}" {
+           m_iMaxNumberOfActivations 1
+           m_sLineName "DAMAGE_TAILROTOR"
+           m_ActorGetter SCR_ScenarioFrameworkGetSpawnedEntity "{65069EEE6A0BC02E}" {
+            m_sLayerName "COPILOT"
+           }
+           m_PlayerGetter SCR_ScenarioFrameworkGetPlayerEntity "{65069EEE6E430EE3}" {
+           }
+          }
          }
+        }
+        SCR_ScenarioFrameworkSetVariable "{65E2A741F01A57CC}" {
+         m_sVariableName "TAIL_ROTOR"
+         m_sVariableValue "LOST"
         }
         SCR_ScenarioFrameworkActionVoiceOverPlayLine "{65E2A741F01A411E}" {
          m_iMaxNumberOfActivations 1
